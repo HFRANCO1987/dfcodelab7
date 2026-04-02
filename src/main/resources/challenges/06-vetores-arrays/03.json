@@ -1,0 +1,63 @@
+{
+  "id": "6.03",
+  "title": "Contar positivos no vetor",
+  "level": "vetores-arrays",
+  "difficulty": 1,
+  "description": "Leia 15 numeros reais em um vetor e escreva quantos sao estritamente positivos.",
+  "hint": "Inicialize um contador em zero e incremente quando v[i] > 0.",
+  "test_cases": [
+    {
+      "input": [
+        "-1",
+        "0",
+        "3",
+        "5",
+        "-2",
+        "-2",
+        "-2",
+        "-2",
+        "-2",
+        "-2",
+        "-2",
+        "-2",
+        "-2",
+        "-2",
+        "-2"
+      ],
+      "expected_output": [
+        "2"
+      ]
+    },
+    {
+      "input": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "expected_output": [
+        "15"
+      ]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"positivos_quinze\"\nvar\n  i, c: inteiro\n  v: vetor[1..15] de real\ninicio\n  c <- 0\n  para i de 1 ate 15 faca\n    leia(v[i])\n  fimpara\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro i, c\n    real v[15]\n    c = 0\n    para (i = 0; i < 15; i++) {\n      leia(v[i])\n    }\n\n  }\n}"
+  },
+  "tags": [
+    "vetor",
+    "contador",
+    "facil"
+  ]
+}

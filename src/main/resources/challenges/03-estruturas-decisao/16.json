@@ -1,0 +1,20 @@
+{
+  "id": "3.16",
+  "title": "Conceito pela média final",
+  "level": "estruturas-decisao",
+  "difficulty": 3,
+  "description": "Leia três notas de prova (reais) e a média dos exercícios (real). Calcule P = (n1+n2+n3)/3 e a média final MF = 0.7*P + 0.3*ME. Atribua o conceito: A se MF >= 9; B se MF >= 7; C se MF >= 6; D se MF >= 4; senão E. Escreva apenas a letra do conceito.",
+  "hint": "Calcule MF primeiro; depois teste os limiares do maior para o menor (A para E).",
+  "test_cases": [
+    { "input": ["10", "10", "10", "10"], "expected_output": ["A"] },
+    { "input": ["7", "7", "7", "7"], "expected_output": ["B"] },
+    { "input": ["6", "6", "6", "6"], "expected_output": ["C"] },
+    { "input": ["4", "4", "4", "4"], "expected_output": ["D"] },
+    { "input": ["2", "2", "2", "2"], "expected_output": ["E"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"conceito\"\nvar\n  n1, n2, n3, me, p, mf: real\ninicio\n  leia(n1)\n  leia(n2)\n  leia(n3)\n  leia(me)\n  // calcule MF e escreva A, B, C, D ou E\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    real n1, n2, n3, me, p, mf\n    leia(n1)\n    leia(n2)\n    leia(n3)\n    leia(me)\n    // conceito A a E\n  }\n}"
+  },
+  "tags": ["media-ponderada", "conceito", "encadeado"]
+}

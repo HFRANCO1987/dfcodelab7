@@ -1,0 +1,49 @@
+{
+  "id": "5.18",
+  "title": "Sistema de votacao A, B e C",
+  "level": "acumuladores-contadores",
+  "difficulty": 3,
+  "description": "Leia votos como letras A, B ou C (uma por linha) ate FIM. Escreva cinco linhas: total de votos; percentual de A com uma casa decimal; percentual de B; percentual de C; letra do vencedor (A, B ou C; em empate na maior quantidade, desempate alfabetico A antes de B antes de C). Se total 0, escreva 0, tres linhas 0.0 e FIM.",
+  "hint": "Conte tres acumuladores. Percentual = 100 * cont / total. Compare contadores para o maximo.",
+  "test_cases": [
+    {
+      "input": [
+        "A",
+        "A",
+        "B",
+        "C",
+        "A",
+        "B",
+        "FIM"
+      ],
+      "expected_output": [
+        "6",
+        "50.0",
+        "33.3",
+        "16.7",
+        "A"
+      ]
+    },
+    {
+      "input": [
+        "FIM"
+      ],
+      "expected_output": [
+        "0",
+        "0.0",
+        "0.0",
+        "0.0",
+        "FIM"
+      ]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"votacao_abc\"\nvar\n  v: caractere\n  va, vb, vc, total: inteiro\n  pa, pb, pc: real\ninicio\n  va <- 0\n  vb <- 0\n  vc <- 0\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    cadeia v\n    inteiro va, vb, vc, total\n    real pa, pb, pc\n\n  }\n}"
+  },
+  "tags": [
+    "votacao",
+    "percentual",
+    "dificil"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "1.08",
+  "title": "Caracteres sem espacos",
+  "level": "entrada-saida",
+  "difficulty": 1,
+  "description": "Leia uma linha de texto (pode conter espacos). Exiba quantos caracteres existem ignorando todos os espacos (contagem apenas de letras, digitos e simbolos que nao sejam espaco).",
+  "hint": "Leia com leia(texto). Para ignorar espacos: use um laco (para/enquanto) com i de 1 ate compr(texto). Em cada i, pegue um caractere com copia(texto, i, 1); se nao for espaco, some 1 no total. Funcoes que ajudam: compr(tamanho da string) e copia(texto, i, 1) para inspecionar cada caractere (indices em 1). Exiba o total com escreval.",
+  "test_cases": [
+    { "input": ["Joao Silva"], "expected_output": ["9"] },
+    { "input": ["a b c"], "expected_output": ["3"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"semespacos\"\nvar\n  texto: caractere\n  i, total: inteiro\ninicio\n  leia(texto)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    cadeia texto\n    inteiro i, total\n    leia(texto)\n\n  }\n}"
+  },
+  "tags": ["entrada", "saida", "texto", "repeticao"]
+}

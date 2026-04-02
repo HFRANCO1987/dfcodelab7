@@ -1,0 +1,17 @@
+{
+  "id": "8.17",
+  "title": "Simulacao de epidemia em grade",
+  "level": "exercicios-mistos",
+  "difficulty": 3,
+  "description": "Leia N, M e T (passos de tempo). Leia grade NxM: 0 suscetivel, 1 infectado. A cada passo, simultaneamente, cada celula infectada infecta vizinhos ortogonais suscetiveis (0 vira 1). Celulas ja infectadas permanecem infectadas. Aplique exatamente T passos. Imprima o numero total de infectados apos T passos.",
+  "hint": "Use matriz auxiliar ou duas grades para atualizar todos os passos de forma simultanea sem usar celulas ja convertidas no mesmo passo.",
+  "test_cases": [
+    { "input": ["3", "3", "1", "0", "0", "0", "0", "1", "0", "0", "0", "0", "0"], "expected_output": ["5"] },
+    { "input": ["2", "2", "0", "1", "0", "0", "0"], "expected_output": ["1"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"epidemia\"\nvar\n  a, b: vetor[1..10, 1..10] de inteiro\n  n, m, t, i, j, k, p, cnt: inteiro\ninicio\n  leia(n)\n  leia(m)\n  leia(t)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro a[10][10], b[10][10]\n    inteiro n, m, t, i, j, k, p, cnt = 0\n    leia(n)\n    leia(m)\n    leia(t)\n\n  }\n}"
+  },
+  "tags": ["simulacao", "epidemia", "matriz", "passos"]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "7.18",
+  "title": "Busca em largura em labirinto",
+  "level": "matrizes",
+  "difficulty": 3,
+  "description": "Leia inteiros N e M (1 <= N,M <= 10), depois N linhas com M inteiros cada: 0 celula livre, 1 parede. Depois leia quatro inteiros sr sc er ec (indices base 0: linha inicial, coluna inicial, linha final, coluna final). Todos os indices sao validos, inicio e fim sao livres. Encontre o menor numero de passos movendo apenas nas quatro direcoes ortogonais entre celulas livres adjacentes. Cada passo conta uma aresta. Imprima o numero minimo de passos, ou -1 se nao houver caminho.",
+  "hint": "Use fila BFS: marque distancia -1 como nao visitado; ao desenfileirar, tente os quatro vizinhos dentro do tabuleiro e com valor 0.",
+  "test_cases": [
+    { "input": ["3", "3", "0", "0", "0", "0", "1", "0", "0", "0", "0", "0", "0", "0", "0", "2", "2"], "expected_output": ["4"] },
+    { "input": ["2", "2", "0", "0", "0", "0", "0", "0", "1", "1"], "expected_output": ["2"] },
+    { "input": ["2", "2", "0", "1", "0", "0", "0", "0", "1", "1"], "expected_output": ["-1"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"bfslab\"\nvar\n  g: vetor[1..10, 1..10] de inteiro\n  dist: vetor[1..10, 1..10] de inteiro\n  n, m, sr, sc, er, ec, i, j: inteiro\ninicio\n  leia(n)\n  leia(m)\n  para i de 1 ate n faca\n    para j de 1 ate m faca\n      leia(g[i, j])\n    fimpara\n  fimpara\n  leia(sr)\n  leia(sc)\n  leia(er)\n  leia(ec)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro g[10][10]\n    inteiro n, m, sr, sc, er, ec, i, j\n    leia(n)\n    leia(m)\n    para (i = 0; i < n; i++) {\n      para (j = 0; j < m; j++) {\n        leia(g[i][j])\n      }\n    }\n    leia(sr)\n    leia(sc)\n    leia(er)\n    leia(ec)\n\n  }\n}"
+  },
+  "tags": ["matriz", "bfs", "labirinto", "grafos"]
+}

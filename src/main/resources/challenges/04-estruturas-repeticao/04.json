@@ -1,0 +1,45 @@
+{
+  "id": "4.04",
+  "title": "Tabuada personalizada",
+  "level": "estruturas-repeticao",
+  "difficulty": 1,
+  "description": "Leia um inteiro N entre 1 e 10 e imprima a tabuada de N de 1 a 10, no formato \"N x M = R\", uma linha por M.",
+  "hint": "Valide o intervalo se quiser; o teste usa valores válidos.",
+  "test_cases": [
+    {
+      "input": ["3"],
+      "expected_output": [
+        "3 x 1 = 3",
+        "3 x 2 = 6",
+        "3 x 3 = 9",
+        "3 x 4 = 12",
+        "3 x 5 = 15",
+        "3 x 6 = 18",
+        "3 x 7 = 21",
+        "3 x 8 = 24",
+        "3 x 9 = 27",
+        "3 x 10 = 30"
+      ]
+    },
+    {
+      "input": ["7"],
+      "expected_output": [
+        "7 x 1 = 7",
+        "7 x 2 = 14",
+        "7 x 3 = 21",
+        "7 x 4 = 28",
+        "7 x 5 = 35",
+        "7 x 6 = 42",
+        "7 x 7 = 49",
+        "7 x 8 = 56",
+        "7 x 9 = 63",
+        "7 x 10 = 70"
+      ]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"tabuadaN\"\nvar\n  n, m: inteiro\ninicio\n  leia(n)\n  // imprima a tabuada de n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro n, m\n    leia(n)\n    // tabuada de n\n  }\n}"
+  },
+  "tags": ["tabuada", "leitura", "para"]
+}

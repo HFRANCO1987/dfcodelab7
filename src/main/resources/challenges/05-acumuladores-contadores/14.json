@@ -1,0 +1,47 @@
+{
+  "id": "5.14",
+  "title": "Idades ate -1: estatisticas completas",
+  "level": "acumuladores-contadores",
+  "difficulty": 2,
+  "description": "Leia idades inteiras ate -1 (sentinela). Escreva cinco linhas: quantidade, soma, media com duas casas, idade mais velha, idade mais nova. Sem dados validos: 0, 0, 0, 0, 0.",
+  "hint": "Atualize maior e menor a cada idade valida; na primeira idade, inicialize ambos com esse valor.",
+  "test_cases": [
+    {
+      "input": [
+        "10",
+        "25",
+        "18",
+        "-1"
+      ],
+      "expected_output": [
+        "3",
+        "53",
+        "17.67",
+        "25",
+        "10"
+      ]
+    },
+    {
+      "input": [
+        "-1"
+      ],
+      "expected_output": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"idades_menos_um\"\nvar\n  idade, cont, soma, maior, menor: inteiro\n  media: real\ninicio\n  cont <- 0\n  soma <- 0\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro idade, cont, soma, maior, menor\n    real media\n\n  }\n}"
+  },
+  "tags": [
+    "maior",
+    "menor",
+    "media",
+    "medio"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "4.09",
+  "title": "Fatorial",
+  "level": "estruturas-repeticao",
+  "difficulty": 2,
+  "description": "Leia um inteiro não negativo N e imprima N! (fatorial). Defina 0! = 1.",
+  "hint": "Inicie o produto em 1 e multiplique por 2, 3, ... até N.",
+  "test_cases": [
+    { "input": ["5"], "expected_output": ["120"] },
+    { "input": ["0"], "expected_output": ["1"] },
+    { "input": ["1"], "expected_output": ["1"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"fatorial\"\nvar\n  n, i, f: inteiro\ninicio\n  leia(n)\n  // calcule e escreva n!\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro n, i, f\n    leia(n)\n    // fatorial\n  }\n}"
+  },
+  "tags": ["para", "produto", "matematica"]
+}

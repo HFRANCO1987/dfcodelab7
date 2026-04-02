@@ -1,0 +1,17 @@
+{
+  "id": "2.08",
+  "title": "Quantidade de salarios minimos",
+  "level": "operacoes-basicas",
+  "difficulty": 2,
+  "description": "Leia o salario de um funcionario e o valor do salario minimo (ambos reais). Calcule quantos salarios minimos ele recebe (salario / salario_minimo). Exiba o resultado com duas casas decimais.",
+  "hint": "Divida o salario pelo valor do salario minimo. Use variaveis reais.",
+  "test_cases": [
+    { "input": ["3300", "1320"], "expected_output": ["2.50"] },
+    { "input": ["1320", "1320"], "expected_output": ["1.00"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"salariosminimos\"\nvar\n  salario, minimo, qtd: real\ninicio\n  leia(salario)\n  leia(minimo)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    real salario, minimo, qtd\n    leia(salario)\n    leia(minimo)\n\n  }\n}"
+  },
+  "tags": ["divisao", "real", "trabalho"]
+}

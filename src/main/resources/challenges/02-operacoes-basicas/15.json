@@ -1,0 +1,17 @@
+{
+  "id": "2.15",
+  "title": "Distancia entre dois pontos",
+  "level": "operacoes-basicas",
+  "difficulty": 2,
+  "description": "Leia as coordenadas (x1, y1) e (x2, y2) (quatro reais). Calcule a distancia d = raiz quadrada de (x2-x1)^2 + (y2-y1)^2. Exiba d com duas casas decimais.",
+  "hint": "d <- raiz( (x2-x1)^2 + (y2-y1)^2 ). No DFCODELAB use a funcao embutida raiz (raiz quadrada), nao raizq. Alternativa: pot(x2-x1,2) + pot(y2-y1,2) dentro de raiz(...). Quatro leia. escreval(d:0:2).",
+  "test_cases": [
+    { "input": ["0", "0", "3", "4"], "expected_output": ["5.00"] },
+    { "input": ["1", "1", "4", "5"], "expected_output": ["5.00"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"distanciapontos\"\nvar\n  x1, y1, x2, y2, d: real\ninicio\n  leia(x1)\n  leia(y1)\n  leia(x2)\n  leia(y2)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    real x1, y1, x2, y2, d\n    leia(x1)\n    leia(y1)\n    leia(x2)\n    leia(y2)\n\n  }\n}"
+  },
+  "tags": ["distancia", "geometria", "raiz", "real"]
+}

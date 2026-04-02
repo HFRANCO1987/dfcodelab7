@@ -1,0 +1,18 @@
+{
+  "id": "3.02",
+  "title": "Maior que 10",
+  "level": "estruturas-decisao",
+  "difficulty": 1,
+  "description": "Leia um valor numérico e escreva exatamente E MAIOR QUE 10 se for estritamente maior que 10, ou NAO E MAIOR QUE 10 caso contrário (incluindo igual a 10).",
+  "hint": "Use uma condição simples com > 10. O caso igual a 10 entra em NAO E MAIOR QUE 10.",
+  "test_cases": [
+    { "input": ["15"], "expected_output": ["E MAIOR QUE 10"] },
+    { "input": ["10"], "expected_output": ["NAO E MAIOR QUE 10"] },
+    { "input": ["3"], "expected_output": ["NAO E MAIOR QUE 10"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"maiorQueDez\"\nvar\n  v: real\ninicio\n  leia(v)\n  // escreva E MAIOR QUE 10 ou NAO E MAIOR QUE 10\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    real v\n    leia(v)\n    // escreva E MAIOR QUE 10 ou NAO E MAIOR QUE 10\n  }\n}"
+  },
+  "tags": ["condicional", "comparacao"]
+}

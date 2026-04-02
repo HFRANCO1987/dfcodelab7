@@ -1,0 +1,18 @@
+{
+  "id": "2.04",
+  "title": "Celsius para Fahrenheit",
+  "level": "operacoes-basicas",
+  "difficulty": 1,
+  "description": "Leia uma temperatura em graus Celsius (real) e converta para Fahrenheit usando F = C * 9/5 + 32. Exiba F com duas casas decimais.",
+  "hint": "leia(c). Formula F <- c * 9 / 5 + 32: com variaveis reais o 9/5 ja e divisao real; se precisar force com 9.0 e 5.0. Saida com duas casas: escreval(f:0:2). Apenas operadores aritmeticos; sem funcao nat extra.",
+  "test_cases": [
+    { "input": ["0"], "expected_output": ["32.00"] },
+    { "input": ["100"], "expected_output": ["212.00"] },
+    { "input": ["25"], "expected_output": ["77.00"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"celsiusfahrenheit\"\nvar\n  c, f: real\ninicio\n  leia(c)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    real c, f\n    leia(c)\n\n  }\n}"
+  },
+  "tags": ["conversao", "temperatura", "real", "formula"]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "6.08",
+  "title": "Ordenar 15 numeros crescente",
+  "level": "vetores-arrays",
+  "difficulty": 2,
+  "description": "Leia 15 inteiros em um vetor, ordene em ordem crescente e imprima os 15 valores, um por linha.",
+  "hint": "Use ordenacao por bolha (bubble sort) ou selecao: dois lacos aninhados comparando pares adjacentes.",
+  "test_cases": [
+    {
+      "input": [
+        "5",
+        "1",
+        "4",
+        "2",
+        "3",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "expected_output": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    {
+      "input": [
+        "15",
+        "14",
+        "13",
+        "12",
+        "11",
+        "10",
+        "9",
+        "8",
+        "7",
+        "6",
+        "5",
+        "4",
+        "3",
+        "2",
+        "1"
+      ],
+      "expected_output": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15"
+      ]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"ordenar_quinze\"\nvar\n  i, j, aux: inteiro\n  v: vetor[1..15] de inteiro\ninicio\n  para i de 1 ate 15 faca\n    leia(v[i])\n  fimpara\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro i, j, aux\n    inteiro v[15]\n    para (i = 0; i < 15; i++) {\n      leia(v[i])\n    }\n\n  }\n}"
+  },
+  "tags": [
+    "ordenacao",
+    "vetor",
+    "medio"
+  ]
+}

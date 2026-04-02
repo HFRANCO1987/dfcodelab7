@@ -1,0 +1,17 @@
+{
+  "id": "8.10",
+  "title": "Biblioteca - multa por atraso",
+  "level": "exercicios-mistos",
+  "difficulty": 3,
+  "description": "Leia dois inteiros: dias de atraso (>=0) e multa por dia em centavos. Total da multa = dias * multa por dia. Imprima o total em centavos.",
+  "hint": "Multiplicacao simples; use inteiro para valores monetarios em centavos.",
+  "test_cases": [
+    { "input": ["5", "100"], "expected_output": ["500"] },
+    { "input": ["0", "50"], "expected_output": ["0"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"bibliotecamulta\"\nvar\n  dias, porDia, total: inteiro\ninicio\n  leia(dias)\n  leia(porDia)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro dias, porDia, total\n    leia(dias)\n    leia(porDia)\n\n  }\n}"
+  },
+  "tags": ["biblioteca", "multa", "inteiro"]
+}

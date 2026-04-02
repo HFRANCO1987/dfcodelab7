@@ -1,0 +1,17 @@
+{
+  "id": "1.17",
+  "title": "Velocidade km/h para m/s",
+  "level": "entrada-saida",
+  "difficulty": 2,
+  "description": "Leia uma velocidade em km/h (real). Converta para m/s usando a formula v_ms = v_kmh / 3.6. Exiba o resultado com duas casas decimais e ponto decimal.",
+  "hint": "Divida o valor lido por 3.6 e formate com duas casas na saida.",
+  "test_cases": [
+    { "input": ["36"], "expected_output": ["10.00"] },
+    { "input": ["72"], "expected_output": ["20.00"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"kmhpara_ms\"\nvar\n  kmh, ms: real\ninicio\n  leia(kmh)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    real kmh, ms\n    leia(kmh)\n\n  }\n}"
+  },
+  "tags": ["entrada", "saida", "real", "conversao"]
+}

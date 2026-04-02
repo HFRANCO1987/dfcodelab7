@@ -1,0 +1,18 @@
+{
+  "id": "3.01",
+  "title": "Par ou ímpar",
+  "level": "estruturas-decisao",
+  "difficulty": 1,
+  "description": "Leia um número inteiro e escreva PAR se for par, ou IMPAR se for ímpar.",
+  "hint": "Use o operador mod (resto da divisão por 2). Se resto for 0, o número é par.",
+  "test_cases": [
+    { "input": ["4"], "expected_output": ["PAR"] },
+    { "input": ["7"], "expected_output": ["IMPAR"] },
+    { "input": ["0"], "expected_output": ["PAR"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"parImpar\"\nvar\n  n: inteiro\ninicio\n  leia(n)\n  // escreva PAR ou IMPAR conforme o valor de n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro n\n    leia(n)\n    // escreva PAR ou IMPAR conforme o valor de n\n  }\n}"
+  },
+  "tags": ["condicional", "mod", "paridade"]
+}

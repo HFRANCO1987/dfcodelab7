@@ -1,0 +1,17 @@
+{
+  "id": "1.05",
+  "title": "Numero em frase informativa",
+  "level": "entrada-saida",
+  "difficulty": 1,
+  "description": "Leia um numero inteiro e exiba exatamente a frase: O numero informado e N (substitua N pelo valor lido).",
+  "hint": "Leia em variavel inteira e use escreval com texto fixo mais o valor, ou interpolacao conforme a linguagem.",
+  "test_cases": [
+    { "input": ["7"], "expected_output": ["O numero informado e 7"] },
+    { "input": ["-3"], "expected_output": ["O numero informado e -3"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"fraseinformatica\"\nvar\n  n: inteiro\ninicio\n  leia(n)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro n\n    leia(n)\n\n  }\n}"
+  },
+  "tags": ["entrada", "saida", "inteiro"]
+}

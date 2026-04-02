@@ -1,0 +1,17 @@
+{
+  "id": "7.17",
+  "title": "Sistema 3x3 por eliminacao de Gauss",
+  "level": "matrizes",
+  "difficulty": 3,
+  "description": "Leia doze numeros reais: a matriz aumentada 3x4 do sistema Ax=b (tres linhas, quatro colunas, cada linha: a b c d representando ax+by+cz=d). O sistema tem solucao unica com valores inteiros nos testes. Aplique eliminacao gaussiana com pivoteamento parcial ou sem pivoteamento se o pivoto nao for zero. Imprima tres numeros x y z na ordem, separados por espaco, arredondados ou exatos como inteiros (os testes usam inteiros).",
+  "hint": "Transforme em triangular superior, depois substituicao regressiva. Use tipo real para multiplicadores e resultados, depois converta se necessario.",
+  "test_cases": [
+    { "input": ["2", "1", "-1", "8", "-3", "-1", "2", "-11", "-2", "1", "2", "-3"], "expected_output": ["2 3 -1"] },
+    { "input": ["1", "0", "0", "5", "0", "1", "0", "6", "0", "0", "1", "7"], "expected_output": ["5 6 7"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"gauss3\"\nvar\n  a: vetor[1..3, 1..4] de real\n  i, j, k: inteiro\n  fator: real\ninicio\n  para i de 1 ate 3 faca\n    para j de 1 ate 4 faca\n      leia(a[i, j])\n    fimpara\n  fimpara\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    real a[3][4]\n    inteiro i, j\n    para (i = 0; i < 3; i++) {\n      para (j = 0; j < 4; j++) {\n        leia(a[i][j])\n      }\n    }\n\n  }\n}"
+  },
+  "tags": ["matriz", "gauss", "sistema-linear", "real"]
+}

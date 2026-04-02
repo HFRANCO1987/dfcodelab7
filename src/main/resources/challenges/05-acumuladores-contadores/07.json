@@ -1,0 +1,52 @@
+{
+  "id": "5.07",
+  "title": "Nome, idade e sexo: relatorio",
+  "level": "acumuladores-contadores",
+  "difficulty": 2,
+  "description": "Leia registros: nome (uma palavra sem espacos), idade, sexo (M ou F). Encerre quando nome for FIM. Escreva cinco linhas: (1) idade da pessoa mais velha; (2) idade da mulher mais jovem (0 se nao houver); (3) media de todas as idades (2 decimais); (4) quantidade de homens com idade maior que 30; (5) quantidade de mulheres com idade menor que 18.",
+  "hint": "Compare idades para a mais velha; para mulher mais jovem, atualize ao encontrar sexo F com idade menor.",
+  "test_cases": [
+    {
+      "input": [
+        "Ana",
+        "20",
+        "F",
+        "Beto",
+        "45",
+        "M",
+        "Carla",
+        "16",
+        "F",
+        "FIM"
+      ],
+      "expected_output": [
+        "45",
+        "16",
+        "27",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "input": [
+        "FIM"
+      ],
+      "expected_output": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"cadastro_relatorio\"\nvar\n  nome: caractere\n  idade, maior, menor_f, cont, soma, h30, f18: inteiro\n  sexo: caractere\n  media: real\ninicio\n  maior <- 0\n  menor_f <- 0\n  cont <- 0\n  soma <- 0\n  h30 <- 0\n  f18 <- 0\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    cadeia nome\n    inteiro idade, maior, menor_f, cont, soma, h30, f18\n    cadeia sexo\n    real media\n\n  }\n}"
+  },
+  "tags": [
+    "cadastro",
+    "contadores",
+    "medio"
+  ]
+}

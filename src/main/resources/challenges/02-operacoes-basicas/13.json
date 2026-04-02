@@ -1,0 +1,17 @@
+{
+  "id": "2.13",
+  "title": "Indice de massa corporal (IMC)",
+  "level": "operacoes-basicas",
+  "difficulty": 2,
+  "description": "Leia o peso em kg e a altura em metros (reais). Calcule IMC = peso / (altura * altura). Exiba o IMC com duas casas decimais.",
+  "hint": "Multiplique a altura por ela mesma no denominador ou use altura ao quadrado.",
+  "test_cases": [
+    { "input": ["70", "1.75"], "expected_output": ["22.86"] },
+    { "input": ["80", "2"], "expected_output": ["20.00"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"imc\"\nvar\n  peso, altura, imc: real\ninicio\n  leia(peso)\n  leia(altura)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    real peso, altura, imc\n    leia(peso)\n    leia(altura)\n\n  }\n}"
+  },
+  "tags": ["imc", "saude", "real", "formula"]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "7.19",
+  "title": "Campo minado - contar minas adjacentes",
+  "level": "matrizes",
+  "difficulty": 3,
+  "description": "Leia N e M (1 <= N,M <= 10), depois N*M inteiros (0 celula sem mina, 1 mina) em ordem linha a linha. Depois leia Qr e Qc (indices base 0 da celula revelada; a celula nunca contem mina). Imprima o numero de minas nas oito celulas vizinhas ortogonais e diagonais (dentro do tabuleiro).",
+  "hint": "Qr e Qc sao base 0 no enunciado; se sua grade for g[1..n,1..m], converta linha <- qr+1 e coluna <- qc+1. Para dr de -1 ate 1 e dc de -1 ate 1, se dr=0 e dc=0 pule; senao r<-linha+dr, c<-coluna+dc; se 1<=r<=n e 1<=c<=m e g[r,c]=1 some no contador. Nao usa funcoes; so lacos e limites.",
+  "test_cases": [
+    { "input": ["3", "3", "0", "0", "0", "0", "1", "0", "0", "0", "0", "0", "0", "1"], "expected_output": ["1"] },
+    { "input": ["3", "3", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "1", "1"], "expected_output": ["0"] },
+    { "input": ["3", "2", "1", "1", "1", "0", "0", "0", "1", "1"], "expected_output": ["3"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"minasadj\"\nvar\n  g: vetor[1..10, 1..10] de inteiro\n  n, m, qr, qc, i, j, cnt: inteiro\ninicio\n  leia(n)\n  leia(m)\n  para i de 1 ate n faca\n    para j de 1 ate m faca\n      leia(g[i, j])\n    fimpara\n  fimpara\n  leia(qr)\n  leia(qc)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro g[10][10]\n    inteiro n, m, qr, qc, i, j, cnt = 0\n    leia(n)\n    leia(m)\n    para (i = 0; i < n; i++) {\n      para (j = 0; j < m; j++) {\n        leia(g[i][j])\n      }\n    }\n    leia(qr)\n    leia(qc)\n\n  }\n}"
+  },
+  "tags": ["matriz", "campo-minado", "vizinhanca", "contagem"]
+}

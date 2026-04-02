@@ -1,0 +1,42 @@
+{
+  "id": "5.11",
+  "title": "Ate numero negativo: quantidade, soma e media",
+  "level": "acumuladores-contadores",
+  "difficulty": 2,
+  "description": "Leia numeros inteiros ate que apareca um valor negativo (o negativo nao entra nas estatisticas). Escreva tres linhas: quantidade, soma e media com duas casas decimais. Sem valores validos: 0, 0 e 0.",
+  "hint": "Leia o primeiro valor; enquanto for >= 0, processe e leia o proximo.",
+  "test_cases": [
+    {
+      "input": [
+        "5",
+        "10",
+        "3",
+        "-1"
+      ],
+      "expected_output": [
+        "3",
+        "18",
+        "6"
+      ]
+    },
+    {
+      "input": [
+        "-5"
+      ],
+      "expected_output": [
+        "0",
+        "0",
+        "0"
+      ]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"ate_negativo\"\nvar\n  n, cont, soma: inteiro\n  media: real\ninicio\n  cont <- 0\n  soma <- 0\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro n, cont, soma\n    real media\n\n  }\n}"
+  },
+  "tags": [
+    "sentinela",
+    "acumulador",
+    "medio"
+  ]
+}

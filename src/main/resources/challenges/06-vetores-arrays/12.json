@@ -1,0 +1,65 @@
+{
+  "id": "6.12",
+  "title": "Ocorrencias de um numero no vetor",
+  "level": "vetores-arrays",
+  "difficulty": 2,
+  "description": "Leia um inteiro X e em seguida 15 inteiros em um vetor. Escreva quantas vezes X aparece no vetor.",
+  "hint": "Inicialize contador em 0 e incremente quando v[i] = X.",
+  "test_cases": [
+    {
+      "input": [
+        "2",
+        "1",
+        "2",
+        "3",
+        "2",
+        "4",
+        "5",
+        "2",
+        "2",
+        "0",
+        "2",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "expected_output": [
+        "6"
+      ]
+    },
+    {
+      "input": [
+        "9",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "expected_output": [
+        "0"
+      ]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"conta_ocorrencias\"\nvar\n  i, x, c: inteiro\n  v: vetor[1..15] de inteiro\ninicio\n  leia(x)\n  c <- 0\n  para i de 1 ate 15 faca\n    leia(v[i])\n  fimpara\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro i, x, c\n    inteiro v[15]\n    leia(x)\n    c = 0\n    para (i = 0; i < 15; i++) {\n      leia(v[i])\n    }\n\n  }\n}"
+  },
+  "tags": [
+    "vetor",
+    "busca",
+    "medio"
+  ]
+}

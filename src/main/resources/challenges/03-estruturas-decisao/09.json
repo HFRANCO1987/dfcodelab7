@@ -1,0 +1,18 @@
+{
+  "id": "3.09",
+  "title": "Placar do jogo",
+  "level": "estruturas-decisao",
+  "difficulty": 2,
+  "description": "Leia o nome do primeiro time, seus gols (inteiro), o nome do segundo time e seus gols. Escreva o nome do vencedor. Se os gols forem iguais, escreva EMPATE.",
+  "hint": "Compare os gols com inteiro; os nomes são texto (cadeia/caractere conforme sua linguagem).",
+  "test_cases": [
+    { "input": ["Flamengo", "3", "Vasco", "1"], "expected_output": ["Flamengo"] },
+    { "input": ["A", "2", "B", "2"], "expected_output": ["EMPATE"] },
+    { "input": ["TimeX", "0", "TimeY", "1"], "expected_output": ["TimeY"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"placar\"\nvar\n  t1, t2: caractere\n  g1, g2: inteiro\ninicio\n  leia(t1)\n  leia(g1)\n  leia(t2)\n  leia(g2)\n  // escreva o nome do vencedor ou EMPATE\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    cadeia t1, t2\n    inteiro g1, g2\n    leia(t1)\n    leia(g1)\n    leia(t2)\n    leia(g2)\n    // escreva o vencedor ou EMPATE\n  }\n}"
+  },
+  "tags": ["cadeia", "comparacao", "esportes"]
+}

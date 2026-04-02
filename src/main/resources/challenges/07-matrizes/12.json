@@ -1,0 +1,17 @@
+{
+  "id": "7.12",
+  "title": "Linha com maior soma",
+  "level": "matrizes",
+  "difficulty": 2,
+  "description": "Leia inteiros M e N (1 <= M,N <= 5), depois M*N valores linha a linha. Calcule a soma de cada linha. Imprima o indice da linha com maior soma usando base 1 (primeira linha e 1). Se houver empate, imprima a menor linha.",
+  "hint": "Para cada linha i, some todas as colunas. Mantenha o melhor indice e atualize quando soma for maior (ou igual com criterio de desempate).",
+  "test_cases": [
+    { "input": ["3", "3", "1", "0", "0", "9", "0", "0", "0", "0", "1"], "expected_output": ["2"] },
+    { "input": ["2", "2", "5", "5", "1", "1"], "expected_output": ["1"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"linhamaiorsoma\"\nvar\n  m: vetor[1..5, 1..5] de inteiro\n  lin, col, i, j, soma, melhorSoma, melhorLin: inteiro\ninicio\n  leia(lin)\n  leia(col)\n  para i de 1 ate lin faca\n    para j de 1 ate col faca\n      leia(m[i, j])\n    fimpara\n  fimpara\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro m[5][5]\n    inteiro lin, col, i, j\n    leia(lin)\n    leia(col)\n    para (i = 0; i < lin; i++) {\n      para (j = 0; j < col; j++) {\n        leia(m[i][j])\n      }\n    }\n\n  }\n}"
+  },
+  "tags": ["matriz", "soma", "linha", "maximo"]
+}

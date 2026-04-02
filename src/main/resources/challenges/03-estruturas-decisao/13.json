@@ -1,0 +1,18 @@
+{
+  "id": "3.13",
+  "title": "Calculadora simples",
+  "level": "estruturas-decisao",
+  "difficulty": 2,
+  "description": "Leia dois números reais e um operador (+, -, * ou /) como texto de um caractere. Realize a operação e escreva o resultado. Para divisão, assuma divisor diferente de zero.",
+  "hint": "Compare o operador com \"+\", \"-\", \"*\" e \"/\" (ou caracteres equivalentes na sua sintaxe).",
+  "test_cases": [
+    { "input": ["10", "5", "*"], "expected_output": ["50.0"] },
+    { "input": ["10", "4", "-"], "expected_output": ["6.0"] },
+    { "input": ["9", "3", "/"], "expected_output": ["3.0"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"calculadora\"\nvar\n  a, b, r: real\n  op: caractere\ninicio\n  leia(a)\n  leia(b)\n  leia(op)\n  // calcule e escreva o resultado (real)\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    real a, b, r\n    cadeia op\n    leia(a)\n    leia(b)\n    leia(op)\n    // calcule conforme op\n  }\n}"
+  },
+  "tags": ["escolha", "operadores", "real"]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "7.02",
+  "title": "Soma de todos os elementos de matriz 4x4",
+  "level": "matrizes",
+  "difficulty": 1,
+  "description": "Leia dezesseis inteiros em ordem linha a linha para uma matriz 4x4. Calcule e imprima a soma de todos os elementos em uma unica linha.",
+  "hint": "Inicialize um acumulador com zero e some m[i][j] visitando todas as posicoes com dois lacos.",
+  "test_cases": [
+    { "input": ["1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1"], "expected_output": ["16"] },
+    { "input": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16"], "expected_output": ["136"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"soma44\"\nvar\n  m: vetor[1..4, 1..4] de inteiro\n  i, j, soma: inteiro\ninicio\n  soma <- 0\n  para i de 1 ate 4 faca\n    para j de 1 ate 4 faca\n      leia(m[i, j])\n    fimpara\n  fimpara\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro m[4][4]\n    inteiro i, j, soma = 0\n    para (i = 0; i < 4; i++) {\n      para (j = 0; j < 4; j++) {\n        leia(m[i][j])\n      }\n    }\n\n  }\n}"
+  },
+  "tags": ["matriz", "soma", "acumulador", "4x4"]
+}

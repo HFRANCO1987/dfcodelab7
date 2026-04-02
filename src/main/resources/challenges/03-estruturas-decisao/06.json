@@ -1,0 +1,18 @@
+{
+  "id": "3.06",
+  "title": "Soma dos dois maiores",
+  "level": "estruturas-decisao",
+  "difficulty": 2,
+  "description": "Leia três valores inteiros e escreva a soma dos dois maiores (descarte o menor).",
+  "hint": "Compare os três para descobrir qual é o menor, ou some todos e subtraia o mínimo.",
+  "test_cases": [
+    { "input": ["1", "2", "3"], "expected_output": ["5"] },
+    { "input": ["10", "1", "1"], "expected_output": ["11"] },
+    { "input": ["4", "4", "1"], "expected_output": ["8"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"somaDoisMaiores\"\nvar\n  a, b, c: inteiro\ninicio\n  leia(a)\n  leia(b)\n  leia(c)\n  // escreva a soma dos dois maiores\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro a, b, c\n    leia(a)\n    leia(b)\n    leia(c)\n    // escreva a soma dos dois maiores\n  }\n}"
+  },
+  "tags": ["condicional", "minimo", "soma"]
+}

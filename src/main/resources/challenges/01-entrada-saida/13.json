@@ -1,0 +1,17 @@
+{
+  "id": "1.13",
+  "title": "Iniciais em maiusculas",
+  "level": "entrada-saida",
+  "difficulty": 2,
+  "description": "Leia o primeiro nome e o sobrenome (duas palavras em duas linhas). Exiba uma linha com as iniciais no formato X. Y. (primeira letra de cada nome em maiuscula, seguida de ponto e espaco).",
+  "hint": "Pegue o primeiro caractere de cada string, converta para maiuscula e imprima com pontos.",
+  "test_cases": [
+    { "input": ["carlos", "souza"], "expected_output": ["C. S."] },
+    { "input": ["ana", "lima"], "expected_output": ["A. L."] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"iniciais\"\nvar\n  nome, sobrenome: caractere\ninicio\n  leia(nome)\n  leia(sobrenome)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    cadeia nome, sobrenome\n    leia(nome)\n    leia(sobrenome)\n\n  }\n}"
+  },
+  "tags": ["entrada", "saida", "texto", "strings"]
+}

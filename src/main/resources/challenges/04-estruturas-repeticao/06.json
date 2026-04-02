@@ -1,0 +1,17 @@
+{
+  "id": "4.06",
+  "title": "Divisão com divisor válido",
+  "level": "estruturas-repeticao",
+  "difficulty": 2,
+  "description": "Leia dois valores reais A e B. Enquanto B for zero, leia novamente B até ser diferente de zero. Depois imprima o resultado de A / B em uma linha (valor real).",
+  "hint": "Use enquanto ou repita-até com condição B = 0 para nova leitura.",
+  "test_cases": [
+    { "input": ["10", "0", "5"], "expected_output": ["2.0"] },
+    { "input": ["15", "0", "0", "4"], "expected_output": ["3.75"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"divideSeguro\"\nvar\n  a, b: real\ninicio\n  leia(a)\n  leia(b)\n  // enquanto b = 0, leia b de novo; depois escreva a/b\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    real a, b\n    leia(a)\n    leia(b)\n    // valide b <> 0\n  }\n}"
+  },
+  "tags": ["enquanto", "validacao", "divisao"]
+}

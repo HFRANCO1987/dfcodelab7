@@ -1,0 +1,17 @@
+{
+  "id": "1.06",
+  "title": "Ano de nascimento estimado",
+  "level": "entrada-saida",
+  "difficulty": 1,
+  "description": "Leia o nome e a idade (em anos completos) de uma pessoa. Considere o ano atual fixo 2026 e exiba uma linha: NOME nasceu aproximadamente em ANO (ANO = 2026 - idade).",
+  "hint": "Calcule ano = 2026 - idade. Monte a mensagem com o nome lido e o ano calculado.",
+  "test_cases": [
+    { "input": ["Pedro", "25"], "expected_output": ["Pedro nasceu aproximadamente em 2001"] },
+    { "input": ["Luiza", "0"], "expected_output": ["Luiza nasceu aproximadamente em 2026"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"anonascimento\"\nvar\n  nome: caractere\n  idade, ano: inteiro\ninicio\n  leia(nome)\n  leia(idade)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    cadeia nome\n    inteiro idade, ano\n    leia(nome)\n    leia(idade)\n\n  }\n}"
+  },
+  "tags": ["entrada", "saida", "inteiro", "aritmetica"]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "4.03",
+  "title": "Tabuada do 8",
+  "level": "estruturas-repeticao",
+  "difficulty": 1,
+  "description": "Imprima a tabuada do 8, de 8 x 1 até 8 x 10, uma linha por multiplicação, no formato \"8 x M = R\".",
+  "hint": "Um laço de M=1 até 10 calculando 8*M.",
+  "test_cases": [
+    {
+      "input": [],
+      "expected_output": [
+        "8 x 1 = 8",
+        "8 x 2 = 16",
+        "8 x 3 = 24",
+        "8 x 4 = 32",
+        "8 x 5 = 40",
+        "8 x 6 = 48",
+        "8 x 7 = 56",
+        "8 x 8 = 64",
+        "8 x 9 = 72",
+        "8 x 10 = 80"
+      ]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"tabuadaOito\"\nvar\n  m: inteiro\ninicio\n  // tabuada do 8\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro m\n    // 8 x 1 .. 8 x 10\n  }\n}"
+  },
+  "tags": ["tabuada", "para"]
+}

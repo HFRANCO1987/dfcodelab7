@@ -1,0 +1,18 @@
+{
+  "id": "7.11",
+  "title": "Matriz quadrada simetrica",
+  "level": "matrizes",
+  "difficulty": 2,
+  "description": "Leia um inteiro N (2 <= N <= 4) e depois N*N inteiros em ordem linha a linha para matriz NxN. Verifique se a matriz e simetrica (m[i][j] == m[j][i] para todos i,j). Imprima Sim se for simetrica, caso contrario Nao.",
+  "hint": "Leia n e n*n valores. Para i de 1 ate n e j de i+1 ate n (metade acima da diagonal), se m[i,j] <> m[j,i] entao nao e simetrica. Se passar todos os pares, escreva Sim senao Nao. Reduz iteracoes evitando i=j e pares repetidos. Sem funcoes de matriz prontas.",
+  "test_cases": [
+    { "input": ["3", "1", "2", "3", "2", "4", "5", "3", "5", "6"], "expected_output": ["Sim"] },
+    { "input": ["3", "1", "2", "3", "4", "5", "6", "7", "8", "9"], "expected_output": ["Nao"] },
+    { "input": ["2", "1", "2", "2", "1"], "expected_output": ["Sim"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"simetrica\"\nvar\n  m: vetor[1..4, 1..4] de inteiro\n  n, i, j: inteiro\n  sim: logico\ninicio\n  leia(n)\n  para i de 1 ate n faca\n    para j de 1 ate n faca\n      leia(m[i, j])\n    fimpara\n  fimpara\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro m[4][4]\n    inteiro n, i, j\n    logico sim = verdadeiro\n    leia(n)\n    para (i = 0; i < n; i++) {\n      para (j = 0; j < n; j++) {\n        leia(m[i][j])\n      }\n    }\n\n  }\n}"
+  },
+  "tags": ["matriz", "simetria", "validacao", "NxN"]
+}

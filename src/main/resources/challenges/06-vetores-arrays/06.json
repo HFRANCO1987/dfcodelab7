@@ -1,0 +1,79 @@
+{
+  "id": "6.06",
+  "title": "Maior e menor com posicoes",
+  "level": "vetores-arrays",
+  "difficulty": 2,
+  "description": "Leia 20 inteiros em um vetor. Escreva quatro linhas: valor do maior; posicao do maior (1-based); valor do menor; posicao do menor. Se houver empate, use a menor posicao.",
+  "hint": "Guarde nao so o valor mas o indice i quando atualizar maior ou menor.",
+  "test_cases": [
+    {
+      "input": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20"
+      ],
+      "expected_output": [
+        "20",
+        "20",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "input": [
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5"
+      ],
+      "expected_output": [
+        "5",
+        "1",
+        "5",
+        "1"
+      ]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"maior_menor_pos\"\nvar\n  i, pm, pM: inteiro\n  v: vetor[1..20] de inteiro\n  maior, menor: inteiro\ninicio\n  para i de 1 ate 20 faca\n    leia(v[i])\n  fimpara\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro i, pm, pM\n    inteiro v[20]\n    inteiro maior, menor\n    para (i = 0; i < 20; i++) {\n      leia(v[i])\n    }\n\n  }\n}"
+  },
+  "tags": [
+    "vetor",
+    "indice",
+    "medio"
+  ]
+}

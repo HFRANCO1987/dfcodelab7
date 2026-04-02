@@ -1,0 +1,18 @@
+{
+  "id": "4.16",
+  "title": "Quantidade de dígitos",
+  "level": "estruturas-repeticao",
+  "difficulty": 3,
+  "description": "Leia um inteiro positivo N e imprima quantos dígitos ele possui na base decimal (sem sinal).",
+  "hint": "Repita: divida por 10 e conte até o número virar zero; trate N=0 se necessário como um dígito.",
+  "test_cases": [
+    { "input": ["12345"], "expected_output": ["5"] },
+    { "input": ["9"], "expected_output": ["1"] },
+    { "input": ["1000"], "expected_output": ["4"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"contaDigitos\"\nvar\n  n, c: inteiro\ninicio\n  leia(n)\n  // escreva quantidade de digitos\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro n, c\n    leia(n)\n    // conte digitos\n  }\n}"
+  },
+  "tags": ["enquanto", "digitos", "contagem"]
+}

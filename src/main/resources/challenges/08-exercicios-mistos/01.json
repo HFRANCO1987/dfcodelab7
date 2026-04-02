@@ -1,0 +1,17 @@
+{
+  "id": "8.01",
+  "title": "Cadastro de pessoas - media de idades",
+  "level": "exercicios-mistos",
+  "difficulty": 2,
+  "description": "Leia um inteiro N (1 <= N <= 10), depois para cada uma das N pessoas leia nesta ordem: um nome (uma unica palavra sem espacos), uma idade inteira e um salario real. Armazene em vetores ou estruturas. Imprima a media aritmetica das idades com exatamente uma casa decimal (use ponto como separador).",
+  "hint": "Some as idades em acumulador inteiro ou real e divida por N. Formate a saida com uma casa decimal.",
+  "test_cases": [
+    { "input": ["2", "Joao", "30", "1500.50", "Maria", "40", "2200.00"], "expected_output": ["35.0"] },
+    { "input": ["1", "Ana", "25", "1000"], "expected_output": ["25.0"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"cadastropessoas\"\nvar\n  n, i: inteiro\n  idade: vetor[1..10] de inteiro\n  nome: vetor[1..10] de caractere\n  sal: vetor[1..10] de real\n  soma: real\ninicio\n  leia(n)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro n, i\n    inteiro idade[10]\n    cadeia nome[10]\n    real sal[10]\n    real soma = 0.0\n    leia(n)\n\n  }\n}"
+  },
+  "tags": ["vetor", "cadastro", "media", "registros"]
+}

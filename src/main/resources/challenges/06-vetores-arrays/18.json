@@ -1,0 +1,42 @@
+{
+  "id": "6.18",
+  "title": "Mediana de um conjunto",
+  "level": "vetores-arrays",
+  "difficulty": 3,
+  "description": "Leia um inteiro N (1 <= N <= 50) e N numeros reais. Ordene os valores (pode copiar para outro vetor) e escreva a mediana com uma casa decimal. Se N for impar, e o elemento central; se par, a media dos dois centrais.",
+  "hint": "Apos ordenar, se N mod 2 = 1 pegue v[(N+1)/2]; senao media de v[N/2] e v[N/2+1] em indices 1-based.",
+  "test_cases": [
+    {
+      "input": [
+        "3",
+        "3",
+        "1",
+        "2"
+      ],
+      "expected_output": [
+        "2.0"
+      ]
+    },
+    {
+      "input": [
+        "4",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "expected_output": [
+        "2.5"
+      ]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"mediana\"\nvar\n  n, i, j: inteiro\n  v: vetor[1..50] de real\n  aux, med: real\ninicio\n  leia(n)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro n, i, j\n    real v[50]\n    real aux, med\n    leia(n)\n\n  }\n}"
+  },
+  "tags": [
+    "mediana",
+    "ordenacao",
+    "dificil"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "5.04",
+  "title": "Maior valor e media com N leituras",
+  "level": "acumuladores-contadores",
+  "difficulty": 1,
+  "description": "Leia um inteiro N (quantidade). Em seguida leia N numeros reais. Escreva o maior valor lido e a media aritmetica dos N valores (duas linhas: primeiro o maior, depois a media com ate duas casas decimais).",
+  "hint": "Guarde o primeiro valor como maior candidato e compare com os demais. A soma e a media usam todos os N valores.",
+  "test_cases": [
+    {
+      "input": [
+        "3",
+        "10",
+        "20",
+        "30"
+      ],
+      "expected_output": [
+        "30",
+        "20"
+      ]
+    },
+    {
+      "input": [
+        "1",
+        "5.5"
+      ],
+      "expected_output": [
+        "5.5",
+        "5.5"
+      ]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"n_maior_media\"\nvar\n  i, n: inteiro\n  x, soma, media, maior: real\ninicio\n  leia(n)\n  soma <- 0\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro i, n\n    real x, soma, media, maior\n    leia(n)\n    soma = 0.0\n\n  }\n}"
+  },
+  "tags": [
+    "n",
+    "maior",
+    "media",
+    "facil"
+  ]
+}

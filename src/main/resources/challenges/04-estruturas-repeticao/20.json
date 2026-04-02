@@ -1,0 +1,23 @@
+{
+  "id": "4.20",
+  "title": "Adivinhe o número",
+  "level": "estruturas-repeticao",
+  "difficulty": 3,
+  "description": "Leia primeiro o número secreto S (inteiro entre 1 e 100). Depois leia palpites, um por vez, até acertar S. Para cada palpite: se for menor que S, imprima MAIOR; se for maior que S, imprima MENOR; se for igual, imprima ACERTOU e encerre.",
+  "hint": "Use um laço que só termina quando o palpite for igual ao secreto; compare antes de pedir o próximo.",
+  "test_cases": [
+    {
+      "input": ["42", "30", "50", "42"],
+      "expected_output": ["MAIOR", "MENOR", "ACERTOU"]
+    },
+    {
+      "input": ["7", "7"],
+      "expected_output": ["ACERTOU"]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"adivinha\"\nvar\n  s, p: inteiro\ninicio\n  leia(s)\n  // leia palpites ate ACERTOU\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro s, p\n    leia(s)\n    // jogo de adivinhacao\n  }\n}"
+  },
+  "tags": ["enquanto", "jogo", "comparacao"]
+}

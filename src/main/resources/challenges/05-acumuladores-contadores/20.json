@@ -1,0 +1,51 @@
+{
+  "id": "5.20",
+  "title": "Analise financeira receitas e despesas",
+  "level": "acumuladores-contadores",
+  "difficulty": 3,
+  "description": "Leia pares (receita, despesa) reais ate receita e despesa iguais a 0 e 0 (fim). Escreva seis linhas: saldo total (soma receitas - soma despesas) com 2 decimais; maior receita; maior despesa; media das receitas (2 dec.); media das despesas (2 dec.); percentual de economia: 100 * (receitas - despesas) / receitas com 1 dec. (se soma receitas for 0, escreva 0.0).",
+  "hint": "Acumule soma_rec e soma_des. O saldo e a diferenca. Percentual usa receitas no denominador.",
+  "test_cases": [
+    {
+      "input": [
+        "1000",
+        "400",
+        "500",
+        "200",
+        "0",
+        "0"
+      ],
+      "expected_output": [
+        "900",
+        "1000",
+        "400",
+        "750",
+        "300",
+        "60.0"
+      ]
+    },
+    {
+      "input": [
+        "0",
+        "0"
+      ],
+      "expected_output": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0.0"
+      ]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"financeiro\"\nvar\n  rec, des, soma_r, soma_d, saldo, media_r, media_d, pct: real\n  maior_r, maior_d: real\n  n: inteiro\ninicio\n  soma_r <- 0\n  soma_d <- 0\n  n <- 0\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    real rec, des, soma_r, soma_d, saldo, media_r, media_d, pct\n    real maior_r, maior_d\n    inteiro n\n\n  }\n}"
+  },
+  "tags": [
+    "financeiro",
+    "percentual",
+    "dificil"
+  ]
+}

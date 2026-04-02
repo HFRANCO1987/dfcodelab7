@@ -1,0 +1,71 @@
+{
+  "id": "6.02",
+  "title": "Impressao em ordem inversa",
+  "level": "vetores-arrays",
+  "difficulty": 1,
+  "description": "Leia 10 inteiros em um vetor e imprima os elementos do ultimo ao primeiro, um por linha.",
+  "hint": "No segundo laco, i vai de 10 ate 1 com passo -1 (ou indice 9 ate 0).",
+  "test_cases": [
+    {
+      "input": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "expected_output": [
+        "10",
+        "9",
+        "8",
+        "7",
+        "6",
+        "5",
+        "4",
+        "3",
+        "2",
+        "1"
+      ]
+    },
+    {
+      "input": [
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5"
+      ],
+      "expected_output": [
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5"
+      ]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"vetor_inverso\"\nvar\n  i: inteiro\n  v: vetor[1..10] de inteiro\ninicio\n  para i de 1 ate 10 faca\n    leia(v[i])\n  fimpara\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro i\n    inteiro v[10]\n    para (i = 0; i < 10; i++) {\n      leia(v[i])\n    }\n\n  }\n}"
+  },
+  "tags": [
+    "vetor",
+    "indice",
+    "facil"
+  ]
+}

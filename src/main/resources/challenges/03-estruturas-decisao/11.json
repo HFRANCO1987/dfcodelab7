@@ -1,0 +1,18 @@
+{
+  "id": "3.11",
+  "title": "Dia da semana",
+  "level": "estruturas-decisao",
+  "difficulty": 2,
+  "description": "Leia um número inteiro de 1 a 7 e escreva o dia: 1=SEGUNDA, 2=TERCA, 3=QUARTA, 4=QUINTA, 5=SEXTA, 6=SABADO, 7=DOMINGO. Fora desse intervalo, escreva INVALIDO.",
+  "hint": "Escolha entre escolha-caso (switch) ou vários se-senao encadeados.",
+  "test_cases": [
+    { "input": ["1"], "expected_output": ["SEGUNDA"] },
+    { "input": ["7"], "expected_output": ["DOMINGO"] },
+    { "input": ["0"], "expected_output": ["INVALIDO"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"diaSemana\"\nvar\n  d: inteiro\ninicio\n  leia(d)\n  // escreva o dia ou INVALIDO\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro d\n    leia(d)\n    // escreva o dia ou INVALIDO\n  }\n}"
+  },
+  "tags": ["escolha", "menu", "switch"]
+}

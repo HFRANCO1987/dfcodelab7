@@ -1,0 +1,17 @@
+{
+  "id": "8.09",
+  "title": "Estacionamento - valor a pagar",
+  "level": "exercicios-mistos",
+  "difficulty": 3,
+  "description": "Leia tres inteiros: hora de entrada (0-23), hora de saida (0-23) e tarifa por hora em centavos. A saida e sempre >= entrada no mesmo dia. O tempo e cobrado em horas cheias: diferenca (saida - entrada), minimo 1 hora se diferenca for 0 trate como 1. Valor total = horas * tarifa. Imprima o total em centavos como inteiro.",
+  "hint": "h = saida - entrada; se h < 1 use 1; total = h * tarifa.",
+  "test_cases": [
+    { "input": ["8", "12", "500"], "expected_output": ["2000"] },
+    { "input": ["10", "10", "300"], "expected_output": ["300"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"estacionamento\"\nvar\n  he, hs, tarifa, horas, total: inteiro\ninicio\n  leia(he)\n  leia(hs)\n  leia(tarifa)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro he, hs, tarifa, horas, total\n    leia(he)\n    leia(hs)\n    leia(tarifa)\n\n  }\n}"
+  },
+  "tags": ["estacionamento", "cobranca", "tempo", "simulacao"]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "7.14",
+  "title": "Maior soma em caminho (canto a canto)",
+  "level": "matrizes",
+  "difficulty": 2,
+  "description": "Leia 100 inteiros nao negativos para uma matriz 10x10, linha a linha. Considere caminhos do canto superior esquerdo (0,0) ao inferior direito (9,9) movendo apenas para baixo ou para a direita. Some os valores das celulas visitadas (incluindo inicio e fim). Imprima a maior soma possivel.",
+  "hint": "Programacao dinamica: dp[i][j] = m[i][j] + max(dp[i-1][j], dp[i][j-1]), tratando bordas.",
+  "test_cases": [
+    { "input": ["1", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "1", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "1", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "1", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "1", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "1", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "1", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "1", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "1", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "1"], "expected_output": ["10"] },
+    { "input": ["2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2", "2"], "expected_output": ["38"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"caminhomax\"\nvar\n  m: vetor[1..10, 1..10] de inteiro\n  dp: vetor[1..10, 1..10] de inteiro\n  i, j: inteiro\ninicio\n  para i de 1 ate 10 faca\n    para j de 1 ate 10 faca\n      leia(m[i, j])\n    fimpara\n  fimpara\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro m[10][10], dp[10][10]\n    inteiro i, j\n    para (i = 0; i < 10; i++) {\n      para (j = 0; j < 10; j++) {\n        leia(m[i][j])\n      }\n    }\n\n  }\n}"
+  },
+  "tags": ["matriz", "programacao-dinamica", "caminho", "10x10"]
+}

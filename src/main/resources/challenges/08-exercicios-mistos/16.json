@@ -1,0 +1,17 @@
+{
+  "id": "8.16",
+  "title": "Menor caminho em mapa (A* com heuristica zero)",
+  "level": "exercicios-mistos",
+  "difficulty": 3,
+  "description": "Leia N e M, depois grade NxM (0 livre, 1 obstaculo), depois sr sc er ec em base 0. Encontre o menor numero de passos em 4 direcoes de (sr,sc) a (er,ec). Implemente busca A* usando heuristica h sempre zero (equivale a Dijkstra/BFS em grade nao ponderada). Imprima o comprimento minimo em arestas ou -1 se impossivel.",
+  "hint": "Com h=0, expanda em ordem de menor custo g acumulado; para pesos unitarios, fila por g funciona como BFS.",
+  "test_cases": [
+    { "input": ["2", "2", "0", "0", "0", "0", "0", "0", "1", "1"], "expected_output": ["2"] },
+    { "input": ["2", "2", "0", "1", "1", "0", "0", "0", "1", "1"], "expected_output": ["-1"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"astarmapa\"\nvar\n  g: vetor[1..15, 1..15] de inteiro\n  n, m, sr, sc, er, ec, i, j: inteiro\ninicio\n  leia(n)\n  leia(m)\n  para i de 1 ate n faca\n    para j de 1 ate m faca\n      leia(g[i, j])\n    fimpara\n  fimpara\n  leia(sr)\n  leia(sc)\n  leia(er)\n  leia(ec)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro g[15][15]\n    inteiro n, m, sr, sc, er, ec, i, j\n    leia(n)\n    leia(m)\n    para (i = 0; i < n; i++) {\n      para (j = 0; j < m; j++) {\n        leia(g[i][j])\n      }\n    }\n    leia(sr)\n    leia(sc)\n    leia(er)\n    leia(ec)\n\n  }\n}"
+  },
+  "tags": ["a-star", "mapa", "matriz", "caminho-minimo"]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "3.18",
+  "title": "Data válida",
+  "level": "estruturas-decisao",
+  "difficulty": 3,
+  "description": "Leia três inteiros: dia, mês e ano (calendário gregoriano). Verifique se formam uma data válida. Considere anos bissextos: divisível por 400, ou por 4 mas não por 100. Escreva VALIDA ou INVALIDA.",
+  "hint": "Primeiro valide mês (1–12); depois o número de dias do mês; em fevereiro use 29 só se o ano for bissexto.",
+  "test_cases": [
+    { "input": ["15", "6", "2024"], "expected_output": ["VALIDA"] },
+    { "input": ["29", "2", "2024"], "expected_output": ["VALIDA"] },
+    { "input": ["29", "2", "2023"], "expected_output": ["INVALIDA"] },
+    { "input": ["31", "4", "2025"], "expected_output": ["INVALIDA"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"dataValida\"\nvar\n  dia, mes, ano: inteiro\ninicio\n  leia(dia)\n  leia(mes)\n  leia(ano)\n  // escreva VALIDA ou INVALIDA\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro dia, mes, ano\n    leia(dia)\n    leia(mes)\n    leia(ano)\n    // valide a data\n  }\n}"
+  },
+  "tags": ["data", "bissexto", "validacao"]
+}

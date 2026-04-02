@@ -1,0 +1,19 @@
+{
+  "id": "3.15",
+  "title": "Regra de aposentadoria",
+  "level": "estruturas-decisao",
+  "difficulty": 3,
+  "description": "Leia idade (anos) e anos trabalhados (inteiro). A pessoa pode aposentar se: idade >= 65, OU anos trabalhados >= 30, OU (idade >= 60 E anos trabalhados >= 25). Escreva SIM ou NAO.",
+  "hint": "Monte a condição com OU e E usando parênteses para o último caso composto.",
+  "test_cases": [
+    { "input": ["66", "10"], "expected_output": ["SIM"] },
+    { "input": ["40", "30"], "expected_output": ["SIM"] },
+    { "input": ["60", "25"], "expected_output": ["SIM"] },
+    { "input": ["59", "24"], "expected_output": ["NAO"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"aposentadoria\"\nvar\n  idade, anos: inteiro\ninicio\n  leia(idade)\n  leia(anos)\n  // escreva SIM ou NAO\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro idade, anos\n    leia(idade)\n    leia(anos)\n    // escreva SIM ou NAO\n  }\n}"
+  },
+  "tags": ["logica", "e-ou", "composto"]
+}

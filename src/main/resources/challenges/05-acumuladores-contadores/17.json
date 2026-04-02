@@ -1,0 +1,46 @@
+{
+  "id": "5.17",
+  "title": "Estatisticas de prova",
+  "level": "acumuladores-contadores",
+  "difficulty": 3,
+  "description": "Leia um inteiro N e em seguida N notas reais. Calcule a media, a maior e a menor nota. Escreva cinco linhas: media (2 decimais); maior; menor; quantidade de notas estritamente acima da media; desvio padrao populacional sqrt(sum((xi-media)^2)/N) com tres casas decimais. Se N=0, escreva 0 em todas as linhas.",
+  "hint": "Primeiro leia todas as notas ou use dois passos: um para media e outro para variancia, ou armazene em vetor. Desvio padrao populacional divide por N.",
+  "test_cases": [
+    {
+      "input": [
+        "3",
+        "7",
+        "8",
+        "9"
+      ],
+      "expected_output": [
+        "8",
+        "9",
+        "7",
+        "1",
+        "0.816"
+      ]
+    },
+    {
+      "input": [
+        "0"
+      ],
+      "expected_output": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"stats_prova\"\nvar\n  i, n, acima: inteiro\n  nota, soma, media, maior, menor, varp, dp: real\ninicio\n  leia(n)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro i, n, acima\n    real nota, soma, media, maior, menor, varp, dp\n    leia(n)\n\n  }\n}"
+  },
+  "tags": [
+    "desvio",
+    "media",
+    "dificil"
+  ]
+}

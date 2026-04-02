@@ -1,0 +1,17 @@
+{
+  "id": "1.16",
+  "title": "Etiqueta de produto",
+  "level": "entrada-saida",
+  "difficulty": 2,
+  "description": "Leia o nome de um produto (uma palavra) e o preco (real). Exiba uma linha: Produto: NOME | Preco: R$ X.XX com o preco sempre com duas casas decimais e ponto como separador decimal.",
+  "hint": "Leia nome e preco. Formate a saida fixando duas casas no valor monetario.",
+  "test_cases": [
+    { "input": ["Arroz", "12.5"], "expected_output": ["Produto: Arroz | Preco: R$ 12.50"] },
+    { "input": ["Feijao", "8"], "expected_output": ["Produto: Feijao | Preco: R$ 8.00"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"etiqueta\"\nvar\n  nome: caractere\n  preco: real\ninicio\n  leia(nome)\n  leia(preco)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    cadeia nome\n    real preco\n    leia(nome)\n    leia(preco)\n\n  }\n}"
+  },
+  "tags": ["entrada", "saida", "real", "formatacao"]
+}

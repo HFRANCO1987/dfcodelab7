@@ -1,0 +1,19 @@
+{
+  "id": "4.19",
+  "title": "Números perfeitos",
+  "level": "estruturas-repeticao",
+  "difficulty": 3,
+  "description": "Imprima todos os números perfeitos menores que 1000, um por linha. Um número perfeito é igual à soma dos seus divisores positivos próprios (ex.: 6 = 1+2+3).",
+  "hint": "Para cada candidato de 1 a 999, some os divisores estritos e compare com o próprio número.",
+  "test_cases": [
+    {
+      "input": [],
+      "expected_output": ["6", "28", "496"]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"perfeitos\"\nvar\n  n, s, d: inteiro\ninicio\n  // perfeitos < 1000\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro n, s, d\n    // numeros perfeitos\n  }\n}"
+  },
+  "tags": ["aninhado", "divisores", "matematica"]
+}

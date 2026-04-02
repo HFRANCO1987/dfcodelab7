@@ -1,0 +1,628 @@
+/*
+ * DFCODELAB — Matrix theme (dark IDE, green accents)
+ * Palette mirrors ThemePalette.java
+ */
+
+/* -------------------------------------------------------------------------- */
+/* Root & typography                                                          */
+/* -------------------------------------------------------------------------- */
+
+.root {
+    -fx-background-color: rgb(10, 15, 13);
+    -fx-text-fill: rgb(184, 240, 200);
+    -fx-font-family: "JetBrains Mono", "Fira Code", "Cascadia Code", "Consolas", monospace;
+    -fx-font-size: 13px;
+    -fx-focus-color: rgb(57, 255, 102);
+    -fx-faint-focus-color: rgba(57, 255, 102, 0.25);
+}
+
+/* -------------------------------------------------------------------------- */
+/* SplitPane                                                                  */
+/* -------------------------------------------------------------------------- */
+
+.split-pane {
+    -fx-background-color: rgb(6, 12, 20);
+    -fx-padding: 0;
+}
+
+.split-pane > .split-pane-divider {
+    -fx-background-color: rgb(19, 48, 38);
+    -fx-padding: 0 1 0 1;
+}
+
+.split-pane:horizontal > .split-pane-divider {
+    -fx-pref-width: 3px;
+}
+
+.split-pane:vertical > .split-pane-divider {
+    -fx-pref-height: 3px;
+}
+
+.split-pane > .split-pane-divider:hover {
+    -fx-background-color: rgba(57, 255, 102, 0.35);
+}
+
+/* -------------------------------------------------------------------------- */
+/* Editor (RichTextFX CodeArea) — .editor-area                                */
+/* -------------------------------------------------------------------------- */
+
+.editor-area {
+    -fx-background-color: rgb(10, 15, 13);
+    -fx-text-fill: rgb(184, 240, 200);
+    -fx-font-family: "JetBrains Mono", "Fira Code", "Cascadia Code", "Consolas", monospace;
+    -fx-font-size: 14px;
+    -fx-highlight-fill: rgb(114, 176, 234);
+    -fx-highlight-text-fill: rgb(6, 12, 20);
+}
+
+.editor-area .content {
+    -fx-background-color: rgb(10, 15, 13);
+}
+
+.editor-area .paragraph-box {
+    -fx-background-color: rgb(10, 15, 13);
+}
+
+.editor-area .paragraph-box:caret-line {
+    -fx-background-color: rgb(16, 26, 20);
+}
+
+.editor-area .exec-line {
+    -fx-background-color: rgba(57, 255, 102, 0.14);
+}
+
+/* RichTextFX / CodeArea internals */
+.code-area {
+    -fx-background-color: rgb(10, 15, 13);
+    -fx-text-fill: rgb(184, 240, 200);
+    -fx-font-family: "JetBrains Mono", "Fira Code", "Cascadia Code", "Consolas", monospace;
+    -fx-font-size: 14px;
+}
+
+.code-area .caret {
+    -fx-stroke: rgb(57, 255, 102);
+    -fx-stroke-width: 1.5px;
+}
+
+.code-area .selection-shape {
+    -fx-fill: rgb(114, 176, 234);
+}
+
+.code-area .text {
+    -fx-fill: rgb(184, 240, 200);
+}
+
+.lineno {
+    -fx-background-color: rgb(10, 15, 13);
+    -fx-text-fill: rgb(50, 72, 56);
+    -fx-font-family: "JetBrains Mono", "Fira Code", "Cascadia Code", "Consolas", monospace;
+    -fx-font-size: 13px;
+}
+
+.lineno:current-line {
+    -fx-text-fill: rgb(93, 255, 154);
+    -fx-font-weight: bold;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Syntax highlighting (StyleSpans style classes)                             */
+/* Scoped under .editor-area to override .code-area .text specificity         */
+/* -------------------------------------------------------------------------- */
+
+.editor-area .default-text {
+    -fx-fill: rgb(184, 240, 200);
+}
+
+.editor-area .keyword {
+    -fx-fill: rgb(122, 233, 255);
+    -fx-font-weight: bold;
+}
+
+.editor-area .string {
+    -fx-fill: rgb(255, 200, 102);
+}
+
+.editor-area .number {
+    -fx-fill: rgb(255, 150, 68);
+}
+
+.editor-area .comment {
+    -fx-fill: rgb(61, 92, 74);
+    -fx-font-style: italic;
+}
+
+.editor-area .operator {
+    -fx-fill: rgb(0, 255, 255);
+}
+
+.editor-area .type-keyword {
+    -fx-fill: rgb(172, 128, 255);
+}
+
+.editor-area .io-keyword {
+    -fx-fill: rgb(93, 255, 154);
+    -fx-font-weight: bold;
+}
+
+.editor-area .logic-keyword {
+    -fx-fill: rgb(255, 128, 200);
+    -fx-font-weight: bold;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Console                                                                    */
+/* -------------------------------------------------------------------------- */
+
+.console-area {
+    -fx-background-color: rgb(6, 12, 20);
+    -fx-text-fill: rgb(184, 240, 200);
+    -fx-font-family: "JetBrains Mono", "Fira Code", "Cascadia Code", "Consolas", monospace;
+    -fx-font-size: 13px;
+    -fx-highlight-fill: rgb(114, 176, 234);
+    -fx-highlight-text-fill: rgb(6, 12, 20);
+}
+
+.console-area .content {
+    -fx-background-color: rgb(6, 12, 20);
+}
+
+/* -------------------------------------------------------------------------- */
+/* Challenge panels                                                           */
+/* -------------------------------------------------------------------------- */
+
+.challenge-list,
+.challenge-detail {
+    -fx-background-color: rgb(10, 15, 13);
+    -fx-border-color: rgb(19, 48, 38);
+    -fx-border-width: 1px;
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+    -fx-padding: 8px;
+}
+
+.challenge-list:focused,
+.challenge-detail:focused {
+    -fx-border-color: rgb(57, 255, 102);
+    -fx-effect: dropshadow(gaussian, rgba(57, 255, 102, 0.25), 8, 0.2, 0, 0);
+}
+
+/* -------------------------------------------------------------------------- */
+/* TableView — .variable-table                                                */
+/* -------------------------------------------------------------------------- */
+
+.variable-table {
+    -fx-background-color: rgb(6, 12, 20);
+    -fx-border-color: rgb(19, 48, 38);
+    -fx-border-width: 1px;
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+}
+
+.variable-table:focused {
+    -fx-border-color: rgb(57, 255, 102);
+}
+
+.variable-table .column-header-background {
+    -fx-background-color: rgb(16, 26, 20);
+}
+
+.variable-table .column-header,
+.variable-table .filler {
+    -fx-size: 32px;
+    -fx-border-color: transparent rgb(19, 48, 38) rgb(19, 48, 38) transparent;
+    -fx-border-width: 0 1 1 0;
+}
+
+.variable-table .column-header .label {
+    -fx-text-fill: rgb(0, 0, 0);
+    -fx-font-weight: bold;
+    -fx-font-size: 11px;
+}
+
+.variable-table .table-cell {
+    -fx-background-color: rgb(10, 15, 13);
+    -fx-text-fill: rgb(184, 240, 200);
+    -fx-border-color: transparent rgb(19, 48, 38) rgb(19, 48, 38) transparent;
+    -fx-padding: 4px 6px;
+    -fx-font-size: 11px;
+}
+
+.variable-table .table-row-cell:odd .table-cell {
+    -fx-background-color: rgb(12, 18, 15);
+}
+
+.variable-table .table-row-cell:selected .table-cell {
+    -fx-background-color: rgb(114, 176, 234);
+    -fx-text-fill: rgb(6, 12, 20);
+}
+
+.variable-table .table-row-cell:hover .table-cell {
+    -fx-background-color: rgb(16, 26, 20);
+}
+
+.variable-table .table-row-cell:selected:hover .table-cell {
+    -fx-background-color: rgb(100, 165, 220);
+    -fx-text-fill: rgb(6, 12, 20);
+}
+
+.variable-table .scroll-bar:vertical,
+.variable-table .scroll-bar:horizontal {
+    -fx-background-color: rgb(6, 12, 20);
+}
+
+/* -------------------------------------------------------------------------- */
+/* ScrollBar (global)                                                         */
+/* -------------------------------------------------------------------------- */
+
+.scroll-bar {
+    -fx-background-color: rgb(6, 12, 20);
+    -fx-pref-width: 10px;
+    -fx-pref-height: 10px;
+}
+
+.scroll-bar:horizontal {
+    -fx-pref-height: 10px;
+}
+
+.scroll-bar:vertical {
+    -fx-pref-width: 10px;
+}
+
+.scroll-bar .track {
+    -fx-background-color: rgb(10, 15, 13);
+    -fx-background-radius: 4px;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: rgb(50, 72, 56);
+    -fx-background-radius: 4px;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: rgb(61, 92, 74);
+}
+
+.scroll-bar .thumb:pressed {
+    -fx-background-color: rgb(57, 255, 102);
+}
+
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-pref-width: 0;
+    -fx-pref-height: 0;
+    -fx-padding: 0;
+    -fx-opacity: 0;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Button                                                                     */
+/* -------------------------------------------------------------------------- */
+
+.button {
+    -fx-background-color: rgb(16, 26, 20);
+    -fx-text-fill: rgb(57, 255, 102);
+    -fx-border-color: rgb(19, 48, 38);
+    -fx-border-width: 1px;
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+    -fx-padding: 8px 16px;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-border-color: rgb(57, 255, 102);
+    -fx-background-color: rgb(19, 48, 38);
+    -fx-text-fill: rgb(93, 255, 154);
+}
+
+.button:pressed {
+    -fx-background-color: rgb(10, 15, 13);
+    -fx-border-color: rgb(122, 233, 255);
+    -fx-text-fill: rgb(122, 233, 255);
+}
+
+.button:focused {
+    -fx-border-color: rgb(57, 255, 102);
+}
+
+.button:disabled {
+    -fx-opacity: 0.45;
+    -fx-text-fill: rgb(61, 92, 74);
+    -fx-border-color: rgb(19, 48, 38);
+}
+
+/* -------------------------------------------------------------------------- */
+/* Label                                                                      */
+/* -------------------------------------------------------------------------- */
+
+.label {
+    -fx-text-fill: rgb(184, 240, 200);
+}
+
+.label.muted {
+    -fx-text-fill: rgb(61, 92, 74);
+}
+
+.label.accent {
+    -fx-text-fill: rgb(57, 255, 102);
+    -fx-font-weight: bold;
+}
+
+.label.warn {
+    -fx-text-fill: rgb(255, 200, 0);
+}
+
+.label.error {
+    -fx-text-fill: rgb(255, 90, 90);
+}
+
+.label.success {
+    -fx-text-fill: rgb(93, 255, 154);
+}
+
+/* -------------------------------------------------------------------------- */
+/* Status & header bars                                                       */
+/* -------------------------------------------------------------------------- */
+
+.status-bar {
+    -fx-background-color: rgb(6, 12, 20);
+    -fx-border-color: rgb(19, 48, 38);
+    -fx-border-width: 1 0 0 0;
+    -fx-padding: 6px 12px;
+    -fx-alignment: center-left;
+}
+
+.status-bar .label {
+    -fx-text-fill: rgb(61, 92, 74);
+    -fx-font-size: 12px;
+}
+
+.header-bar {
+    -fx-background-color: rgb(6, 12, 20);
+    -fx-border-color: rgb(19, 48, 38);
+    -fx-border-width: 0 0 1 0;
+    -fx-padding: 10px 14px;
+    -fx-alignment: center-left;
+    -fx-spacing: 12px;
+}
+
+.header-bar .label {
+    -fx-text-fill: rgb(57, 255, 102);
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+
+.header-bar .separator .line {
+    -fx-border-color: rgb(19, 48, 38);
+    -fx-border-width: 0 1 0 0;
+}
+
+.status-indicator {
+    -fx-padding: 3 16;
+    -fx-background-radius: 4;
+    -fx-border-radius: 4;
+    -fx-border-width: 1;
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+}
+
+/* -------------------------------------------------------------------------- */
+/* TitledPane / Accordion                                                     */
+/* -------------------------------------------------------------------------- */
+
+.titled-pane {
+    -fx-text-fill: rgb(184, 240, 200);
+}
+
+.titled-pane > .title {
+    -fx-background-color: rgb(16, 26, 20);
+    -fx-border-color: rgb(19, 48, 38);
+    -fx-border-width: 1px;
+    -fx-border-radius: 4px 4px 0 0;
+    -fx-background-radius: 4px 4px 0 0;
+    -fx-padding: 8px 12px;
+}
+
+.titled-pane > .title:hover {
+    -fx-background-color: rgb(19, 48, 38);
+}
+
+.titled-pane > .title > .arrow-button {
+    -fx-background-color: transparent;
+}
+
+.titled-pane > .title > .arrow-button .arrow {
+    -fx-background-color: rgb(57, 255, 102);
+}
+
+.titled-pane:focused > .title {
+    -fx-border-color: rgb(57, 255, 102);
+}
+
+.titled-pane > *.content {
+    -fx-background-color: rgb(10, 15, 13);
+    -fx-border-color: rgb(19, 48, 38);
+    -fx-border-width: 0 1 1 1;
+    -fx-border-radius: 0 0 4px 4px;
+    -fx-background-radius: 0 0 4px 4px;
+    -fx-padding: 10px;
+}
+
+.accordion {
+    -fx-background-color: transparent;
+}
+
+/* -------------------------------------------------------------------------- */
+/* ListView                                                                   */
+/* -------------------------------------------------------------------------- */
+
+.list-view {
+    -fx-background-color: rgb(10, 15, 13);
+    -fx-border-color: rgb(19, 48, 38);
+    -fx-border-width: 1px;
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+    -fx-padding: 2px;
+}
+
+.list-view:focused {
+    -fx-border-color: rgb(57, 255, 102);
+}
+
+.list-view .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: rgb(184, 240, 200);
+    -fx-padding: 8px 10px;
+}
+
+.list-view .list-cell:odd {
+    -fx-background-color: rgba(16, 26, 20, 0.5);
+}
+
+.list-view .list-cell:hover {
+    -fx-background-color: rgb(16, 26, 20);
+}
+
+.list-view .list-cell:selected {
+    -fx-background-color: rgb(114, 176, 234);
+    -fx-text-fill: rgb(6, 12, 20);
+}
+
+.list-view .list-cell:selected:hover {
+    -fx-background-color: rgb(100, 165, 220);
+}
+
+.list-view .scroll-bar {
+    -fx-background-color: rgb(10, 15, 13);
+}
+
+/* -------------------------------------------------------------------------- */
+/* TabPane & Tab                                                              */
+/* -------------------------------------------------------------------------- */
+
+.tab-pane {
+    -fx-background-color: rgb(6, 12, 20);
+    -fx-tab-min-width: 80px;
+}
+
+.tab-pane > .tab-header-area {
+    -fx-padding: 4px 4px 0 4px;
+    -fx-background-color: rgb(6, 12, 20);
+}
+
+.tab-pane > .tab-header-area > .tab-header-background {
+    -fx-background-color: rgb(6, 12, 20);
+}
+
+.tab-pane > .tab-header-area > .headers-region > .tab {
+    -fx-background-color: rgb(16, 26, 20);
+    -fx-background-radius: 4px 4px 0 0;
+    -fx-border-color: rgb(19, 48, 38) rgb(19, 48, 38) transparent rgb(19, 48, 38);
+    -fx-border-width: 1 1 0 1;
+    -fx-padding: 8px 14px;
+}
+
+.tab-pane > .tab-header-area > .headers-region > .tab .tab-label {
+    -fx-text-fill: rgb(61, 92, 74);
+}
+
+.tab-pane > .tab-header-area > .headers-region > .tab:selected {
+    -fx-background-color: rgb(10, 15, 13);
+    -fx-border-color: rgb(57, 255, 102) rgb(19, 48, 38) transparent rgb(19, 48, 38);
+}
+
+.tab-pane > .tab-header-area > .headers-region > .tab:selected .tab-label {
+    -fx-text-fill: rgb(57, 255, 102);
+    -fx-font-weight: bold;
+}
+
+.tab-pane > .tab-header-area > .headers-region > .tab:hover {
+    -fx-background-color: rgb(19, 48, 38);
+}
+
+.tab-pane > .tab-header-area > .headers-region > .tab:hover .tab-label {
+    -fx-text-fill: rgb(184, 240, 200);
+}
+
+.tab-pane > .tab-content-area {
+    -fx-background-color: rgb(10, 15, 13);
+    -fx-border-color: rgb(19, 48, 38);
+    -fx-border-width: 1px;
+    -fx-border-radius: 0 0 4px 4px;
+    -fx-background-radius: 0 0 4px 4px;
+    -fx-padding: 0;
+}
+
+/* -------------------------------------------------------------------------- */
+/* TextField / ComboBox / misc inputs                                         */
+/* -------------------------------------------------------------------------- */
+
+.text-field,
+.text-area {
+    -fx-background-color: rgb(6, 12, 20);
+    -fx-text-fill: rgb(184, 240, 200);
+    -fx-border-color: rgb(19, 48, 38);
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+    -fx-padding: 8px;
+}
+
+.text-field:focused,
+.text-area:focused {
+    -fx-border-color: rgb(57, 255, 102);
+}
+
+.combo-box-base {
+    -fx-background-color: rgb(16, 26, 20);
+    -fx-border-color: rgb(19, 48, 38);
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+}
+
+.combo-box-base > .list-cell {
+    -fx-text-fill: rgb(184, 240, 200);
+}
+
+.combo-box-popup > .list-view {
+    -fx-background-color: rgb(10, 15, 13);
+}
+
+/* -------------------------------------------------------------------------- */
+/* ToolBar, MenuBar (optional polish)                                         */
+/* -------------------------------------------------------------------------- */
+
+.tool-bar {
+    -fx-background-color: rgb(6, 12, 20);
+    -fx-border-color: rgb(19, 48, 38);
+    -fx-border-width: 0 0 1 0;
+    -fx-padding: 6px 10px;
+}
+
+.menu-bar {
+    -fx-background-color: rgb(6, 12, 20);
+    -fx-border-color: rgb(19, 48, 38);
+    -fx-border-width: 0 0 1 0;
+}
+
+.menu-bar .label {
+    -fx-text-fill: rgb(184, 240, 200);
+}
+
+.menu-item .label {
+    -fx-text-fill: rgb(184, 240, 200);
+}
+
+.context-menu {
+    -fx-background-color: rgb(10, 15, 13);
+    -fx-border-color: rgb(19, 48, 38);
+}
+
+.menu-item:focused,
+.menu-item:hover {
+    -fx-background-color: rgb(19, 48, 38);
+}
+
+.menu-item:focused .label,
+.menu-item:hover .label {
+    -fx-text-fill: rgb(57, 255, 102);
+}

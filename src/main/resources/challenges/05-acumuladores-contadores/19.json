@@ -1,0 +1,50 @@
+{
+  "id": "5.19",
+  "title": "Dados meteorologicos",
+  "level": "acumuladores-contadores",
+  "difficulty": 3,
+  "description": "Leia um inteiro D (dias) e em seguida D temperaturas reais. Escreva cinco linhas: media com duas casas; maior temperatura; menor; quantidade de dias com temperatura estritamente maior que 30; amplitude (maior - menor) com duas casas. Se D=0, escreva 0 em todas.",
+  "hint": "Amplitude e a diferenca entre maximo e minimo do periodo.",
+  "test_cases": [
+    {
+      "input": [
+        "7",
+        "28",
+        "32",
+        "31",
+        "29",
+        "35",
+        "33",
+        "25"
+      ],
+      "expected_output": [
+        "30.43",
+        "35",
+        "25",
+        "4",
+        "10.00"
+      ]
+    },
+    {
+      "input": [
+        "0"
+      ],
+      "expected_output": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"meteorologia\"\nvar\n  i, d, acima: inteiro\n  t, soma, media, maior, menor, amp: real\ninicio\n  leia(d)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro i, d, acima\n    real t, soma, media, maior, menor, amp\n    leia(d)\n\n  }\n}"
+  },
+  "tags": [
+    "clima",
+    "amplitude",
+    "dificil"
+  ]
+}

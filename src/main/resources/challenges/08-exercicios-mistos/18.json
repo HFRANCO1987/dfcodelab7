@@ -1,0 +1,17 @@
+{
+  "id": "8.18",
+  "title": "Caixeiro viajante - tour minimo (N=4)",
+  "level": "exercicios-mistos",
+  "difficulty": 3,
+  "description": "Leia matriz simetrica 4x4 de distancias inteiras entre cidades 0 a 3 (linha a linha, diagonal zero). Calcule o comprimento minimo de um tour que visita cada cidade exatamente uma vez e retorna a cidade inicial (ciclo hamiltoniano minimo). Imprima esse comprimento minimo (forca bruta ou algoritmo genetico; o teste valida o otimo exato).",
+  "hint": "Para N=4 sao (4-1)!/2 = 3 permutacoes distintas de rotas; avalie todas ou use AG que convirja ao otimo conhecido.",
+  "test_cases": [
+    { "input": ["0", "2", "9", "10", "2", "0", "6", "4", "9", "6", "0", "8", "10", "4", "8", "0"], "expected_output": ["23"] },
+    { "input": ["0", "1", "1", "1", "1", "0", "1", "1", "1", "1", "0", "1", "1", "1", "1", "0"], "expected_output": ["4"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"tsp\"\nvar\n  d: vetor[1..4, 1..4] de inteiro\n  i, j: inteiro\ninicio\n  para i de 1 ate 4 faca\n    para j de 1 ate 4 faca\n      leia(d[i, j])\n    fimpara\n  fimpara\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro d[4][4]\n    inteiro i, j\n    para (i = 0; i < 4; i++) {\n      para (j = 0; j < 4; j++) {\n        leia(d[i][j])\n      }\n    }\n\n  }\n}"
+  },
+  "tags": ["tsp", "algoritmo-genetico", "otimizacao", "matriz"]
+}

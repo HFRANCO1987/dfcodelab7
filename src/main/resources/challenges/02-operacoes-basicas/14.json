@@ -1,0 +1,17 @@
+{
+  "id": "2.14",
+  "title": "Volume da esfera",
+  "level": "operacoes-basicas",
+  "difficulty": 2,
+  "description": "Leia o raio r (real) de uma esfera. Calcule o volume V = (4/3) * pi * r^3 com pi = 3.14159. Exiba o volume com duas casas decimais.",
+  "hint": "pi <- 3.14159; v <- (4/3) * pi * r ^ 3 com r real (o 4/3 ja em contexto real) ou v <- 4.0 / 3.0 * pi * pot(r, 3) usando a funcao embutida pot(base, expoente). Saida escreval(v:0:2). pot evita repetir r*r*r.",
+  "test_cases": [
+    { "input": ["3"], "expected_output": ["113.10"] },
+    { "input": ["1"], "expected_output": ["4.19"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"volumeesfera\"\nvar\n  r, v, pi: real\ninicio\n  pi <- 3.14159\n  leia(r)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    real r, v, pi\n    pi = 3.14159\n    leia(r)\n\n  }\n}"
+  },
+  "tags": ["volume", "esfera", "geometria", "pi"]
+}

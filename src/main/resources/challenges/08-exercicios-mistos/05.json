@@ -1,0 +1,17 @@
+{
+  "id": "8.05",
+  "title": "Simulador de elevador",
+  "level": "exercicios-mistos",
+  "difficulty": 2,
+  "description": "Elevador comeca no andar 0, capacidade maxima C pessoas (inicialmente vazio). Leia C e depois uma sequencia de comandos ate F: E N (entram N pessoas), S N (saem N pessoas), F (fim). N nunca negativo. O elevador nao pode ter mais de C nem menos que 0 pessoas (ignore excesso ou saida invalida). Apos F, imprima o andar nao muda neste exercicio - imprima apenas o numero de pessoas dentro do elevador.",
+  "hint": "Mantenha ocupacao atual; apos E faca min(C, ocup+N), apos S faca max(0, ocup-N).",
+  "test_cases": [
+    { "input": ["8", "E", "5", "E", "10", "S", "3", "F"], "expected_output": ["5"] },
+    { "input": ["4", "E", "6", "S", "2", "F"], "expected_output": ["2"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"elevador\"\nvar\n  cap, ocup, n: inteiro\n  cmd: caractere\ninicio\n  leia(cap)\n  ocup <- 0\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro cap, ocup = 0, n\n    cadeia cmd\n    leia(cap)\n\n  }\n}"
+  },
+  "tags": ["simulacao", "elevador", "capacidade", "comandos"]
+}

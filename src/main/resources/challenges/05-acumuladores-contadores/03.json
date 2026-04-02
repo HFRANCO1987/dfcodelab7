@@ -1,0 +1,53 @@
+{
+  "id": "5.03",
+  "title": "Soma dos valores inferiores a 40",
+  "level": "acumuladores-contadores",
+  "difficulty": 1,
+  "description": "Leia 10 numeros reais. Some apenas os que forem estritamente inferiores a 40 e escreva o resultado.",
+  "hint": "Dentro do laco, apos ler n, use se n < 40 entao soma <- soma + n.",
+  "test_cases": [
+    {
+      "input": [
+        "10",
+        "50",
+        "30",
+        "60",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5"
+      ],
+      "expected_output": [
+        "80"
+      ]
+    },
+    {
+      "input": [
+        "100",
+        "100",
+        "100",
+        "100",
+        "100",
+        "100",
+        "100",
+        "100",
+        "100",
+        "100"
+      ],
+      "expected_output": [
+        "0"
+      ]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"soma_menores_40\"\nvar\n  i: inteiro\n  n, soma: real\ninicio\n  soma <- 0\n  para i de 1 ate 10 faca\n    leia(n)\n\n  fimpara\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro i\n    real n, soma\n    soma = 0.0\n    para (i = 1; i <= 10; i++) {\n      leia(n)\n\n    }\n\n  }\n}"
+  },
+  "tags": [
+    "condicional",
+    "acumulador",
+    "facil"
+  ]
+}

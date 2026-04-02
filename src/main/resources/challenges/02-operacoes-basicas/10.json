@@ -1,0 +1,17 @@
+{
+  "id": "2.10",
+  "title": "Area do trapezio",
+  "level": "operacoes-basicas",
+  "difficulty": 2,
+  "description": "Leia a base maior B, a base menor b e a altura h (reais) de um trapezio. Calcule A = (B + b) * h / 2. Exiba com duas casas decimais.",
+  "hint": "Some as bases, multiplique pela altura e divida por 2. Use parenteses na soma.",
+  "test_cases": [
+    { "input": ["10", "4", "3"], "expected_output": ["21.00"] },
+    { "input": ["8", "2", "5"], "expected_output": ["25.00"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"areatrapezio\"\nvar\n  B, b, h, area: real\ninicio\n  leia(B)\n  leia(b)\n  leia(h)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    real B, b, h, area\n    leia(B)\n    leia(b)\n    leia(h)\n\n  }\n}"
+  },
+  "tags": ["area", "geometria", "trapezio", "real"]
+}

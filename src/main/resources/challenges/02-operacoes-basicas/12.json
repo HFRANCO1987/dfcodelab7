@@ -1,0 +1,23 @@
+{
+  "id": "2.12",
+  "title": "Salario bruto e liquido",
+  "level": "operacoes-basicas",
+  "difficulty": 2,
+  "description": "Leia horas normais trabalhadas e horas extras (inteiros). Salario bruto = horas_normais * 10 + horas_extras * 15 (reais por hora). O liquido e o bruto menos 10% de imposto sobre o bruto. Exiba duas linhas: Bruto: X.XX e Liquido: Y.YY (duas casas decimais).",
+  "hint": "bruto <- hn * 10 + he * 15 (hn e he inteiros; o resultado pode ser real conforme o tipo de bruto). imposto <- bruto * 0.10 ou bruto * 10 / 100. liquido <- bruto - imposto. Duas linhas de texto fixo + valor: escreval(\"Bruto: \", bruto:0:2) e o mesmo para Liquido. arred pode ser usado so se o enunciado pedir arredondamento diferente; aqui :0:2 basta.",
+  "test_cases": [
+    {
+      "input": ["40", "5"],
+      "expected_output": ["Bruto: 475.00", "Liquido: 427.50"]
+    },
+    {
+      "input": ["20", "0"],
+      "expected_output": ["Bruto: 200.00", "Liquido: 180.00"]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"salarioliquido\"\nvar\n  hn, he: inteiro\n  bruto, liquido: real\ninicio\n  leia(hn)\n  leia(he)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro hn, he\n    real bruto, liquido\n    leia(hn)\n    leia(he)\n\n  }\n}"
+  },
+  "tags": ["salario", "porcentagem", "real", "trabalho"]
+}

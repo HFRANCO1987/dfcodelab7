@@ -1,0 +1,77 @@
+{
+  "id": "6.14",
+  "title": "Vinte notas: situacao",
+  "level": "vetores-arrays",
+  "difficulty": 2,
+  "description": "Leia 20 notas reais em um vetor. Escreva tres linhas com as quantidades: aprovados (>= 7), recuperacao (>= 5 e < 7), reprovados (< 5).",
+  "hint": "Mesmas faixas do exercicio de acumuladores com 30 notas, mas agora os valores estao no vetor.",
+  "test_cases": [
+    {
+      "input": [
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5"
+      ],
+      "expected_output": [
+        "20",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "input": [
+        "8",
+        "8",
+        "8",
+        "8",
+        "8",
+        "8",
+        "8",
+        "5.5",
+        "5.5",
+        "5.5",
+        "5.5",
+        "5.5",
+        "5.5",
+        "5.5",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ],
+      "expected_output": [
+        "7",
+        "7",
+        "6"
+      ]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"notas_vinte\"\nvar\n  i: inteiro\n  n: real\n  v: vetor[1..20] de real\n  ap, rec, rep: inteiro\ninicio\n  ap <- 0\n  rec <- 0\n  rep <- 0\n  para i de 1 ate 20 faca\n    leia(v[i])\n  fimpara\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro i\n    real v[20]\n    inteiro ap, rec, rep\n    ap = 0\n    rec = 0\n    rep = 0\n    para (i = 0; i < 20; i++) {\n      leia(v[i])\n    }\n\n  }\n}"
+  },
+  "tags": [
+    "vetor",
+    "classificacao",
+    "medio"
+  ]
+}

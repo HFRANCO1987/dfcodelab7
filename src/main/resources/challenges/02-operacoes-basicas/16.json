@@ -1,0 +1,17 @@
+{
+  "id": "2.16",
+  "title": "Consumo medio de combustivel",
+  "level": "operacoes-basicas",
+  "difficulty": 2,
+  "description": "Leia a distancia percorrida em km e o volume de combustivel gasto em litros (reais). Calcule o consumo medio em km/L = distancia / litros. Exiba com duas casas decimais.",
+  "hint": "Divida a distancia pelos litros consumidos. Evite divisao por zero se litros for 0 (use entrada com litros > 0).",
+  "test_cases": [
+    { "input": ["500", "40"], "expected_output": ["12.50"] },
+    { "input": ["300", "25"], "expected_output": ["12.00"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"consumomedio\"\nvar\n  km, litros, consumo: real\ninicio\n  leia(km)\n  leia(litros)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    real km, litros, consumo\n    leia(km)\n    leia(litros)\n\n  }\n}"
+  },
+  "tags": ["divisao", "consumo", "real", "automoveis"]
+}

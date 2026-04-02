@@ -1,0 +1,17 @@
+{
+  "id": "8.03",
+  "title": "Estatisticas de turma",
+  "level": "exercicios-mistos",
+  "difficulty": 2,
+  "description": "Leia N (numero de alunos) e depois N notas reais (0 a 10). Media de aprovacao: nota >= 7. Imprima duas linhas: primeiro a media da turma com uma casa decimal; segundo dois inteiros separados por espaco: quantidade de aprovados e de reprovados.",
+  "hint": "Percorra as notas acumulando soma e contando >=7 e <7.",
+  "test_cases": [
+    { "input": ["4", "8", "7", "5", "6"], "expected_output": ["6.5", "2 2"] },
+    { "input": ["3", "10", "10", "10"], "expected_output": ["10.0", "3 0"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"estatisticaturma\"\nvar\n  n, i, ap, rep: inteiro\n  nota: vetor[1..50] de real\n  soma, media: real\ninicio\n  leia(n)\n  soma <- 0\n  ap <- 0\n  rep <- 0\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro n, i, ap = 0, rep = 0\n    real nota[50]\n    real soma = 0.0, media\n    leia(n)\n\n  }\n}"
+  },
+  "tags": ["vetor", "notas", "media", "contagem"]
+}

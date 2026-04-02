@@ -1,0 +1,17 @@
+{
+  "id": "8.08",
+  "title": "Agenda telefonica - busca",
+  "level": "exercicios-mistos",
+  "difficulty": 3,
+  "description": "Leia N (numero de contatos), depois N linhas cada uma com um nome (uma palavra) e um telefone (somente digitos, sem espacos). Depois leia um nome para consulta. Se existir contato com esse nome, imprima o telefone; senao imprima Nao encontrado.",
+  "hint": "Armazene nomes e telefones em vetores paralelos e compare strings com igualdade.",
+  "test_cases": [
+    { "input": ["2", "Maria", "99991111", "Joao", "88882222", "Joao"], "expected_output": ["88882222"] },
+    { "input": ["1", "Ana", "1234", "Pedro"], "expected_output": ["Nao encontrado"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"agenda\"\nvar\n  n, i: inteiro\n  nome: vetor[1..20] de caractere\n  tel: vetor[1..20] de caractere\n  busca: caractere\ninicio\n  leia(n)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro n, i\n    cadeia nome[20]\n    cadeia tel[20]\n    cadeia busca\n    leia(n)\n\n  }\n}"
+  },
+  "tags": ["agenda", "busca", "vetor", "string"]
+}

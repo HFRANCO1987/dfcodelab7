@@ -1,0 +1,91 @@
+{
+  "id": "6.09",
+  "title": "Soma de dois vetores",
+  "level": "vetores-arrays",
+  "difficulty": 2,
+  "description": "Leia 10 inteiros no vetor A, depois 10 inteiros no vetor B. Construa o vetor C onde C[i] = A[i] + B[i] e imprima os 10 elementos de C, um por linha.",
+  "hint": "Use o mesmo indice i para ler A e B e preencher C em um unico laco apos as leituras.",
+  "test_cases": [
+    {
+      "input": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "expected_output": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "10",
+        "12",
+        "14",
+        "16",
+        "18",
+        "20"
+      ]
+    },
+    {
+      "input": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "expected_output": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"soma_vetores\"\nvar\n  i: inteiro\n  a, b, c: vetor[1..10] de inteiro\ninicio\n  para i de 1 ate 10 faca\n    leia(a[i])\n  fimpara\n  para i de 1 ate 10 faca\n    leia(b[i])\n  fimpara\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro i\n    inteiro a[10]\n    inteiro b[10]\n    inteiro c[10]\n    para (i = 0; i < 10; i++) {\n      leia(a[i])\n    }\n    para (i = 0; i < 10; i++) {\n      leia(b[i])\n    }\n\n  }\n}"
+  },
+  "tags": [
+    "vetor",
+    "soma",
+    "medio"
+  ]
+}

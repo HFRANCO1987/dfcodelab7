@@ -1,0 +1,23 @@
+{
+  "id": "1.09",
+  "title": "Maiusculas e minusculas",
+  "level": "entrada-saida",
+  "difficulty": 1,
+  "description": "Leia uma frase (linha de texto). Exiba duas linhas: a primeira com a frase toda em MAIUSCULAS e a segunda com a frase toda em minusculas.",
+  "hint": "Leia a frase com leia(frase). No DFCODELAB as funcoes embutidas maiusc(frase) e minusc(frase) convertem toda a cadeia para maiusculas e minusculas. Ex.: escreval(maiusc(frase)) na primeira linha e escreval(minusc(frase)) na segunda. Pressione F1 Assist e veja a secao de funcoes de texto.",
+  "test_cases": [
+    {
+      "input": ["Ola Mundo"],
+      "expected_output": ["OLA MUNDO", "ola mundo"]
+    },
+    {
+      "input": ["Teste"],
+      "expected_output": ["TESTE", "teste"]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"maiuscminus\"\nvar\n  frase: caractere\ninicio\n  leia(frase)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    cadeia frase\n    leia(frase)\n\n  }\n}"
+  },
+  "tags": ["entrada", "saida", "texto", "strings"]
+}

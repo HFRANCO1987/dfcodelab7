@@ -1,0 +1,17 @@
+{
+  "id": "2.18",
+  "title": "Prestacao em atraso com juros simples",
+  "level": "operacoes-basicas",
+  "difficulty": 3,
+  "description": "Leia o valor da prestacao (real), a taxa de juros mensal em percentual (real, ex.: 2 para 2%) e o numero de meses de atraso (inteiro). Calcule o montante com juros simples: M = valor * (1 + (taxa/100) * meses). Exiba M com duas casas decimais.",
+  "hint": "Converta a taxa percentual para decimal dividindo por 100 antes de multiplicar pelos meses.",
+  "test_cases": [
+    { "input": ["1000", "2", "3"], "expected_output": ["1060.00"] },
+    { "input": ["500", "1", "12"], "expected_output": ["560.00"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"prestacaoatraso\"\nvar\n  valor, taxa, M: real\n  meses: inteiro\ninicio\n  leia(valor)\n  leia(taxa)\n  leia(meses)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    real valor, taxa, M\n    inteiro meses\n    leia(valor)\n    leia(taxa)\n    leia(meses)\n\n  }\n}"
+  },
+  "tags": ["juros", "financeiro", "real"]
+}

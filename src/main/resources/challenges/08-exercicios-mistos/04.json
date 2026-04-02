@@ -1,0 +1,17 @@
+{
+  "id": "8.04",
+  "title": "Controle de estoque",
+  "level": "exercicios-mistos",
+  "difficulty": 2,
+  "description": "Leia um inteiro Q (quantidade inicial em estoque), depois um inteiro V (quantidade vendida). V nao pode ser negativa nem maior que Q; se for, trate V como min(Q, max(0,V)). Imprima a quantidade final em estoque.",
+  "hint": "final = Q - V se V valido; ou valide com condicionais antes de subtrair.",
+  "test_cases": [
+    { "input": ["100", "35"], "expected_output": ["65"] },
+    { "input": ["10", "15"], "expected_output": ["0"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"estoque\"\nvar\n  q, v, final: inteiro\ninicio\n  leia(q)\n  leia(v)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro q, v, est\n    leia(q)\n    leia(v)\n\n  }\n}"
+  },
+  "tags": ["estoque", "validacao", "inteiro"]
+}

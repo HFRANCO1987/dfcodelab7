@@ -1,0 +1,18 @@
+{
+  "id": "3.19",
+  "title": "Triângulo retângulo (Pitágoras)",
+  "level": "estruturas-decisao",
+  "difficulty": 3,
+  "description": "Leia três valores reais positivos (lados). Verifique se formam um triângulo retângulo: o quadrado do maior lado deve ser igual à soma dos quadrados dos outros dois (tolerância conceitual: use comparação exata com reais lidos). Escreva SIM ou NAO.",
+  "hint": "Identifique o maior lado; chame-o de c e os outros de a e b; teste se c*c = a*a + b*b.",
+  "test_cases": [
+    { "input": ["3", "4", "5"], "expected_output": ["SIM"] },
+    { "input": ["5", "3", "4"], "expected_output": ["SIM"] },
+    { "input": ["3", "4", "6"], "expected_output": ["NAO"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"pitagoras\"\nvar\n  x, y, z, a, b, c: real\ninicio\n  leia(x)\n  leia(y)\n  leia(z)\n  // verifique triangulo retangulo: SIM ou NAO\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    real x, y, z\n    leia(x)\n    leia(y)\n    leia(z)\n    // triangulo retangulo?\n  }\n}"
+  },
+  "tags": ["pitagoras", "triangulo", "real"]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "7.08",
+  "title": "Matriz transposta 4x4",
+  "level": "matrizes",
+  "difficulty": 2,
+  "description": "Leia dezesseis inteiros para matriz M 4x4. Imprima a transposta (linhas viram colunas): quatro linhas com quatro inteiros separados por espaco.",
+  "hint": "Apos ler M, preencha T com t[i,j] <- m[j,i] (dois para i,j). Depois imprima T linha a linha: para cada i, quatro escreva com espaco entre colunas e escreval ao mudar de linha. Apenas matrizes e atribuicao; sem funcao transp() na linguagem.",
+  "test_cases": [
+    { "input": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16"], "expected_output": ["1 5 9 13", "2 6 10 14", "3 7 11 15", "4 8 12 16"] },
+    { "input": ["1", "0", "0", "0", "0", "1", "0", "0", "0", "0", "1", "0", "0", "0", "0", "1"], "expected_output": ["1 0 0 0", "0 1 0 0", "0 0 1 0", "0 0 0 1"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"transposta44\"\nvar\n  m, t: vetor[1..4, 1..4] de inteiro\n  i, j: inteiro\ninicio\n  para i de 1 ate 4 faca\n    para j de 1 ate 4 faca\n      leia(m[i, j])\n    fimpara\n  fimpara\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro m[4][4], t[4][4]\n    inteiro i, j\n    para (i = 0; i < 4; i++) {\n      para (j = 0; j < 4; j++) {\n        leia(m[i][j])\n      }\n    }\n\n  }\n}"
+  },
+  "tags": ["matriz", "transposta", "4x4"]
+}

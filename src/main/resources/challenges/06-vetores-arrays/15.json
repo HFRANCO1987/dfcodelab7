@@ -1,0 +1,95 @@
+{
+  "id": "6.15",
+  "title": "Busca binaria em vetor ordenado",
+  "level": "vetores-arrays",
+  "difficulty": 3,
+  "description": "Leia 30 inteiros ja em ordem crescente em um vetor. Em seguida leia um inteiro X. Implemente busca binaria e escreva a posicao (1-based) de X se existir, ou -1 caso contrario.",
+  "hint": "Preencha v[1..30] com leia. esq<-1, dir<-30, pos<- -1. Enquanto esq<=dir: meio<-(esq+dir)div2. Se v[meio]=x entao pos<-meio e esq<-dir+1 para encerrar o laco. Senao se v[meio]<x entao esq<-meio+1 senao dir<-meio-1. escreval(pos). Vetor ordenado e obrigatorio; nao existe busca pronta na linguagem, so enquanto/div/mod.",
+  "test_cases": [
+    {
+      "input": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "15"
+      ],
+      "expected_output": [
+        "15"
+      ]
+    },
+    {
+      "input": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "100"
+      ],
+      "expected_output": [
+        "-1"
+      ]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"busca_binaria\"\nvar\n  i, x, esq, dir, meio, pos: inteiro\n  v: vetor[1..30] de inteiro\n  achou: logico\ninicio\n  para i de 1 ate 30 faca\n    leia(v[i])\n  fimpara\n  leia(x)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro i, x, esq, dir, meio, pos\n    inteiro v[30]\n    logico achou\n    para (i = 0; i < 30; i++) {\n      leia(v[i])\n    }\n    leia(x)\n\n  }\n}"
+  },
+  "tags": [
+    "busca binaria",
+    "vetor",
+    "dificil"
+  ]
+}

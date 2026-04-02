@@ -1,0 +1,71 @@
+================================================================================
+  DFCODELAB — Como gerar o instalador .exe no Windows
+================================================================================
+
+REQUISITOS (instalar antes):
+  1. JDK 21: https://adoptium.net/temurin/releases/?version=21
+     Na instalacao, marque "Add to PATH" ou "Set JAVA_HOME variable".
+
+  2. JavaFX 21 JMODS (Windows):
+     https://gluonhq.com/products/javafx/
+     - Selecione: JavaFX 21.0.10, Windows, Type: jmods
+     - Baixe e extraia para uma pasta, ex: C:\javafx-jmods-21.0.10
+
+  3. WiX Toolset 3.x (para gerar .exe):
+     https://github.com/wixtoolset/wix3/releases
+     (se nao quiser instalar, use --type msi no comando)
+
+================================================================================
+PASSO A PASSO:
+================================================================================
+
+  1. Copie dfcodelab-2.0.0.jar para uma pasta (ex: C:\dfcodelab)
+
+  2. Abra o CMD (Win+R > cmd > Enter)
+
+  3. Navegue ate a pasta:
+       cd C:\dfcodelab
+
+  4. Cole o comando abaixo (AJUSTE o caminho do javafx-jmods):
+
+jpackage --input . --name DFCODELAB --main-jar dfcodelab-2.0.0.jar --main-class br.com.dfcodelab.Launcher --type exe --app-version 2.0.0 --vendor "DFCODELAB" --description "IDE educacional" --dest . --module-path "C:\javafx-jmods-21.0.10" --add-modules javafx.controls,javafx.graphics,javafx.base --win-dir-chooser --win-shortcut --win-menu --win-menu-group "DFCODELAB"
+
+  5. Aguarde 1-2 minutos. O DFCODELAB-2.0.0.exe sera criado.
+
+================================================================================
+IMPORTANTE — O QUE CADA PARTE FAZ:
+================================================================================
+
+  --module-path "C:\javafx-jmods-21.0.10"
+    Caminho para os jmods do JavaFX que voce baixou.
+    AJUSTE conforme onde voce extraiu.
+
+  --add-modules javafx.controls,javafx.graphics,javafx.base
+    Inclui os modulos do JavaFX dentro da JRE embutida.
+    SEM ISSO o app abre com "Failed to launch JVM".
+
+================================================================================
+SE "jpackage nao e reconhecido":
+================================================================================
+
+  Use o caminho completo, ex:
+  "C:\Program Files\Eclipse Adoptium\jdk-21.0.6.7-hotspot\bin\jpackage"
+
+  Para descobrir onde esta:   where java
+  Substitua java.exe por jpackage.exe no mesmo caminho.
+
+================================================================================
+SE DER ERRO DE WiX:
+================================================================================
+
+  Troque --type exe por --type msi no comando.
+
+================================================================================
+RESULTADO:
+================================================================================
+
+  O aluno da duplo clique no .exe para instalar.
+  Java e JavaFX ja estao inclusos, nao precisa instalar nada.
+  Cria atalho no Desktop e Menu Iniciar.
+
+================================================================================

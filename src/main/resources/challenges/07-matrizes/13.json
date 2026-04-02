@@ -1,0 +1,17 @@
+{
+  "id": "7.13",
+  "title": "Coluna com menor soma",
+  "level": "matrizes",
+  "difficulty": 2,
+  "description": "Leia M e N, depois M*N inteiros linha a linha. Calcule a soma de cada coluna. Imprima o indice da coluna com menor soma em base 1. Em empate, escolha a menor coluna.",
+  "hint": "Fixe j e some m[i][j] para i variando. Compare com a menor soma vista ate agora.",
+  "test_cases": [
+    { "input": ["2", "3", "1", "2", "3", "10", "10", "0"], "expected_output": ["3"] },
+    { "input": ["3", "2", "5", "0", "5", "0", "5", "0"], "expected_output": ["2"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"colunamenorsoma\"\nvar\n  m: vetor[1..5, 1..5] de inteiro\n  lin, col, i, j, soma: inteiro\ninicio\n  leia(lin)\n  leia(col)\n  para i de 1 ate lin faca\n    para j de 1 ate col faca\n      leia(m[i, j])\n    fimpara\n  fimpara\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro m[5][5]\n    inteiro lin, col, i, j\n    leia(lin)\n    leia(col)\n    para (i = 0; i < lin; i++) {\n      para (j = 0; j < col; j++) {\n        leia(m[i][j])\n      }\n    }\n\n  }\n}"
+  },
+  "tags": ["matriz", "soma", "coluna", "minimo"]
+}

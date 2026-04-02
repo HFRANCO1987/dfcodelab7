@@ -1,0 +1,17 @@
+{
+  "id": "8.20",
+  "title": "Escalonamento FCFS - tempo medio de espera",
+  "level": "exercicios-mistos",
+  "difficulty": 3,
+  "description": "Leia N (numero de processos) e depois N inteiros: tempos de burst na ordem de chegada. Escalonamento FCFS (First Come First Served). O primeiro processo espera 0. Imprima o tempo medio de espera como inteiro (divisao inteira da soma dos tempos de espera por N).",
+  "hint": "Espera do i-esimo = soma dos bursts dos i-1 primeiros; some todas as esperas e faca div inteira por N.",
+  "test_cases": [
+    { "input": ["3", "1", "1", "1"], "expected_output": ["1"] },
+    { "input": ["2", "5", "10"], "expected_output": ["2"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"fcfs\"\nvar\n  n, i, somaEspera, acc: inteiro\n  burst: vetor[1..20] de inteiro\ninicio\n  leia(n)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro n, i, somaEspera = 0, acc = 0\n    inteiro burst[20]\n    leia(n)\n\n  }\n}"
+  },
+  "tags": ["so", "escalonamento", "fcfs", "cpu"]
+}

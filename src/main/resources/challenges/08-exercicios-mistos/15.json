@@ -1,0 +1,18 @@
+{
+  "id": "8.15",
+  "title": "Dados meteorologicos - tendencia",
+  "level": "exercicios-mistos",
+  "difficulty": 3,
+  "description": "Leia N (2 <= N <= 10) e depois N temperaturas inteiras em sequencia. Calcule a media (inteira: parte inteira da divisao real ou arredondamento para baixo). Se a ultima temperatura for maior que a media, imprima Aquecimento; se menor, Resfriamento; se igual, Estavel.",
+  "hint": "media = soma div N em divisao inteira; compare ultimo elemento com media.",
+  "test_cases": [
+    { "input": ["3", "10", "20", "25"], "expected_output": ["Aquecimento"] },
+    { "input": ["4", "30", "30", "30", "20"], "expected_output": ["Resfriamento"] },
+    { "input": ["2", "15", "15"], "expected_output": ["Estavel"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"meteo\"\nvar\n  n, i, soma, media: inteiro\n  t: vetor[1..10] de inteiro\ninicio\n  leia(n)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro n, i, soma = 0, media\n    inteiro t[10]\n    leia(n)\n\n  }\n}"
+  },
+  "tags": ["meteorologia", "media", "vetor", "analise"]
+}

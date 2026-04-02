@@ -1,0 +1,54 @@
+{
+  "id": "5.02",
+  "title": "Soma de 10 numeros",
+  "level": "acumuladores-contadores",
+  "difficulty": 1,
+  "description": "Leia 10 numeros inteiros e escreva a soma total de todos eles.",
+  "hint": "Inicialize uma variavel soma com zero e some cada valor lido dentro do laco.",
+  "test_cases": [
+    {
+      "input": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "expected_output": [
+        "55"
+      ]
+    },
+    {
+      "input": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "expected_output": [
+        "0"
+      ]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"soma_dez\"\nvar\n  i, n, soma: inteiro\ninicio\n  soma <- 0\n  para i de 1 ate 10 faca\n    leia(n)\n\n  fimpara\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro i, n, soma\n    soma = 0\n    para (i = 1; i <= 10; i++) {\n      leia(n)\n\n    }\n\n  }\n}"
+  },
+  "tags": [
+    "laco",
+    "soma",
+    "acumulador",
+    "facil"
+  ]
+}

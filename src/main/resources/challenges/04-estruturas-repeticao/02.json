@@ -1,0 +1,19 @@
+{
+  "id": "4.02",
+  "title": "De 10 a 1",
+  "level": "estruturas-repeticao",
+  "difficulty": 1,
+  "description": "Imprima os números inteiros de 10 até 1 em ordem decrescente, um por linha.",
+  "hint": "Use um para com passo -1 ou decremento manual no enquanto.",
+  "test_cases": [
+    {
+      "input": [],
+      "expected_output": ["10", "9", "8", "7", "6", "5", "4", "3", "2", "1"]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"dezAUm\"\nvar\n  i: inteiro\ninicio\n  // imprima 10 ate 1\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro i\n    // decrescente\n  }\n}"
+  },
+  "tags": ["para", "decremento"]
+}

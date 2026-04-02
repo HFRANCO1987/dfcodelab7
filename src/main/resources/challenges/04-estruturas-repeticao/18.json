@@ -1,0 +1,18 @@
+{
+  "id": "4.18",
+  "title": "MDC (Euclides)",
+  "level": "estruturas-repeticao",
+  "difficulty": 3,
+  "description": "Leia dois inteiros positivos A e B e imprima o máximo divisor comum usando o algoritmo de Euclides (divisões sucessivas ou subtrações repetidas até igualar os valores).",
+  "hint": "Enquanto B não for zero, troque A por B e B por A mod B; ao final, MDC é A.",
+  "test_cases": [
+    { "input": ["48", "18"], "expected_output": ["6"] },
+    { "input": ["1071", "462"], "expected_output": ["21"] },
+    { "input": ["7", "13"], "expected_output": ["1"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"mdc\"\nvar\n  a, b, r: inteiro\ninicio\n  leia(a)\n  leia(b)\n  // mdc por Euclides\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro a, b, r\n    leia(a)\n    leia(b)\n    // algoritmo de Euclides\n  }\n}"
+  },
+  "tags": ["mdc", "euclides", "enquanto"]
+}

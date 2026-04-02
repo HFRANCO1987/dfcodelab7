@@ -1,0 +1,18 @@
+{
+  "id": "1.14",
+  "title": "Mensagem sobre o clima",
+  "level": "entrada-saida",
+  "difficulty": 2,
+  "description": "Leia a temperatura em graus Celsius (real). Exiba exatamente uma destas palavras em uma linha: Frio (temperatura menor que 15), Agradavel (de 15 inclusive ate 25 inclusive), ou Quente (maior que 25).",
+  "hint": "Use condicionais encadeadas comparando o valor lido com 15 e 25.",
+  "test_cases": [
+    { "input": ["10"], "expected_output": ["Frio"] },
+    { "input": ["20"], "expected_output": ["Agradavel"] },
+    { "input": ["30"], "expected_output": ["Quente"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"clima\"\nvar\n  t: real\ninicio\n  leia(t)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    real t\n    leia(t)\n\n  }\n}"
+  },
+  "tags": ["entrada", "saida", "real", "condicional"]
+}

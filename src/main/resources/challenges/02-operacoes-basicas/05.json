@@ -1,0 +1,17 @@
+{
+  "id": "2.05",
+  "title": "Media aritmetica de duas notas",
+  "level": "operacoes-basicas",
+  "difficulty": 1,
+  "description": "Leia duas notas (reais) e calcule a media aritmetica (soma dividida por 2). Exiba a media com duas casas decimais.",
+  "hint": "Some as duas notas e divida por 2.0 para obter resultado real.",
+  "test_cases": [
+    { "input": ["7", "9"], "expected_output": ["8.00"] },
+    { "input": ["6.5", "7.5"], "expected_output": ["7.00"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"mediaduasnotas\"\nvar\n  n1, n2, media: real\ninicio\n  leia(n1)\n  leia(n2)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    real n1, n2, media\n    leia(n1)\n    leia(n2)\n\n  }\n}"
+  },
+  "tags": ["media", "real", "aritmetica"]
+}

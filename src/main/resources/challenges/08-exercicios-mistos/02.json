@@ -1,0 +1,17 @@
+{
+  "id": "8.02",
+  "title": "Sistema bancario simples",
+  "level": "exercicios-mistos",
+  "difficulty": 2,
+  "description": "Saldo inicial zero. Leia comandos em linhas ate encontrar F. Cada linha comeca com D (deposito), S (saque) ou F (fim). D e S sao seguidos de um real positivo. Saques nao deixam saldo negativo (ignore saque invalido). Ao ler F, imprima o saldo final com duas casas decimais.",
+  "hint": "Use saldo real; para cada comando, se D some, se S subtraia apenas se saldo >= valor.",
+  "test_cases": [
+    { "input": ["D", "100", "S", "30", "D", "5.5", "F"], "expected_output": ["75.50"] },
+    { "input": ["D", "50", "S", "100", "F"], "expected_output": ["50.00"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"bancosimples\"\nvar\n  saldo: real\n  cmd: caractere\n  valor: real\ninicio\n  saldo <- 0\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    real saldo = 0.0\n    cadeia cmd\n    real valor\n\n  }\n}"
+  },
+  "tags": ["simulacao", "banco", "saldo", "comandos"]
+}

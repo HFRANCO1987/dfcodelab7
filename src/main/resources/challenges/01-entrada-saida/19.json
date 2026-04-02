@@ -1,0 +1,17 @@
+{
+  "id": "1.19",
+  "title": "Reais para dolares",
+  "level": "entrada-saida",
+  "difficulty": 2,
+  "description": "Leia um valor em reais (real). Use cotacao fixa de 5.50 reais por 1 dolar. Exiba quantos dolares correspondem, com duas casas decimais e ponto decimal (valor_em_reais / 5.50).",
+  "hint": "Divida o valor em reais pela cotacao 5.50 e formate com duas casas.",
+  "test_cases": [
+    { "input": ["55"], "expected_output": ["10.00"] },
+    { "input": ["11"], "expected_output": ["2.00"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"reaisdolar\"\nvar\n  reais, dolares: real\ninicio\n  leia(reais)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    real reais, dolares\n    leia(reais)\n\n  }\n}"
+  },
+  "tags": ["entrada", "saida", "real", "conversao"]
+}

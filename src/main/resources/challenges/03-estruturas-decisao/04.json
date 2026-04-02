@@ -1,0 +1,18 @@
+{
+  "id": "3.04",
+  "title": "Maior de dois valores",
+  "level": "estruturas-decisao",
+  "difficulty": 1,
+  "description": "Leia dois valores numéricos e escreva o maior deles. Se forem iguais, escreva qualquer um dos dois (o próprio valor).",
+  "hint": "Compare os dois com se-senao ou use o operador condicional se sua linguagem permitir.",
+  "test_cases": [
+    { "input": ["3", "7"], "expected_output": ["7"] },
+    { "input": ["9", "2"], "expected_output": ["9"] },
+    { "input": ["5", "5"], "expected_output": ["5"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"maiorDois\"\nvar\n  a, b: inteiro\ninicio\n  leia(a)\n  leia(b)\n  // escreva o maior valor\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro a, b\n    leia(a)\n    leia(b)\n    // escreva o maior valor\n  }\n}"
+  },
+  "tags": ["condicional", "maximo"]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "2.17",
+  "title": "Raizes da equacao do 2 grau (Bhaskara)",
+  "level": "operacoes-basicas",
+  "difficulty": 3,
+  "description": "Leia os coeficientes a, b e c (reais) de ax^2 + bx + c = 0 com a diferente de zero. Calcule o discriminante delta = b^2 - 4*a*c. Se delta for negativo, exiba apenas a linha Sem raizes reais. Se delta for zero, exiba uma linha x: com a raiz dupla -b/(2a) com duas casas decimais. Se delta for positivo, exiba duas linhas x1: e x2: com as raizes ((-b - raiz(delta))/(2a) e (-b + raiz(delta))/(2a)), sendo x1 a menor e x2 a maior, ambas com duas casas decimais.",
+  "hint": "Calcule delta primeiro. Use raizq(delta) quando delta >= 0. Cuidado com o sinal de b nas formulas.",
+  "test_cases": [
+    {
+      "input": ["1", "-5", "6"],
+      "expected_output": ["x1: 2.00", "x2: 3.00"]
+    },
+    {
+      "input": ["1", "-2", "1"],
+      "expected_output": ["x: 1.00"]
+    },
+    {
+      "input": ["1", "0", "1"],
+      "expected_output": ["Sem raizes reais"]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"bhaskara\"\nvar\n  a, b, c, delta, x, x1, x2: real\ninicio\n  leia(a)\n  leia(b)\n  leia(c)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    real a, b, c, delta, x, x1, x2\n    leia(a)\n    leia(b)\n    leia(c)\n\n  }\n}"
+  },
+  "tags": ["bhaskara", "equacao", "delta", "raiz"]
+}

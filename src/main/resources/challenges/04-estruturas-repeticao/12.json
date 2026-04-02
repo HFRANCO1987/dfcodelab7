@@ -1,0 +1,18 @@
+{
+  "id": "4.12",
+  "title": "Número invertido",
+  "level": "estruturas-repeticao",
+  "difficulty": 2,
+  "description": "Leia um inteiro positivo e imprima o número formado pelos dígitos na ordem inversa (sem zeros à esquerda extras). Exemplo: 12376489 vira 98467321.",
+  "hint": "Inicie inv <- 0. Enquanto n > 0: digito <- n mod 10 (ultimo digito); inv <- inv * 10 + digito; n <- n div 10 (tira o ultimo). Ao fim escreval(inv). Funcoes embutidas nao sao obrigatorias; so div, mod e laco enquanto (ou repita). Alternativa avancada: numpcarac + copia em laco, mas a aritmetica e o padrao.",
+  "test_cases": [
+    { "input": ["12376489"], "expected_output": ["98467321"] },
+    { "input": ["100"], "expected_output": ["1"] },
+    { "input": ["7"], "expected_output": ["7"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"inverte\"\nvar\n  n, inv: inteiro\ninicio\n  leia(n)\n  // imprima n com digitos invertidos\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro n, inv\n    leia(n)\n    // inverta os digitos\n  }\n}"
+  },
+  "tags": ["enquanto", "digitos", "inteiro"]
+}

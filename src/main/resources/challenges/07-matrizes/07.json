@@ -1,0 +1,17 @@
+{
+  "id": "7.07",
+  "title": "Soma de duas matrizes 3x3",
+  "level": "matrizes",
+  "difficulty": 2,
+  "description": "Leia primeiro os nove elementos da matriz A e depois os nove da matriz B (ordem linha a linha). Calcule C = A + B e imprima C com o mesmo formato da matriz 3x3: tres linhas, tres inteiros separados por espaco.",
+  "hint": "c[i][j] = a[i][j] + b[i][j]. Leia A completa, depois B completa, depois calcule e imprima.",
+  "test_cases": [
+    { "input": ["1", "0", "0", "0", "1", "0", "0", "0", "1", "1", "1", "1", "1", "1", "1", "1", "1", "1"], "expected_output": ["2 1 1", "1 2 1", "1 1 2"] },
+    { "input": ["0", "0", "0", "0", "0", "0", "0", "0", "0", "5", "5", "5", "5", "5", "5", "5", "5", "5"], "expected_output": ["5 5 5", "5 5 5", "5 5 5"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"somamatrizes33\"\nvar\n  a, b, c: vetor[1..3, 1..3] de inteiro\n  i, j: inteiro\ninicio\n  para i de 1 ate 3 faca\n    para j de 1 ate 3 faca\n      leia(a[i, j])\n    fimpara\n  fimpara\n  para i de 1 ate 3 faca\n    para j de 1 ate 3 faca\n      leia(b[i, j])\n    fimpara\n  fimpara\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro a[3][3], b[3][3], c[3][3]\n    inteiro i, j\n    para (i = 0; i < 3; i++) {\n      para (j = 0; j < 3; j++) {\n        leia(a[i][j])\n      }\n    }\n    para (i = 0; i < 3; i++) {\n      para (j = 0; j < 3; j++) {\n        leia(b[i][j])\n      }\n    }\n\n  }\n}"
+  },
+  "tags": ["matriz", "soma", "duas-matrizes", "3x3"]
+}

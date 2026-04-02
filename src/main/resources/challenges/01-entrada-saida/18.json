@@ -1,0 +1,17 @@
+{
+  "id": "1.18",
+  "title": "Decimal para porcentagem",
+  "level": "entrada-saida",
+  "difficulty": 2,
+  "description": "Leia um numero decimal entre 0 e 1 (inclusive) representando uma proporcao. Exiba o equivalente em porcentagem com duas casas decimais, sem simbolo % na saida, apenas o numero (ex.: 0.25 -> 25.00).",
+  "hint": "Multiplique o valor lido por 100 e imprima com duas casas decimais.",
+  "test_cases": [
+    { "input": ["0.25"], "expected_output": ["25.00"] },
+    { "input": ["0.375"], "expected_output": ["37.50"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"porcentagem\"\nvar\n  p: real\ninicio\n  leia(p)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    real p\n    leia(p)\n\n  }\n}"
+  },
+  "tags": ["entrada", "saida", "real", "porcentagem"]
+}

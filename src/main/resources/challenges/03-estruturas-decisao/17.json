@@ -1,0 +1,18 @@
+{
+  "id": "3.17",
+  "title": "Login e senha",
+  "level": "estruturas-decisao",
+  "difficulty": 3,
+  "description": "Leia um usuário e uma senha (texto). O acesso é permitido apenas se usuário for exatamente admin e senha exatamente 123. Escreva ACESSO PERMITIDO ou ACESSO NEGADO.",
+  "hint": "Compare strings com igualdade exata; atenção a maiúsculas/minúsculas conforme o enunciado (use minúsculas para admin e dígitos para 123).",
+  "test_cases": [
+    { "input": ["admin", "123"], "expected_output": ["ACESSO PERMITIDO"] },
+    { "input": ["admin", "999"], "expected_output": ["ACESSO NEGADO"] },
+    { "input": ["root", "123"], "expected_output": ["ACESSO NEGADO"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"login\"\nvar\n  u, s: caractere\ninicio\n  leia(u)\n  leia(s)\n  // ACESSO PERMITIDO ou ACESSO NEGADO\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    cadeia u, s\n    leia(u)\n    leia(s)\n    // valide admin / 123\n  }\n}"
+  },
+  "tags": ["cadeia", "igualdade", "seguranca"]
+}

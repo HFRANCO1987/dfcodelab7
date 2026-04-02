@@ -1,0 +1,17 @@
+{
+  "id": "7.09",
+  "title": "Contar elementos acima da media (5x5)",
+  "level": "matrizes",
+  "difficulty": 2,
+  "description": "Leia vinte e cinco inteiros para matriz 5x5. Calcule a media aritmetica de todos os elementos (use divisao real se necessario; para o teste, a media e sempre inteira). Conte quantos elementos sao estritamente maiores que a media e imprima apenas esse contador.",
+  "hint": "Primeiro some tudo e divida por 25. Depois percorra de novo contando onde valor > media. Cuidado com tipos: media pode ser real.",
+  "test_cases": [
+    { "input": ["10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10"], "expected_output": ["0"] },
+    { "input": ["0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "100"], "expected_output": ["1"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"acimamedia55\"\nvar\n  m: vetor[1..5, 1..5] de inteiro\n  i, j: inteiro\n  soma: inteiro\n  media: real\n  cont: inteiro\ninicio\n  soma <- 0\n  para i de 1 ate 5 faca\n    para j de 1 ate 5 faca\n      leia(m[i, j])\n      soma <- soma + m[i, j]\n    fimpara\n  fimpara\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro m[5][5]\n    inteiro i, j, soma = 0\n    real media\n    inteiro cont = 0\n    para (i = 0; i < 5; i++) {\n      para (j = 0; j < 5; j++) {\n        leia(m[i][j])\n        soma = soma + m[i][j]\n      }\n    }\n\n  }\n}"
+  },
+  "tags": ["matriz", "media", "contagem", "5x5"]
+}

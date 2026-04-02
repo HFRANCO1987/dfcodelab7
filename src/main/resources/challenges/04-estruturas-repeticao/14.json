@@ -1,0 +1,23 @@
+{
+  "id": "4.14",
+  "title": "Série harmônica fracionária",
+  "level": "estruturas-repeticao",
+  "difficulty": 2,
+  "description": "Leia um inteiro N (N >= 1). Para cada i de 1 até N, o termo é i/(2i-1) (use divisão real). Imprima cada termo em uma linha com o valor real. Na última linha, imprima a soma de todos os termos.",
+  "hint": "soma <- 0. Para i de 1 ate n: denominador <- 2*i - 1; termo <- 1.0 * i / denominador (ou intparareal(i)/denominador) para forcar divisao real; escreval(termo); soma <- soma + termo. Ultimo escreval(soma). Funcao embutida intparareal(i) ajuda se i for inteiro e o quociente sair inteiro por erro de tipos.",
+  "test_cases": [
+    {
+      "input": ["2"],
+      "expected_output": ["1.0", "0.6666666666666666", "1.6666666666666665"]
+    },
+    {
+      "input": ["1"],
+      "expected_output": ["1.0", "1.0"]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"serieFrac\"\nvar\n  n, i: inteiro\n  termo, soma: real\ninicio\n  leia(n)\n  // termos i/(2i-1) e soma final\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro n, i\n    real termo, soma\n    leia(n)\n    // serie e soma\n  }\n}"
+  },
+  "tags": ["para", "real", "serie"]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "4.07",
+  "title": "Nota entre 0 e 10",
+  "level": "estruturas-repeticao",
+  "difficulty": 2,
+  "description": "Leia repetidamente uma nota real até que esteja no intervalo fechado de 0 a 10. Quando for válida, imprima essa nota em uma única linha.",
+  "hint": "Enquanto nota < 0 ou nota > 10, leia de novo.",
+  "test_cases": [
+    { "input": ["-1", "11", "7.5"], "expected_output": ["7.5"] },
+    { "input": ["8"], "expected_output": ["8.0"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"notaValida\"\nvar\n  nota: real\ninicio\n  leia(nota)\n  // repita ate nota entre 0 e 10\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    real nota\n    // valide 0..10\n  }\n}"
+  },
+  "tags": ["enquanto", "validacao", "nota"]
+}

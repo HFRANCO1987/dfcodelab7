@@ -1,0 +1,41 @@
+{
+  "id": "5.05",
+  "title": "Idades ate 999: quantidade e media",
+  "level": "acumuladores-contadores",
+  "difficulty": 1,
+  "description": "Leia idades inteiras repetidamente ate que seja digitado 999 (sentinela que nao entra nas estatisticas). Escreva a quantidade de idades validas e a media com ate duas casas decimais (duas linhas). Se nenhuma idade valida, quantidade 0 e media 0.",
+  "hint": "Use enquanto ou repita ate com condicao de parada 999. Conte e some apenas valores diferentes de 999.",
+  "test_cases": [
+    {
+      "input": [
+        "20",
+        "25",
+        "30",
+        "999"
+      ],
+      "expected_output": [
+        "3",
+        "25"
+      ]
+    },
+    {
+      "input": [
+        "999"
+      ],
+      "expected_output": [
+        "0",
+        "0"
+      ]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"idades_999\"\nvar\n  idade, cont: inteiro\n  soma, media: real\ninicio\n  cont <- 0\n  soma <- 0\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro idade, cont\n    real soma, media\n    cont = 0\n    soma = 0.0\n\n  }\n}"
+  },
+  "tags": [
+    "sentinela",
+    "media",
+    "contador",
+    "facil"
+  ]
+}

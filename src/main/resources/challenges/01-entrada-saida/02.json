@@ -1,0 +1,17 @@
+{
+  "id": "1.02",
+  "title": "Boas-vindas personalizadas",
+  "level": "entrada-saida",
+  "difficulty": 1,
+  "description": "Leia o nome de uma pessoa (uma unica palavra ou primeiro nome) e exiba uma mensagem de boas-vindas no formato: Bem-vindo, NOME!",
+  "hint": "Leia o nome com leia() e monte a mensagem com escreval() concatenando ou usando virgula no texto.",
+  "test_cases": [
+    { "input": ["Maria"], "expected_output": ["Bem-vindo, Maria!"] },
+    { "input": ["Pedro"], "expected_output": ["Bem-vindo, Pedro!"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"boasvindas\"\nvar\n  nome: caractere\ninicio\n  leia(nome)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    cadeia nome\n    leia(nome)\n\n  }\n}"
+  },
+  "tags": ["entrada", "saida", "texto", "caractere"]
+}

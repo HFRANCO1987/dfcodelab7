@@ -1,0 +1,23 @@
+{
+  "id": "4.11",
+  "title": "Contar pares e ímpares",
+  "level": "estruturas-repeticao",
+  "difficulty": 2,
+  "description": "Leia 10 números inteiros. Imprima duas linhas: na primeira a quantidade de pares; na segunda a quantidade de ímpares.",
+  "hint": "Use dois contadores e mod 2 para classificar cada leitura dentro de um laço de 10 repetições.",
+  "test_cases": [
+    {
+      "input": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"],
+      "expected_output": ["5", "5"]
+    },
+    {
+      "input": ["2", "4", "6", "8", "10", "1", "3", "5", "7", "9"],
+      "expected_output": ["5", "5"]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"parImpar\"\nvar\n  i, x, p, imp: inteiro\ninicio\n  // leia 10 valores, conte pares e impares\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro i, x, p, imp\n    // 10 leituras\n  }\n}"
+  },
+  "tags": ["para", "contador", "paridade"]
+}

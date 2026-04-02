@@ -1,0 +1,18 @@
+{
+  "id": "3.07",
+  "title": "Formam triângulo?",
+  "level": "estruturas-decisao",
+  "difficulty": 2,
+  "description": "Leia três valores positivos (comprimentos de lados). Verifique se podem formar um triângulo: cada lado deve ser menor que a soma dos outros dois. Escreva SIM ou NAO.",
+  "hint": "Teste três condições: a < b+c, b < a+c e c < a+b. Todas devem ser verdadeiras.",
+  "test_cases": [
+    { "input": ["3", "4", "5"], "expected_output": ["SIM"] },
+    { "input": ["1", "2", "5"], "expected_output": ["NAO"] },
+    { "input": ["5", "5", "5"], "expected_output": ["SIM"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"trianguloExiste\"\nvar\n  a, b, c: real\ninicio\n  leia(a)\n  leia(b)\n  leia(c)\n  // escreva SIM ou NAO\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    real a, b, c\n    leia(a)\n    leia(b)\n    leia(c)\n    // escreva SIM ou NAO\n  }\n}"
+  },
+  "tags": ["triangulo", "desigualdade", "condicional"]
+}

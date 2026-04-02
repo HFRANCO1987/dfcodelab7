@@ -1,0 +1,17 @@
+{
+  "id": "8.06",
+  "title": "Reservas de cinema - assentos livres",
+  "level": "exercicios-mistos",
+  "difficulty": 3,
+  "description": "Leia L e C (linhas e colunas do cinema, ate 10). Leia a matriz LxC com 0 assento livre e 1 ocupado. Imprima o numero total de assentos livres.",
+  "hint": "Percorra a matriz e conte posicoes com valor 0.",
+  "test_cases": [
+    { "input": ["3", "4", "0", "0", "1", "0", "0", "1", "1", "0", "0", "0", "0", "1"], "expected_output": ["8"] },
+    { "input": ["2", "2", "1", "1", "1", "1"], "expected_output": ["0"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"cinemareservas\"\nvar\n  m: vetor[1..10, 1..10] de inteiro\n  l, c, i, j, livres: inteiro\ninicio\n  leia(l)\n  leia(c)\n  livres <- 0\n  para i de 1 ate l faca\n    para j de 1 ate c faca\n      leia(m[i, j])\n    fimpara\n  fimpara\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro m[10][10]\n    inteiro l, c, i, j, livres = 0\n    leia(l)\n    leia(c)\n    para (i = 0; i < l; i++) {\n      para (j = 0; j < c; j++) {\n        leia(m[i][j])\n      }\n    }\n\n  }\n}"
+  },
+  "tags": ["matriz", "cinema", "reserva", "contagem"]
+}

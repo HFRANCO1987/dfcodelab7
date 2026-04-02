@@ -1,0 +1,18 @@
+{
+  "id": "4.17",
+  "title": "Número primo",
+  "level": "estruturas-repeticao",
+  "difficulty": 3,
+  "description": "Leia um inteiro N (N >= 2). Imprima PRIMO se N for primo, senão imprima COMPOSTO.",
+  "hint": "Teste divisores de 2 até a raiz de N (ou até N-1); se algum dividir exatamente, não é primo.",
+  "test_cases": [
+    { "input": ["17"], "expected_output": ["PRIMO"] },
+    { "input": ["18"], "expected_output": ["COMPOSTO"] },
+    { "input": ["2"], "expected_output": ["PRIMO"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"ehPrimo\"\nvar\n  n, i: inteiro\ninicio\n  leia(n)\n  // PRIMO ou COMPOSTO\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro n, i\n    leia(n)\n    // teste primalidade\n  }\n}"
+  },
+  "tags": ["primo", "para", "matematica"]
+}

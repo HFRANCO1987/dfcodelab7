@@ -1,0 +1,17 @@
+{
+  "id": "2.01",
+  "title": "Area do retangulo",
+  "level": "operacoes-basicas",
+  "difficulty": 1,
+  "description": "Leia a base e a altura (reais) de um retangulo e calcule a area A = base * altura. Exiba a area com duas casas decimais e ponto decimal.",
+  "hint": "Multiplique base pela altura. No DFCODE use escreval(area:0:2) ou escreva(area:0:2) para fixar 2 casas decimais com ponto.",
+  "test_cases": [
+    { "input": ["5", "4"], "expected_output": ["20.00"] },
+    { "input": ["3.5", "2"], "expected_output": ["7.00"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"arearetangulo\"\nvar\n  base, altura, area: real\ninicio\n  leia(base)\n  leia(altura)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    real base, altura, area\n    leia(base)\n    leia(altura)\n\n  }\n}"
+  },
+  "tags": ["area", "geometria", "real", "multiplicacao"]
+}

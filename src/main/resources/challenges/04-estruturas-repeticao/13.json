@@ -1,0 +1,18 @@
+{
+  "id": "4.13",
+  "title": "Fibonacci até o n-ésimo termo",
+  "level": "estruturas-repeticao",
+  "difficulty": 2,
+  "description": "Leia um inteiro N (N >= 1). Imprima os N primeiros termos da sequência de Fibonacci assumindo F1 = 1 e F2 = 1, separados por um espaço em uma única linha.",
+  "hint": "F1=F2=1. Com a<-1 e b<-1: para n=1 escreva 1; para n>=2 imprima os dois primeiros com escreva (ex.: \"1\" e \" 1\"). Para i de 3 ate n: prox <- a+b; escreva(\" \", prox); faca a<-b, b<-prox. Uma unica linha: use escreva para termos e espacos; escreval so no fim se precisar. Sem funcoes extras.",
+  "test_cases": [
+    { "input": ["1"], "expected_output": ["1"] },
+    { "input": ["2"], "expected_output": ["1 1"] },
+    { "input": ["6"], "expected_output": ["1 1 2 3 5 8"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"fibonacci\"\nvar\n  n, i, a, b, c: inteiro\ninicio\n  leia(n)\n  // imprima n termos: 1 1 2 3 ...\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro n, i, a, b, c\n    leia(n)\n    // Fibonacci\n  }\n}"
+  },
+  "tags": ["fibonacci", "sequencia", "para"]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "6.11",
+  "title": "Remover duplicados preservando ordem",
+  "level": "vetores-arrays",
+  "difficulty": 2,
+  "description": "Leia 10 inteiros. Imprima apenas os valores distintos na ordem da primeira aparicao, um por linha.",
+  "hint": "Para cada elemento, verifique se ja foi impresso antes comparando com os anteriores no vetor original.",
+  "test_cases": [
+    {
+      "input": [
+        "1",
+        "2",
+        "2",
+        "3",
+        "1",
+        "4",
+        "3",
+        "5",
+        "5",
+        "6"
+      ],
+      "expected_output": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "input": [
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7"
+      ],
+      "expected_output": [
+        "7"
+      ]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"sem_duplicados\"\nvar\n  i, j: inteiro\n  v: vetor[1..10] de inteiro\n  ja: logico\ninicio\n  para i de 1 ate 10 faca\n    leia(v[i])\n  fimpara\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro i, j\n    inteiro v[10]\n    logico ja\n    para (i = 0; i < 10; i++) {\n      leia(v[i])\n    }\n\n  }\n}"
+  },
+  "tags": [
+    "vetor",
+    "unicos",
+    "medio"
+  ]
+}

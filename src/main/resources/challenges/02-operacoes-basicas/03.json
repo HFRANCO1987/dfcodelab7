@@ -1,0 +1,17 @@
+{
+  "id": "2.03",
+  "title": "Area do circulo",
+  "level": "operacoes-basicas",
+  "difficulty": 1,
+  "description": "Leia o raio (real) de um circulo. Calcule a area A = pi * raio^2 usando pi = 3.14159. Exiba a area com duas casas decimais.",
+  "hint": "leia(raio). pi <- 3.14159. Area <- pi * raio * raio (ou pi * raio ^ 2 com o operador ^). Para duas casas decimais use escreval(area:0:2) no DFCODE deste IDE. Nenhuma funcao extra obrigatoria.",
+  "test_cases": [
+    { "input": ["2"], "expected_output": ["12.57"] },
+    { "input": ["1"], "expected_output": ["3.14"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"areacirculo\"\nvar\n  raio, area, pi: real\ninicio\n  pi <- 3.14159\n  leia(raio)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    real raio, area, pi\n    pi = 3.14159\n    leia(raio)\n\n  }\n}"
+  },
+  "tags": ["area", "circulo", "real", "pi"]
+}

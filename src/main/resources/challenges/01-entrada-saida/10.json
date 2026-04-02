@@ -1,0 +1,17 @@
+{
+  "id": "1.10",
+  "title": "Real com duas casas decimais",
+  "level": "entrada-saida",
+  "difficulty": 1,
+  "description": "Leia um numero real e exiba o valor formatado com exatamente duas casas decimais (use ponto como separador decimal na saida).",
+  "hint": "Em DFCODE use :2:2 na formatacao de escrita; arredonde ou trunc conforme o enunciado da sua lista (aqui: duas casas apos o ponto).",
+  "test_cases": [
+    { "input": ["3.14159"], "expected_output": ["3.14"] },
+    { "input": ["7"], "expected_output": ["7.00"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"duascasas\"\nvar\n  x: real\ninicio\n  leia(x)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    real x\n    leia(x)\n\n  }\n}"
+  },
+  "tags": ["entrada", "saida", "real", "formatacao"]
+}

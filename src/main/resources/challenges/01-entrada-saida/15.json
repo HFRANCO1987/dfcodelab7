@@ -1,0 +1,18 @@
+{
+  "id": "1.15",
+  "title": "Minutos desde o inicio do dia",
+  "level": "entrada-saida",
+  "difficulty": 2,
+  "description": "Leia um horario no formato HH:MM (24 horas, com dois digitos para hora e dois para minutos). Exiba um unico inteiro: quantos minutos se passaram desde 00:00 ate esse horario.",
+  "hint": "Leia a linha como texto (HH:MM). Separe hora e minuto: copia(linha, 1, 2) e copia(linha, 4, 2). Transforme em inteiros com caracpnum(...), que le texto e devolve inteiro. TotalMinutos <- hora * 60 + minuto; escreval(TotalMinutos). Funcoes: copia, caracpnum, e escreval para a resposta.",
+  "test_cases": [
+    { "input": ["02:30"], "expected_output": ["150"] },
+    { "input": ["00:00"], "expected_output": ["0"] },
+    { "input": ["10:15"], "expected_output": ["615"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"minutosdia\"\nvar\n  h, m: inteiro\n  linha: caractere\ninicio\n  leia(linha)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    cadeia linha\n    inteiro h, m\n    leia(linha)\n\n  }\n}"
+  },
+  "tags": ["entrada", "saida", "texto", "aritmetica"]
+}

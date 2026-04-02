@@ -1,0 +1,19 @@
+{
+  "id": "3.08",
+  "title": "Classificar triângulo por lados",
+  "level": "estruturas-decisao",
+  "difficulty": 2,
+  "description": "Leia três lados de um triângulo válido. Classifique: EQUILATERO se os três forem iguais; ISOSCELES se exatamente dois forem iguais; ESCALENO se todos forem diferentes. Se não formarem triângulo, escreva INVALIDO.",
+  "hint": "Primeiro aplique a regra da existência do triângulo; depois compare pares de lados com igualdade.",
+  "test_cases": [
+    { "input": ["3", "3", "3"], "expected_output": ["EQUILATERO"] },
+    { "input": ["3", "3", "4"], "expected_output": ["ISOSCELES"] },
+    { "input": ["3", "4", "5"], "expected_output": ["ESCALENO"] },
+    { "input": ["1", "2", "5"], "expected_output": ["INVALIDO"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"tipoTriangulo\"\nvar\n  a, b, c: real\ninicio\n  leia(a)\n  leia(b)\n  leia(c)\n  // EQUILATERO, ISOSCELES, ESCALENO ou INVALIDO\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    real a, b, c\n    leia(a)\n    leia(b)\n    leia(c)\n    // EQUILATERO, ISOSCELES, ESCALENO ou INVALIDO\n  }\n}"
+  },
+  "tags": ["triangulo", "classificacao", "encadeado"]
+}

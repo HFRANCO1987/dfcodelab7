@@ -1,0 +1,17 @@
+{
+  "id": "2.09",
+  "title": "Area do losango",
+  "level": "operacoes-basicas",
+  "difficulty": 2,
+  "description": "Leia as diagonais maior D e menor d (reais) de um losango. Calcule a area A = (D * d) / 2. Exiba com duas casas decimais.",
+  "hint": "leia(D) e leia(d). Area <- (D * d) / 2. Parenteses garantem a multiplicacao antes da divisao. Exiba com escreval(area:0:2). So aritmetica basica.",
+  "test_cases": [
+    { "input": ["10", "8"], "expected_output": ["40.00"] },
+    { "input": ["6", "4"], "expected_output": ["12.00"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"arealosango\"\nvar\n  D, d, area: real\ninicio\n  leia(D)\n  leia(d)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    real D, d, area\n    leia(D)\n    leia(d)\n\n  }\n}"
+  },
+  "tags": ["area", "geometria", "losango", "real"]
+}

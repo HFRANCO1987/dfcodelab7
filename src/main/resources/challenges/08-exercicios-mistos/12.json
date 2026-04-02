@@ -1,0 +1,17 @@
+{
+  "id": "8.12",
+  "title": "Maquina de vendas - troco",
+  "level": "exercicios-mistos",
+  "difficulty": 3,
+  "description": "Leia o preco do produto em centavos e o valor inserido pelo cliente em centavos. Se valor >= preco, imprima o troco (inteiro em centavos); caso contrario imprima Insuficiente.",
+  "hint": "troco = valor - preco quando valor >= preco.",
+  "test_cases": [
+    { "input": ["250", "300"], "expected_output": ["50"] },
+    { "input": ["100", "50"], "expected_output": ["Insuficiente"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"vending\"\nvar\n  preco, pago, troco: inteiro\ninicio\n  leia(preco)\n  leia(pago)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro preco, pago, troco\n    leia(preco)\n    leia(pago)\n\n  }\n}"
+  },
+  "tags": ["vendas", "troco", "condicional"]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "6.05",
+  "title": "Media de 12 numeros no vetor",
+  "level": "vetores-arrays",
+  "difficulty": 1,
+  "description": "Leia 12 numeros reais em um vetor e escreva a media aritmetica com duas casas decimais.",
+  "hint": "Some todos os elementos em um acumulador e divida por 12.0.",
+  "test_cases": [
+    {
+      "input": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "expected_output": [
+        "6.5"
+      ]
+    },
+    {
+      "input": [
+        "10",
+        "10",
+        "10",
+        "10",
+        "10",
+        "10",
+        "10",
+        "10",
+        "10",
+        "10",
+        "10",
+        "10"
+      ],
+      "expected_output": [
+        "10"
+      ]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"media_doze\"\nvar\n  i: inteiro\n  v: vetor[1..12] de real\n  soma, media: real\ninicio\n  soma <- 0\n  para i de 1 ate 12 faca\n    leia(v[i])\n  fimpara\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro i\n    real v[12]\n    real soma, media\n    soma = 0.0\n    para (i = 0; i < 12; i++) {\n      leia(v[i])\n    }\n\n  }\n}"
+  },
+  "tags": [
+    "vetor",
+    "media",
+    "facil"
+  ]
+}

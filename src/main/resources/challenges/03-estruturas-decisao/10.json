@@ -1,0 +1,20 @@
+{
+  "id": "3.10",
+  "title": "IMC e classificação",
+  "level": "estruturas-decisao",
+  "difficulty": 2,
+  "description": "Leia peso (kg) e altura (m). Calcule IMC = peso / (altura * altura). Classifique: ABAIXO se IMC < 18.5; IDEAL se IMC < 25; SOBREPESO se IMC < 30; OBESIDADE se IMC < 40; senão MORBIDA.",
+  "hint": "Use comparações em cascata (do menor intervalo ao maior) ou vários se-senao encadeados.",
+  "test_cases": [
+    { "input": ["50", "1.80"], "expected_output": ["ABAIXO"] },
+    { "input": ["70", "1.75"], "expected_output": ["IDEAL"] },
+    { "input": ["72", "1.68"], "expected_output": ["SOBREPESO"] },
+    { "input": ["100", "1.65"], "expected_output": ["OBESIDADE"] },
+    { "input": ["120", "1.60"], "expected_output": ["MORBIDA"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"imc\"\nvar\n  peso, altura, imc: real\ninicio\n  leia(peso)\n  leia(altura)\n  // calcule imc e escreva ABAIXO, IDEAL, SOBREPESO, OBESIDADE ou MORBIDA\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    real peso, altura, imc\n    leia(peso)\n    leia(altura)\n    // classifique o IMC\n  }\n}"
+  },
+  "tags": ["imc", "real", "intervalos"]
+}

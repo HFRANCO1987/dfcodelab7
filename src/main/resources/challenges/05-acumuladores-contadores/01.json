@@ -1,0 +1,54 @@
+{
+  "id": "5.01",
+  "title": "Media aritmetica de 10 valores",
+  "level": "acumuladores-contadores",
+  "difficulty": 1,
+  "description": "Leia 10 numeros reais e escreva na tela a media aritmetica deles (soma dividida por 10). Exiba o resultado com ate duas casas decimais.",
+  "hint": "Use um acumulador (soma) dentro de um laco de 1 ate 10. A media e soma / 10.0 para evitar divisao inteira.",
+  "test_cases": [
+    {
+      "input": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "expected_output": [
+        "5.5"
+      ]
+    },
+    {
+      "input": [
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7"
+      ],
+      "expected_output": [
+        "7"
+      ]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"media_dez\"\nvar\n  i: inteiro\n  n, soma, media: real\ninicio\n  soma <- 0\n  para i de 1 ate 10 faca\n    leia(n)\n    soma <- soma + n\n  fimpara\n  media <- soma / 10\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro i\n    real n, soma, media\n    soma = 0.0\n    para (i = 1; i <= 10; i++) {\n      leia(n)\n      soma = soma + n\n    }\n    media = soma / 10\n\n  }\n}"
+  },
+  "tags": [
+    "laco",
+    "acumulador",
+    "media",
+    "facil"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "8.07",
+  "title": "Sudoku 4x4 - verificar linhas",
+  "level": "exercicios-mistos",
+  "difficulty": 3,
+  "description": "Leia dezesseis inteiros de 1 a 4 formando grade 4x4 (linha a linha). Verifique se cada linha contem exatamente uma ocorrencia de cada valor 1,2,3,4. Imprima Sim se todas as quatro linhas forem validas; caso contrario Nao.",
+  "hint": "Para cada linha, use contadores ou marque visitados; se algum numero falta ou repete, invalido.",
+  "test_cases": [
+    { "input": ["1", "2", "3", "4", "3", "4", "1", "2", "2", "1", "4", "3", "4", "3", "2", "1"], "expected_output": ["Sim"] },
+    { "input": ["1", "1", "2", "3", "4", "3", "2", "1", "2", "3", "4", "1", "3", "2", "1", "4"], "expected_output": ["Nao"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"sudoku4linhas\"\nvar\n  g: vetor[1..4, 1..4] de inteiro\n  i, j: inteiro\n  ok: logico\ninicio\n  para i de 1 ate 4 faca\n    para j de 1 ate 4 faca\n      leia(g[i, j])\n    fimpara\n  fimpara\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro g[4][4]\n    inteiro i, j\n    logico ok = verdadeiro\n    para (i = 0; i < 4; i++) {\n      para (j = 0; j < 4; j++) {\n        leia(g[i][j])\n      }\n    }\n\n  }\n}"
+  },
+  "tags": ["sudoku", "validacao", "matriz", "4x4"]
+}

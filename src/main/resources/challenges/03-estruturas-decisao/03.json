@@ -1,0 +1,18 @@
+{
+  "id": "3.03",
+  "title": "Média e aprovação",
+  "level": "estruturas-decisao",
+  "difficulty": 1,
+  "description": "Leia duas notas (reais), calcule a média aritmética e escreva APROVADO se a média for maior ou igual a 6, senão escreva REPROVADO.",
+  "hint": "Some as duas notas, divida por 2 e compare com 6 usando >=.",
+  "test_cases": [
+    { "input": ["7", "8"], "expected_output": ["APROVADO"] },
+    { "input": ["4", "5"], "expected_output": ["REPROVADO"] },
+    { "input": ["6", "6"], "expected_output": ["APROVADO"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"mediaAprovacao\"\nvar\n  n1, n2, media: real\ninicio\n  leia(n1)\n  leia(n2)\n  // calcule media e escreva APROVADO ou REPROVADO\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    real n1, n2, media\n    leia(n1)\n    leia(n2)\n    // calcule media e escreva APROVADO ou REPROVADO\n  }\n}"
+  },
+  "tags": ["media", "aprovacao", "se-senao"]
+}

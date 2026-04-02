@@ -1,0 +1,46 @@
+{
+  "id": "5.09",
+  "title": "Soma, menor, media e pares ate zero",
+  "level": "acumuladores-contadores",
+  "difficulty": 2,
+  "description": "Leia inteiros ate 0 (sentinela). Escreva quatro linhas: soma de todos, menor valor, media com duas casas decimais, quantidade de valores pares. Se nao houver valores antes do zero, escreva soma 0, menor 0, media 0, pares 0.",
+  "hint": "Para o menor, inicialize com o primeiro valor valido ou use uma flag na primeira leitura.",
+  "test_cases": [
+    {
+      "input": [
+        "4",
+        "1",
+        "6",
+        "2",
+        "0"
+      ],
+      "expected_output": [
+        "13",
+        "1",
+        "3.25",
+        "3"
+      ]
+    },
+    {
+      "input": [
+        "0"
+      ],
+      "expected_output": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"varios_stats\"\nvar\n  n, soma, menor, cont, pares: inteiro\n  media: real\n  primeiro: logico\ninicio\n  soma <- 0\n  cont <- 0\n  pares <- 0\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro n, soma, menor, cont, pares\n    real media\n    logico primeiro\n\n  }\n}"
+  },
+  "tags": [
+    "menor",
+    "pares",
+    "media",
+    "medio"
+  ]
+}

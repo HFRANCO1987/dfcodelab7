@@ -1,0 +1,97 @@
+{
+  "id": "5.13",
+  "title": "30 notas: aprovados, recuperacao e reprovados",
+  "level": "acumuladores-contadores",
+  "difficulty": 2,
+  "description": "Leia exatamente 30 notas reais. Escreva tres linhas com as quantidades: aprovados (nota >= 7), em recuperacao (nota >= 5 e < 7), reprovados (nota < 5).",
+  "hint": "Use tres contadores. Cuidado com os intervalos: 7 ou mais e aprovado; entre 5 (inclusive) e 7 (exclusive) e recuperacao.",
+  "test_cases": [
+    {
+      "input": [
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5",
+        "7.5"
+      ],
+      "expected_output": [
+        "30",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "input": [
+        "8",
+        "8",
+        "8",
+        "8",
+        "8",
+        "8",
+        "8",
+        "8",
+        "8",
+        "8",
+        "5.5",
+        "5.5",
+        "5.5",
+        "5.5",
+        "5.5",
+        "5.5",
+        "5.5",
+        "5.5",
+        "5.5",
+        "5.5",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "4"
+      ],
+      "expected_output": [
+        "10",
+        "10",
+        "10"
+      ]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"trinta_notas\"\nvar\n  i: inteiro\n  n: real\n  ap, rec, rep: inteiro\ninicio\n  ap <- 0\n  rec <- 0\n  rep <- 0\n  para i de 1 ate 30 faca\n    leia(n)\n\n  fimpara\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro i\n    real n\n    inteiro ap, rec, rep\n    ap = 0\n    rec = 0\n    rep = 0\n    para (i = 1; i <= 30; i++) {\n      leia(n)\n\n    }\n\n  }\n}"
+  },
+  "tags": [
+    "laco",
+    "classificacao",
+    "medio"
+  ]
+}

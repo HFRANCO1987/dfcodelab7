@@ -1,0 +1,18 @@
+{
+  "id": "3.05",
+  "title": "Ordem crescente",
+  "level": "estruturas-decisao",
+  "difficulty": 1,
+  "description": "Leia dois valores inteiros e escreva-os em ordem crescente (menor primeiro, maior depois), separados por um espaço em uma única linha. Se forem iguais, repita o valor duas vezes.",
+  "hint": "Se o primeiro for maior que o segundo, troque a ordem mentalmente ao escrever.",
+  "test_cases": [
+    { "input": ["5", "2"], "expected_output": ["2 5"] },
+    { "input": ["1", "9"], "expected_output": ["1 9"] },
+    { "input": ["4", "4"], "expected_output": ["4 4"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"ordemCrescente\"\nvar\n  a, b: inteiro\ninicio\n  leia(a)\n  leia(b)\n  // escreva os dois valores em ordem crescente (menor maior)\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro a, b\n    leia(a)\n    leia(b)\n    // escreva os dois valores em ordem crescente\n  }\n}"
+  },
+  "tags": ["condicional", "ordenacao"]
+}

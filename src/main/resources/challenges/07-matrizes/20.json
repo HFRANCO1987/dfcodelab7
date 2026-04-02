@@ -1,0 +1,17 @@
+{
+  "id": "7.20",
+  "title": "Floyd-Warshall - menor caminho",
+  "level": "matrizes",
+  "difficulty": 3,
+  "description": "Leia um inteiro N (2 <= N <= 6). Leia N*N inteiros nao negativos: matriz de pesos W onde W[i][j] e o peso da aresta direta i->j; use 999 para representar ausencia de aresta (infinito), exceto que W[i][i] = 0. Aplique Floyd-Warshall e imprima um unico inteiro: a distancia minima do vertice 0 ao vertice N-1 apos considerar todos os vertices como intermediarios. Se nao houver caminho, imprima -1.",
+  "hint": "Copie a entrada em dist[i,j] (1..N). Triplo para: k, i, j de 1 ate n. Candidato <- dist[i,k]+dist[k,j]; evite somar quando dist[i,k]=999 ou dist[k,j]=999 se isso gerar caminho invalido, ou use um INF grande e teste candidato < dist[i,j] com se. Atualize com se candidato < dist[i,j] entao dist[i,j] <- candidato. Resposta dist[1,n] em base 1 (vertice 0 ao N-1 no enunciado). min manual com se; nao ha min() de lista pronta. Floyd e so lacos.",
+  "test_cases": [
+    { "input": ["4", "0", "1", "999", "10", "1", "0", "1", "999", "999", "1", "0", "1", "10", "999", "1", "0", "0", "3"], "expected_output": ["3"] },
+    { "input": ["2", "0", "999", "999", "0", "0", "1"], "expected_output": ["-1"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"floyd\"\nvar\n  dist: vetor[1..6, 1..6] de inteiro\n  n, i, j, k, inf: inteiro\ninicio\n  inf <- 999\n  leia(n)\n  para i de 1 ate n faca\n    para j de 1 ate n faca\n      leia(dist[i, j])\n    fimpara\n  fimpara\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro dist[6][6]\n    inteiro n, i, j, k\n    inteiro inf = 999\n    leia(n)\n    para (i = 0; i < n; i++) {\n      para (j = 0; j < n; j++) {\n        leia(dist[i][j])\n      }\n    }\n\n  }\n}"
+  },
+  "tags": ["matriz", "floyd-warshall", "menor-caminho", "grafos"]
+}

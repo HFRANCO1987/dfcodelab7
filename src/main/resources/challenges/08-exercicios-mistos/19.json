@@ -1,0 +1,17 @@
+{
+  "id": "8.19",
+  "title": "Comprimento em bits - codificacao tipo Huffman",
+  "level": "exercicios-mistos",
+  "difficulty": 3,
+  "description": "Leia uma palavra S (apenas letras maiusculas A, B e C, tamanho 1 a 20). Calcule o numero total de bits da codificacao de Huffman otima: some, para cada simbolo distinto, frequencia * profundidade da folha na arvore de Huffman construida pelo algoritmo classico (mesclar sempre os dois menores). Imprima esse total.",
+  "hint": "Conte frequencias; construa a arvore combinando sempre os dois menores nos; profundidades definem comprimentos.",
+  "test_cases": [
+    { "input": ["AABBCC"], "expected_output": ["10"] },
+    { "input": ["AB"], "expected_output": ["2"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"huffman\"\nvar\n  s: caractere\n  fa, fb, fc: inteiro\ninicio\n  leia(s)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    cadeia s\n    inteiro fa = 0, fb = 0, fc = 0\n    leia(s)\n\n  }\n}"
+  },
+  "tags": ["huffman", "compressao", "frequencia", "arvore"]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "1.04",
+  "title": "Primeiro e ultimo nome",
+  "level": "entrada-saida",
+  "difficulty": 1,
+  "description": "Leia um nome completo (varias palavras separadas por espaco em uma unica linha). Exiba duas linhas: Primeiro: <primeira palavra> e Ultimo: <ultima palavra>.",
+  "hint": "Leia a linha inteira com leia(completo). A primeira palavra vai do inicio ate antes do primeiro espaco; a ultima comeca depois do ultimo espaco. No DFCODELAB use compr(completo) para o tamanho; copia(texto, inicio, quantidade) para fatiar (posicoes em 1); pos(\" \", texto) acha o primeiro espaco. Primeiro nome: copia(completo, 1, posEspaco-1) quando existe espaco. Para o ultimo nome, percorra i de compr(completo) ate 1 e localize o ultimo caractere igual a espaco, depois copie da posicao seguinte ate o fim.",
+  "test_cases": [
+    {
+      "input": ["Maria Clara Santos"],
+      "expected_output": ["Primeiro: Maria", "Ultimo: Santos"]
+    },
+    {
+      "input": ["Joao Silva"],
+      "expected_output": ["Primeiro: Joao", "Ultimo: Silva"]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"primeiroultimo\"\nvar\n  completo: caractere\ninicio\n  leia(completo)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    cadeia completo\n    leia(completo)\n\n  }\n}"
+  },
+  "tags": ["entrada", "saida", "texto", "strings"]
+}

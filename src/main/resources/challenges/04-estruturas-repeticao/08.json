@@ -1,0 +1,17 @@
+{
+  "id": "4.08",
+  "title": "Senha diferente do usuário",
+  "level": "estruturas-repeticao",
+  "difficulty": 2,
+  "description": "Leia um nome de usuário e uma senha (texto). Enquanto a senha for exatamente igual ao usuário, exija nova senha. Quando a senha for diferente, escreva CADASTRO OK em uma linha.",
+  "hint": "Compare strings com = na sua linguagem; o laço continua enquanto forem iguais.",
+  "test_cases": [
+    { "input": ["ana", "ana", "ana", "segredo"], "expected_output": ["CADASTRO OK"] },
+    { "input": ["bob", "x123"], "expected_output": ["CADASTRO OK"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"senhaDiferente\"\nvar\n  u, s: caractere\ninicio\n  leia(u)\n  leia(s)\n  // enquanto s = u, leia nova s\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    cadeia u, s\n    leia(u)\n    leia(s)\n    // senha <> usuario\n  }\n}"
+  },
+  "tags": ["enquanto", "cadeia", "validacao"]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2.11",
+  "title": "Media ponderada",
+  "level": "operacoes-basicas",
+  "difficulty": 2,
+  "description": "Leia duas notas n1 e n2 (reais). Calcule a media ponderada com peso 2 para n1 e peso 3 para n2: MP = (n1*2 + n2*3) / 5. Exiba com duas casas decimais.",
+  "hint": "Multiplique a primeira nota por 2, a segunda por 3, some e divida por 5.",
+  "test_cases": [
+    { "input": ["7", "8"], "expected_output": ["7.60"] },
+    { "input": ["10", "0"], "expected_output": ["4.00"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"mediaponderada\"\nvar\n  n1, n2, mp: real\ninicio\n  leia(n1)\n  leia(n2)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    real n1, n2, mp\n    leia(n1)\n    leia(n2)\n\n  }\n}"
+  },
+  "tags": ["media", "ponderada", "real"]
+}

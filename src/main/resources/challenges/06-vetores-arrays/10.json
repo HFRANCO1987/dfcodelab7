@@ -1,0 +1,111 @@
+{
+  "id": "6.10",
+  "title": "Frequencia por valor no vetor",
+  "level": "vetores-arrays",
+  "difficulty": 2,
+  "description": "Leia 20 inteiros em um vetor V. Para cada indice i de 1 a 20, escreva em uma linha quantas vezes o valor V[i] aparece no vetor inteiro (incluindo repeticoes na mesma posicao).",
+  "hint": "Para cada i, percorra j de 1 a 20 e incremente um contador quando V[j] = V[i].",
+  "test_cases": [
+    {
+      "input": [
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5",
+        "5"
+      ],
+      "expected_output": [
+        "20",
+        "20",
+        "20",
+        "20",
+        "20",
+        "20",
+        "20",
+        "20",
+        "20",
+        "20",
+        "20",
+        "20",
+        "20",
+        "20",
+        "20",
+        "20",
+        "20",
+        "20",
+        "20",
+        "20"
+      ]
+    },
+    {
+      "input": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "1",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2",
+        "2"
+      ],
+      "expected_output": [
+        "10",
+        "10",
+        "10",
+        "10",
+        "10",
+        "10",
+        "10",
+        "10",
+        "10",
+        "10",
+        "10",
+        "10",
+        "10",
+        "10",
+        "10",
+        "10",
+        "10",
+        "10",
+        "10",
+        "10"
+      ]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"frequencia_vinte\"\nvar\n  i, j, f: inteiro\n  v: vetor[1..20] de inteiro\ninicio\n  para i de 1 ate 20 faca\n    leia(v[i])\n  fimpara\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro i, j, f\n    inteiro v[20]\n    para (i = 0; i < 20; i++) {\n      leia(v[i])\n    }\n\n  }\n}"
+  },
+  "tags": [
+    "vetor",
+    "contador",
+    "medio"
+  ]
+}

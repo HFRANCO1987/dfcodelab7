@@ -1,0 +1,23 @@
+{
+  "id": "1.12",
+  "title": "Digitos de um numero de 4 digitos",
+  "level": "entrada-saida",
+  "difficulty": 2,
+  "description": "Leia um numero inteiro com exatamente 4 digitos (1000 a 9999). Exiba quatro linhas, cada uma com um digito na ordem da esquerda para a direita.",
+  "hint": "Apos leia(n), duas estrategias: (1) Aritmetica: d1 <- n div 1000; n <- n mod 1000; d2 <- n div 100; n <- n mod 100; d3 <- n div 10; d4 <- n mod 10; quatro escreval (um digito por linha). (2) Texto: s <- numpcarac(n) e quatro escreval(copia(s,1,1)), copia(s,2,1), etc. numpcarac(numero) vira cadeia; copia fatia com inicio em 1.",
+  "test_cases": [
+    {
+      "input": ["4829"],
+      "expected_output": ["4", "8", "2", "9"]
+    },
+    {
+      "input": ["1000"],
+      "expected_output": ["1", "0", "0", "0"]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"digitos\"\nvar\n  n, m: inteiro\ninicio\n  leia(n)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro n\n    leia(n)\n\n  }\n}"
+  },
+  "tags": ["entrada", "saida", "inteiro", "aritmetica"]
+}

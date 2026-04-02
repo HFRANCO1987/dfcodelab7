@@ -1,0 +1,72 @@
+{
+  "id": "6.13",
+  "title": "Ordenar nomes alfabeticamente",
+  "level": "vetores-arrays",
+  "difficulty": 2,
+  "description": "Leia 10 nomes (uma palavra cada, sem espacos). Armazene em um vetor e imprima-os em ordem alfabetica crescente, um por linha.",
+  "hint": "Use comparacao lexicografica de cadeias (bubble sort com > nas strings).",
+  "test_cases": [
+    {
+      "input": [
+        "Carlos",
+        "Ana",
+        "Bruno",
+        "Diana",
+        "Eva",
+        "Fabio",
+        "Gabi",
+        "Hugo",
+        "Ivo",
+        "Julia"
+      ],
+      "expected_output": [
+        "Ana",
+        "Bruno",
+        "Carlos",
+        "Diana",
+        "Eva",
+        "Fabio",
+        "Gabi",
+        "Hugo",
+        "Ivo",
+        "Julia"
+      ]
+    },
+    {
+      "input": [
+        "ze",
+        "aa",
+        "bb",
+        "cc",
+        "dd",
+        "ee",
+        "ff",
+        "gg",
+        "hh",
+        "ii"
+      ],
+      "expected_output": [
+        "aa",
+        "bb",
+        "cc",
+        "dd",
+        "ee",
+        "ff",
+        "gg",
+        "hh",
+        "ii",
+        "ze"
+      ]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"nomes_ordenados\"\nvar\n  i, j: inteiro\n  aux: caractere\n  n: vetor[1..10] de caractere\ninicio\n  para i de 1 ate 10 faca\n    leia(n[i])\n  fimpara\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro i, j\n    cadeia aux\n    cadeia n[10]\n    para (i = 0; i < 10; i++) {\n      leia(n[i])\n    }\n\n  }\n}"
+  },
+  "tags": [
+    "vetor",
+    "cadeia",
+    "ordenacao",
+    "medio"
+  ]
+}

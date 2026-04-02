@@ -1,0 +1,17 @@
+{
+  "id": "8.11",
+  "title": "Cifra de Cesar com chave",
+  "level": "exercicios-mistos",
+  "difficulty": 3,
+  "description": "Leia um inteiro K (deslocamento, 0-25), depois uma palavra em letras maiusculas A-Z sem espacos. Criptografe com Cesar: cada letra avanca K posicoes no alfabeto (com retorno de Z para A). Imprima a palavra cifrada.",
+  "hint": "Converta letra para numero 0-25, some K mod 26, converta de volta para caractere.",
+  "test_cases": [
+    { "input": ["3", "ABC"], "expected_output": ["DEF"] },
+    { "input": ["1", "ZZZ"], "expected_output": ["AAA"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"caesar\"\nvar\n  k, i, n, p: inteiro\n  s: caractere\n  pal: caractere\ninicio\n  leia(k)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro k, i, n, p\n    cadeia pal\n    leia(k)\n    leia(pal)\n\n  }\n}"
+  },
+  "tags": ["criptografia", "cesar", "string", "caractere"]
+}

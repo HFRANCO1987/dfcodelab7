@@ -1,0 +1,22 @@
+{
+  "id": "4.05",
+  "title": "Ímpares até 50",
+  "level": "estruturas-repeticao",
+  "difficulty": 1,
+  "description": "Imprima todos os números ímpares de 1 a 50 (inclusive), um por linha.",
+  "hint": "Percorra de 1 a 50 e use mod 2 <> 0, ou incremente de 2 a partir de 1.",
+  "test_cases": [
+    {
+      "input": [],
+      "expected_output": [
+        "1", "3", "5", "7", "9", "11", "13", "15", "17", "19", "21", "23", "25",
+        "27", "29", "31", "33", "35", "37", "39", "41", "43", "45", "47", "49"
+      ]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"impares\"\nvar\n  i: inteiro\ninicio\n  // impares de 1 a 50\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro i\n    // impares 1..50\n  }\n}"
+  },
+  "tags": ["para", "paridade", "filtro"]
+}

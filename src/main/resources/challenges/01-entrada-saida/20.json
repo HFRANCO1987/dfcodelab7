@@ -1,0 +1,23 @@
+{
+  "id": "1.20",
+  "title": "Endereco padronizado",
+  "level": "entrada-saida",
+  "difficulty": 2,
+  "description": "Leia quatro linhas: logradouro, numero (inteiro), bairro e cidade. Exiba uma unica linha no formato: LOGRADOURO, N - BAIRRO - CIDADE (tudo em maiusculas).",
+  "hint": "Leia as quatro entradas, converta textos para maiusculas e monte a string com virgulas e hifens conforme o modelo.",
+  "test_cases": [
+    {
+      "input": ["Rua das Flores", "100", "Centro", "Brasilia"],
+      "expected_output": ["RUA DAS FLORES, 100 - CENTRO - BRASILIA"]
+    },
+    {
+      "input": ["Av Paulista", "1578", "Bela Vista", "Sao Paulo"],
+      "expected_output": ["AV PAULISTA, 1578 - BELA VISTA - SAO PAULO"]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"enderecopadrao\"\nvar\n  logra, bairro, cidade: caractere\n  numero: inteiro\ninicio\n  leia(logra)\n  leia(numero)\n  leia(bairro)\n  leia(cidade)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    cadeia logra, bairro, cidade\n    inteiro numero\n    leia(logra)\n    leia(numero)\n    leia(bairro)\n    leia(cidade)\n\n  }\n}"
+  },
+  "tags": ["entrada", "saida", "texto", "formatacao"]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2.19",
+  "title": "Juros compostos",
+  "level": "operacoes-basicas",
+  "difficulty": 3,
+  "description": "Leia o capital C (real), a taxa i por periodo em decimal (real, ex.: 0.02 para 2%) e o numero de periodos t (inteiro). Calcule o montante M = C * (1 + i)^t. Exiba M com duas casas decimais.",
+  "hint": "M <- C * pot(1 + i, t): funcao embutida pot(base, expoente) com t inteiro. Equivale a C * (1+i) ^ t com o operador ^. leia(C), leia(i), leia(t). Resultado com escreval(M:0:2). Sem funcao financeira extra.",
+  "test_cases": [
+    { "input": ["1000", "0.02", "12"], "expected_output": ["1268.24"] },
+    { "input": ["100", "0.10", "2"], "expected_output": ["121.00"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"juroscompostos\"\nvar\n  C, i, M: real\n  t: inteiro\ninicio\n  leia(C)\n  leia(i)\n  leia(t)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    real C, i, M\n    inteiro t\n    leia(C)\n    leia(i)\n    leia(t)\n\n  }\n}"
+  },
+  "tags": ["juros", "compostos", "potencia", "financeiro"]
+}

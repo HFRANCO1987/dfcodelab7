@@ -1,0 +1,17 @@
+{
+  "id": "7.04",
+  "title": "Diagonal principal de matriz 5x5",
+  "level": "matrizes",
+  "difficulty": 1,
+  "description": "Leia vinte e cinco inteiros em ordem linha a linha para uma matriz 5x5. Imprima os elementos da diagonal principal (posicoes onde linha igual a coluna), na ordem da linha 0 ate 4, separados por um espaco em uma unica linha.",
+  "hint": "Leia com dois para encadeados (i e j de 1 ate 5). Para imprimir a diagonal: para i de 1 ate 5 use escreva(m[i,i]) e escreva(\" \") entre termos (exceto depois do ultimo), ou acumule num texto. No DFCODE deste IDE os indices da matriz comecam em 1. Nenhuma funcao extra e necessaria.",
+  "test_cases": [
+    { "input": ["1", "0", "0", "0", "0", "0", "2", "0", "0", "0", "0", "0", "3", "0", "0", "0", "0", "0", "4", "0", "0", "0", "0", "0", "5"], "expected_output": ["1 2 3 4 5"] },
+    { "input": ["5", "5", "5", "5", "5", "5", "5", "5", "5", "5", "5", "5", "5", "5", "5", "5", "5", "5", "5", "5", "5", "5", "5", "5", "5"], "expected_output": ["5 5 5 5 5"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"diagprincipal55\"\nvar\n  m: vetor[1..5, 1..5] de inteiro\n  i, j: inteiro\ninicio\n  para i de 1 ate 5 faca\n    para j de 1 ate 5 faca\n      leia(m[i, j])\n    fimpara\n  fimpara\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro m[5][5]\n    inteiro i, j\n    para (i = 0; i < 5; i++) {\n      para (j = 0; j < 5; j++) {\n        leia(m[i][j])\n      }\n    }\n\n  }\n}"
+  },
+  "tags": ["matriz", "diagonal", "5x5"]
+}

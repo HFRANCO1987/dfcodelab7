@@ -1,0 +1,23 @@
+{
+  "id": "1.03",
+  "title": "Ficha cadastral",
+  "level": "entrada-saida",
+  "difficulty": 1,
+  "description": "Leia o nome, a idade (inteiro) e a cidade de uma pessoa. Exiba uma ficha cadastral com tres linhas: Nome: ..., Idade: ... anos, Cidade: ...",
+  "hint": "Faca tres leituras na ordem nome, idade, cidade. Use tres escreval() com os rotulos pedidos.",
+  "test_cases": [
+    {
+      "input": ["Ana", "25", "Brasilia"],
+      "expected_output": ["Nome: Ana", "Idade: 25 anos", "Cidade: Brasilia"]
+    },
+    {
+      "input": ["Carlos", "30", "Sao Paulo"],
+      "expected_output": ["Nome: Carlos", "Idade: 30 anos", "Cidade: Sao Paulo"]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"fichacadastral\"\nvar\n  nome, cidade: caractere\n  idade: inteiro\ninicio\n  leia(nome)\n  leia(idade)\n  leia(cidade)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    cadeia nome, cidade\n    inteiro idade\n    leia(nome)\n    leia(idade)\n    leia(cidade)\n\n  }\n}"
+  },
+  "tags": ["entrada", "saida", "texto", "inteiro"]
+}

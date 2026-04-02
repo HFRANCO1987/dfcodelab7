@@ -1,0 +1,39 @@
+{
+  "id": "5.12",
+  "title": "Precos ate zero: total e quantidade",
+  "level": "acumuladores-contadores",
+  "difficulty": 2,
+  "description": "Leia precos (reais) repetidamente ate que seja digitado 0. Escreva duas linhas: valor total (soma) com duas casas decimais e quantidade de produtos (quantas leituras antes do zero).",
+  "hint": "O zero encerra; nao some o zero. Conte uma unidade por preco valido.",
+  "test_cases": [
+    {
+      "input": [
+        "10.5",
+        "20",
+        "0"
+      ],
+      "expected_output": [
+        "30.5",
+        "2"
+      ]
+    },
+    {
+      "input": [
+        "0"
+      ],
+      "expected_output": [
+        "0",
+        "0"
+      ]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"precos_total\"\nvar\n  p, total: real\n  qtd: inteiro\ninicio\n  total <- 0\n  qtd <- 0\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    real p, total\n    inteiro qtd\n    total = 0.0\n    qtd = 0\n\n  }\n}"
+  },
+  "tags": [
+    "sentinela",
+    "soma",
+    "medio"
+  ]
+}

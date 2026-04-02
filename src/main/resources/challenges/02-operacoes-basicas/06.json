@@ -1,0 +1,17 @@
+{
+  "id": "2.06",
+  "title": "Custo final do carro",
+  "level": "operacoes-basicas",
+  "difficulty": 2,
+  "description": "Leia o custo de fabrica (real) de um carro. O preco ao consumidor e o custo de fabrica acrescido de 28% do distribuidor e depois de 45% de impostos sobre o preco ja com distribuidor (preco final = fabrica * 1.28 * 1.45). Exiba o custo final com duas casas decimais.",
+  "hint": "Multiplique o custo de fabrica por 1.28 e o resultado por 1.45, ou equivalente em uma unica expressao.",
+  "test_cases": [
+    { "input": ["10000"], "expected_output": ["18560.00"] },
+    { "input": ["20000"], "expected_output": ["37120.00"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"custocarro\"\nvar\n  fabrica, final: real\ninicio\n  leia(fabrica)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    real fabrica, final\n    leia(fabrica)\n\n  }\n}"
+  },
+  "tags": ["porcentagem", "real", "encadeamento"]
+}

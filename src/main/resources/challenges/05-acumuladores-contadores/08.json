@@ -1,0 +1,44 @@
+{
+  "id": "5.08",
+  "title": "Numeros ate zero: quantidade, media e maiores de 21",
+  "level": "acumuladores-contadores",
+  "difficulty": 2,
+  "description": "Leia numeros inteiros ate que seja digitado 0 (sentinela, nao conta). Escreva tres linhas: quantidade de valores lidos, media aritmetica com duas casas decimais, e quantidade de valores maiores ou iguais a 21.",
+  "hint": "O zero encerra; nao some nem conte o zero. Trate quantidade zero para evitar divisao por zero na media.",
+  "test_cases": [
+    {
+      "input": [
+        "15",
+        "25",
+        "35",
+        "0"
+      ],
+      "expected_output": [
+        "3",
+        "25",
+        "3"
+      ]
+    },
+    {
+      "input": [
+        "10",
+        "5",
+        "0"
+      ],
+      "expected_output": [
+        "2",
+        "7.5",
+        "0"
+      ]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"ate_zero_stats\"\nvar\n  n, cont, soma, ge21: inteiro\n  media: real\ninicio\n  cont <- 0\n  soma <- 0\n  ge21 <- 0\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro n, cont, soma, ge21\n    real media\n    cont = 0\n    soma = 0\n    ge21 = 0\n\n  }\n}"
+  },
+  "tags": [
+    "sentinela",
+    "contador",
+    "medio"
+  ]
+}

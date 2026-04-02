@@ -1,0 +1,17 @@
+{
+  "id": "7.05",
+  "title": "Diagonal secundaria de matriz 4x4",
+  "level": "matrizes",
+  "difficulty": 1,
+  "description": "Leia dezesseis inteiros para uma matriz 4x4. Imprima os elementos da diagonal secundaria (coluna 3-i quando a linha e i, em base 0), na ordem da primeira linha ate a ultima, separados por espaco em uma linha.",
+  "hint": "Com matriz 1..4, na linha i a diagonal secundaria esta na coluna j = 5 - i (no geral n+1-i para NxN). Imprima m[i, 5-i] para i de 1 ate 4, separando com espaco (escreva). So lacos e indices; sem funcoes prontas.",
+  "test_cases": [
+    { "input": ["0", "0", "0", "1", "0", "0", "2", "0", "0", "3", "0", "0", "4", "0", "0", "0"], "expected_output": ["1 2 3 4"] },
+    { "input": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16"], "expected_output": ["4 7 10 13"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"diagsec44\"\nvar\n  m: vetor[1..4, 1..4] de inteiro\n  i, j: inteiro\ninicio\n  para i de 1 ate 4 faca\n    para j de 1 ate 4 faca\n      leia(m[i, j])\n    fimpara\n  fimpara\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro m[4][4]\n    inteiro i, j\n    para (i = 0; i < 4; i++) {\n      para (j = 0; j < 4; j++) {\n        leia(m[i][j])\n      }\n    }\n\n  }\n}"
+  },
+  "tags": ["matriz", "diagonal-secundaria", "4x4"]
+}

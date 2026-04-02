@@ -1,0 +1,17 @@
+{
+  "id": "7.15",
+  "title": "Multiplicacao de matrizes 3x3",
+  "level": "matrizes",
+  "difficulty": 3,
+  "description": "Leia dezoito inteiros: primeiro os nove da matriz A, depois os nove da matriz B (ordem linha a linha). Calcule C = A * B pela regra usual (c[i][j] = soma de A[i][k]*B[k][j] para k=0..2). Imprima C em tres linhas, tres inteiros separados por espaco.",
+  "hint": "Tres lacos: i, j para posicao de C e k para o produto interno. Acumule em variavel inteira antes de atribuir a c[i][j].",
+  "test_cases": [
+    { "input": ["1", "0", "0", "0", "1", "0", "0", "0", "1", "1", "2", "3", "4", "5", "6", "7", "8", "9"], "expected_output": ["1 2 3", "4 5 6", "7 8 9"] },
+    { "input": ["1", "1", "1", "1", "1", "1", "1", "1", "1", "1", "2", "3", "4", "5", "6", "7", "8", "9"], "expected_output": ["12 15 18", "12 15 18", "12 15 18"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"mult33\"\nvar\n  a, b, c: vetor[1..3, 1..3] de inteiro\n  i, j, k, acc: inteiro\ninicio\n  para i de 1 ate 3 faca\n    para j de 1 ate 3 faca\n      leia(a[i, j])\n    fimpara\n  fimpara\n  para i de 1 ate 3 faca\n    para j de 1 ate 3 faca\n      leia(b[i, j])\n    fimpara\n  fimpara\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro a[3][3], b[3][3], c[3][3]\n    inteiro i, j, k, acc\n    para (i = 0; i < 3; i++) {\n      para (j = 0; j < 3; j++) {\n        leia(a[i][j])\n      }\n    }\n    para (i = 0; i < 3; i++) {\n      para (j = 0; j < 3; j++) {\n        leia(b[i][j])\n      }\n    }\n\n  }\n}"
+  },
+  "tags": ["matriz", "multiplicacao", "produto", "3x3"]
+}

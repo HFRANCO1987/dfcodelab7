@@ -1,0 +1,18 @@
+{
+  "id": "7.10",
+  "title": "Jogo da velha - detectar vencedor",
+  "level": "matrizes",
+  "difficulty": 2,
+  "description": "Leia nove inteiros representando o tabuleiro 3x3 em ordem linha a linha: 0 celula vazia, 1 jogador X, 2 jogador O. O tabuleiro representa um estado final valido. Imprima exatamente uma linha: X ganhou, O ganhou ou Empate, conforme as regras do jogo da velha (tres iguais em linha, coluna ou diagonal). Garanta que ha no maximo um vencedor.",
+  "hint": "Mapeie 1->X e 2->O na saida. Teste 3 linhas (fixe i, some colunas ou compare t[i,1]=t[i,2]=t[i,3]), 3 colunas, diagonal principal t[1,1],t[2,2],t[3,3] e secundaria t[1,3],t[2,2],t[3,1]. Use variavel logica ou flag de vencedor; so pode haver um. Nao precisa de abs nem aleatorio; so condicionais.",
+  "test_cases": [
+    { "input": ["1", "1", "1", "2", "2", "0", "0", "0", "0"], "expected_output": ["X ganhou"] },
+    { "input": ["2", "1", "1", "1", "2", "1", "1", "1", "2"], "expected_output": ["O ganhou"] },
+    { "input": ["1", "2", "1", "1", "2", "2", "2", "1", "2"], "expected_output": ["Empate"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"velha\"\nvar\n  t: vetor[1..3, 1..3] de inteiro\n  i, j, k: inteiro\ninicio\n  k <- 0\n  para i de 1 ate 3 faca\n    para j de 1 ate 3 faca\n      leia(t[i, j])\n    fimpara\n  fimpara\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro t[3][3]\n    inteiro i, j\n    para (i = 0; i < 3; i++) {\n      para (j = 0; j < 3; j++) {\n        leia(t[i][j])\n      }\n    }\n\n  }\n}"
+  },
+  "tags": ["matriz", "jogo-da-velha", "logica", "3x3"]
+}

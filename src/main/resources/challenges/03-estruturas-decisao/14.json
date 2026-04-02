@@ -1,0 +1,19 @@
+{
+  "id": "3.14",
+  "title": "Faixa etária",
+  "level": "estruturas-decisao",
+  "difficulty": 2,
+  "description": "Leia uma idade inteira (anos) e classifique: CRIANCA de 0 a 12; ADOLESCENTE de 13 a 17; ADULTO de 18 a 59; IDOSO a partir de 60.",
+  "hint": "Teste os intervalos do maior para o menor ou use limites encadeados sem deixar lacunas.",
+  "test_cases": [
+    { "input": ["8"], "expected_output": ["CRIANCA"] },
+    { "input": ["15"], "expected_output": ["ADOLESCENTE"] },
+    { "input": ["30"], "expected_output": ["ADULTO"] },
+    { "input": ["65"], "expected_output": ["IDOSO"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"faixaEtaria\"\nvar\n  idade: inteiro\ninicio\n  leia(idade)\n  // CRIANCA, ADOLESCENTE, ADULTO ou IDOSO\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro idade\n    leia(idade)\n    // classifique a idade\n  }\n}"
+  },
+  "tags": ["intervalos", "cadastro"]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "5.10",
+  "title": "Oito pessoas: peso e sexo",
+  "level": "acumuladores-contadores",
+  "difficulty": 2,
+  "description": "Para cada uma das 8 pessoas, leia sexo (M ou F) e peso (real). Escreva quatro linhas: quantidade de mulheres; quantidade de homens com peso maior que 100; media do peso das mulheres com duas casas (0 se nao houver mulher); maior peso entre os homens (0 se nao houver homem).",
+  "hint": "Acumule soma e contagem apenas para mulheres no calculo da media. Para maior peso masculino, compare apenas quando sexo for M.",
+  "test_cases": [
+    {
+      "input": [
+        "F",
+        "60",
+        "M",
+        "90",
+        "F",
+        "55",
+        "M",
+        "110",
+        "M",
+        "80",
+        "F",
+        "62",
+        "M",
+        "105",
+        "F",
+        "58",
+        "M",
+        "70"
+      ],
+      "expected_output": [
+        "4",
+        "2",
+        "58.75",
+        "110"
+      ]
+    },
+    {
+      "input": [
+        "M",
+        "50",
+        "M",
+        "60",
+        "M",
+        "70",
+        "M",
+        "80",
+        "M",
+        "90",
+        "M",
+        "100",
+        "M",
+        "101",
+        "M",
+        "102"
+      ],
+      "expected_output": [
+        "0",
+        "3",
+        "0",
+        "102"
+      ]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"oito_pessoas\"\nvar\n  i: inteiro\n  sexo: caractere\n  peso, soma_f, media_f: real\n  cont_f, h100, maior_m: inteiro\ninicio\n  cont_f <- 0\n  h100 <- 0\n  soma_f <- 0\n  maior_m <- 0\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro i\n    cadeia sexo\n    real peso, soma_f, media_f\n    inteiro cont_f, h100, maior_m\n\n  }\n}"
+  },
+  "tags": [
+    "laco",
+    "condicional",
+    "media",
+    "medio"
+  ]
+}

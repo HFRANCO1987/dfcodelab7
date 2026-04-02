@@ -1,0 +1,18 @@
+{
+  "id": "3.12",
+  "title": "Número do mês",
+  "level": "estruturas-decisao",
+  "difficulty": 2,
+  "description": "Leia um inteiro de 1 a 12 e escreva o nome do mês em maiúsculas: JANEIRO, FEVEREIRO, ... DEZEMBRO. Se estiver fora do intervalo, escreva Mes invalido.",
+  "hint": "Doze casos distintos ou uma lista lógica; trate 1 e 12 nos extremos.",
+  "test_cases": [
+    { "input": ["3"], "expected_output": ["MARCO"] },
+    { "input": ["12"], "expected_output": ["DEZEMBRO"] },
+    { "input": ["13"], "expected_output": ["Mes invalido"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"nomeMes\"\nvar\n  m: inteiro\ninicio\n  leia(m)\n  // escreva o mes ou Mes invalido\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro m\n    leia(m)\n    // escreva o mes ou Mes invalido\n  }\n}"
+  },
+  "tags": ["escolha", "calendario"]
+}

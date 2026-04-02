@@ -1,0 +1,27 @@
+{
+  "id": "2.20",
+  "title": "Graus para radianos e trigonometria",
+  "level": "operacoes-basicas",
+  "difficulty": 3,
+  "description": "Leia um angulo em graus (real). Use pi = 3.14159. Converta para radianos: rad = graus * pi / 180. Exiba quatro linhas com duas casas decimais cada: rad (radianos), sen (seno do angulo em radianos), cos (cosseno), tan (tangente). Se o angulo for 90 graus, exiba na quarta linha Tan: indefinida em vez de um numero.",
+  "hint": "Primeiro calcule rad. As funcoes trigonometricas da linguagem esperam o angulo em radianos. Para 90°, a tangente nao esta definida.",
+  "test_cases": [
+    {
+      "input": ["45"],
+      "expected_output": ["0.79", "0.71", "0.71", "1.00"]
+    },
+    {
+      "input": ["0"],
+      "expected_output": ["0.00", "0.00", "1.00", "0.00"]
+    },
+    {
+      "input": ["90"],
+      "expected_output": ["1.57", "1.00", "0.00", "Tan: indefinida"]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"grausradianos\"\nvar\n  graus, rad, pi: real\ninicio\n  pi <- 3.14159\n  leia(graus)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    real graus, rad, pi\n    pi = 3.14159\n    leia(graus)\n\n  }\n}"
+  },
+  "tags": ["trigonometria", "radianos", "seno", "cosseno", "tangente"]
+}

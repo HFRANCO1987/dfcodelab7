@@ -1,0 +1,47 @@
+{
+  "id": "5.15",
+  "title": "Pares e impares ate negativo",
+  "level": "acumuladores-contadores",
+  "difficulty": 2,
+  "description": "Leia inteiros positivos ate que apareca um numero negativo ou zero (sentinela que nao entra). Escreva quatro linhas: quantidade de pares, soma dos pares, quantidade de impares, soma dos impares.",
+  "hint": "Par se n mod 2 = 0. Valores zero ou negativos encerram sem serem contados.",
+  "test_cases": [
+    {
+      "input": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "-1"
+      ],
+      "expected_output": [
+        "2",
+        "6",
+        "2",
+        "8"
+      ]
+    },
+    {
+      "input": [
+        "1",
+        "0"
+      ],
+      "expected_output": [
+        "0",
+        "0",
+        "1",
+        "1"
+      ]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"par_impar_sentinela\"\nvar\n  n, cp, si, ci, spi: inteiro\ninicio\n  cp <- 0\n  si <- 0\n  ci <- 0\n  spi <- 0\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro n, cp, si, ci, spi\n    cp = 0\n    si = 0\n    ci = 0\n    spi = 0\n\n  }\n}"
+  },
+  "tags": [
+    "par",
+    "impar",
+    "acumulador",
+    "medio"
+  ]
+}

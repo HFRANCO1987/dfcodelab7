@@ -1,0 +1,52 @@
+{
+  "id": "5.06",
+  "title": "Sexo, idade e estatisticas",
+  "level": "acumuladores-contadores",
+  "difficulty": 2,
+  "description": "Leia pares (sexo, idade) onde sexo e M (homem) ou F (mulher). Encerre quando o sexo for X (fim). Escreva quatro linhas: (1) maior idade entre todos; (2) quantidade de homens; (3) idade da mulher mais jovem (se nao houver mulher, escreva 0); (4) media das idades dos homens com ate duas casas decimais (se nao houver homem, escreva 0).",
+  "hint": "Mantenha maior global, contador de homens, soma e contagem para media dos homens, e a menor idade entre mulheres (inicialize com um valor alto ou use flag para primeira mulher).",
+  "test_cases": [
+    {
+      "input": [
+        "M",
+        "25",
+        "F",
+        "30",
+        "M",
+        "40",
+        "X"
+      ],
+      "expected_output": [
+        "40",
+        "2",
+        "30",
+        "32.5"
+      ]
+    },
+    {
+      "input": [
+        "M",
+        "10",
+        "M",
+        "20",
+        "X"
+      ],
+      "expected_output": [
+        "20",
+        "2",
+        "0",
+        "15"
+      ]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"sexo_idade_stats\"\nvar\n  idade, cont_h, soma_h, maior, menor_mulher: inteiro\n  sexo: caractere\n  media_h: real\n  tem_mulher: logico\ninicio\n  maior <- 0\n  cont_h <- 0\n  soma_h <- 0\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro idade, cont_h, soma_h, maior, menor_mulher\n    cadeia sexo\n    real media_h\n    logico tem_mulher\n    maior = 0\n    cont_h = 0\n    soma_h = 0\n\n  }\n}"
+  },
+  "tags": [
+    "acumulador",
+    "condicional",
+    "media",
+    "medio"
+  ]
+}

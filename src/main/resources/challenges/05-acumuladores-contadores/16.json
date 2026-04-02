@@ -1,0 +1,48 @@
+{
+  "id": "5.16",
+  "title": "Analise de vendas",
+  "level": "acumuladores-contadores",
+  "difficulty": 3,
+  "description": "Leia valores de vendas (reais) ate 0 (sentinela). Escreva cinco linhas: total; media com duas casas; maior venda; menor venda; quantidade de vendas acima de 1000. Sem vendas: total e media 0, maior e menor 0, acima 0.",
+  "hint": "Inicialize maior e menor com a primeira venda valida. Conte separadamente valores > 1000.",
+  "test_cases": [
+    {
+      "input": [
+        "500",
+        "1500",
+        "800",
+        "1200",
+        "0"
+      ],
+      "expected_output": [
+        "4000",
+        "1000",
+        "1500",
+        "500",
+        "2"
+      ]
+    },
+    {
+      "input": [
+        "0"
+      ],
+      "expected_output": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"analise_vendas\"\nvar\n  v, total, media, maior, menor: real\n  cont, acima: inteiro\ninicio\n  total <- 0\n  cont <- 0\n  acima <- 0\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    real v, total, media, maior, menor\n    inteiro cont, acima\n\n  }\n}"
+  },
+  "tags": [
+    "estatistica",
+    "maior",
+    "menor",
+    "dificil"
+  ]
+}

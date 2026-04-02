@@ -1,0 +1,17 @@
+{
+  "id": "1.07",
+  "title": "Tres numeros em ordem inversa",
+  "level": "entrada-saida",
+  "difficulty": 1,
+  "description": "Leia tres numeros inteiros (um por linha ou em sequencia) e exiba os tres na ordem inversa a da leitura, separados por espaco, em uma unica linha.",
+  "hint": "Leia a, b, c e escreva c, b, a na mesma linha com espacos entre eles.",
+  "test_cases": [
+    { "input": ["1", "2", "3"], "expected_output": ["3 2 1"] },
+    { "input": ["10", "20", "30"], "expected_output": ["30 20 10"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"ordeminversa\"\nvar\n  a, b, c: inteiro\ninicio\n  leia(a)\n  leia(b)\n  leia(c)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro a, b, c\n    leia(a)\n    leia(b)\n    leia(c)\n\n  }\n}"
+  },
+  "tags": ["entrada", "saida", "inteiro"]
+}

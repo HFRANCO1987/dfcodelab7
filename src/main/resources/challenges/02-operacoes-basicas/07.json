@@ -1,0 +1,23 @@
+{
+  "id": "2.07",
+  "title": "Percentual de votos",
+  "level": "operacoes-basicas",
+  "difficulty": 2,
+  "description": "Leia o total de eleitores e as quantidades de votos brancos, nulos e validos (inteiros). Calcule e exiba tres linhas com os percentuais sobre o total: Brancos: X.XX%, Nulos: Y.YY%, Validos: Z.ZZ% (duas casas decimais em cada).",
+  "hint": "Para cada tipo, percentual = (quantidade / total) * 100. Evite divisao por zero se total for 0 (neste exercicio total > 0).",
+  "test_cases": [
+    {
+      "input": ["1000", "100", "50", "850"],
+      "expected_output": ["Brancos: 10.00%", "Nulos: 5.00%", "Validos: 85.00%"]
+    },
+    {
+      "input": ["500", "0", "0", "500"],
+      "expected_output": ["Brancos: 0.00%", "Nulos: 0.00%", "Validos: 100.00%"]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"percentualvotos\"\nvar\n  total, brancos, nulos, validos: inteiro\n  pb, pn, pv: real\ninicio\n  leia(total)\n  leia(brancos)\n  leia(nulos)\n  leia(validos)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro total, brancos, nulos, validos\n    real pb, pn, pv\n    leia(total)\n    leia(brancos)\n    leia(nulos)\n    leia(validos)\n\n  }\n}"
+  },
+  "tags": ["porcentagem", "inteiro", "real", "eleicao"]
+}

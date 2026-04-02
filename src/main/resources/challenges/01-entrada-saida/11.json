@@ -1,0 +1,23 @@
+{
+  "id": "1.11",
+  "title": "Partes de uma data",
+  "level": "entrada-saida",
+  "difficulty": 2,
+  "description": "Leia uma data no formato DD/MM/AAAA (string com barras). Exiba tres linhas: Dia: DD, Mes: MM, Ano: AAAA (valores numericos sem zeros a esquerda opcionais; use os digitos como na entrada para DD, MM e AAAA completos).",
+  "hint": "Leia a data como caractere (ex.: leia(data)). O formato fixo DD/MM/AAAA tem 10 caracteres: dia nas posicoes 1-2, mes em 4-5, ano em 7-10. Use copia(data, 1, 2), copia(data, 4, 2) e copia(data, 7, 4) (indices base 1). Monte as saidas com escreval concatenando os rotulos. Funcoes uteis: so copia; nao precisa converter para numero se a saida pode ser texto como nos exemplos.",
+  "test_cases": [
+    {
+      "input": ["15/03/2024"],
+      "expected_output": ["Dia: 15", "Mes: 03", "Ano: 2024"]
+    },
+    {
+      "input": ["01/12/2000"],
+      "expected_output": ["Dia: 01", "Mes: 12", "Ano: 2000"]
+    }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"partesdata\"\nvar\n  data: caractere\ninicio\n  leia(data)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    cadeia data\n    leia(data)\n\n  }\n}"
+  },
+  "tags": ["entrada", "saida", "texto", "substring"]
+}

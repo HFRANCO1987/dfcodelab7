@@ -1,0 +1,18 @@
+{
+  "id": "3.20",
+  "title": "Triângulo por ângulos",
+  "level": "estruturas-decisao",
+  "difficulty": 3,
+  "description": "Leia três lados de um triângulo válido. Seja c o maior lado e a, b os outros dois. Se c*c < a*a + b*b escreva ACUTANGULO; se c*c = a*a + b*b escreva RETANGULO; se c*c > a*a + b*b escreva OBTUSANGULO.",
+  "hint": "Ordene ou compare os três para achar o maior; depois aplique a relação dos quadrados (lei dos cossenos no caso limite).",
+  "test_cases": [
+    { "input": ["4", "5", "6"], "expected_output": ["ACUTANGULO"] },
+    { "input": ["3", "4", "5"], "expected_output": ["RETANGULO"] },
+    { "input": ["2", "3", "4"], "expected_output": ["OBTUSANGULO"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"angulosTriangulo\"\nvar\n  x, y, z, a, b, c: real\ninicio\n  leia(x)\n  leia(y)\n  leia(z)\n  // ACUTANGULO, RETANGULO ou OBTUSANGULO\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    real x, y, z\n    leia(x)\n    leia(y)\n    leia(z)\n    // classifique pelos angulos\n  }\n}"
+  },
+  "tags": ["triangulo", "geometria", "comparacao"]
+}

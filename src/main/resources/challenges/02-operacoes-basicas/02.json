@@ -1,0 +1,17 @@
+{
+  "id": "2.02",
+  "title": "Area do quadrado",
+  "level": "operacoes-basicas",
+  "difficulty": 1,
+  "description": "Leia o lado (real) de um quadrado e calcule a area A = lado * lado. Exiba o resultado com duas casas decimais.",
+  "hint": "A area e o lado multiplicado por ele mesmo (lado ao quadrado).",
+  "test_cases": [
+    { "input": ["6"], "expected_output": ["36.00"] },
+    { "input": ["2.5"], "expected_output": ["6.25"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"areaquadrado\"\nvar\n  lado, area: real\ninicio\n  leia(lado)\n\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    real lado, area\n    leia(lado)\n\n  }\n}"
+  },
+  "tags": ["area", "geometria", "real"]
+}

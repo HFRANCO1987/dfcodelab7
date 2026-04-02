@@ -1,0 +1,18 @@
+{
+  "id": "4.10",
+  "title": "Potência sem biblioteca",
+  "level": "estruturas-repeticao",
+  "difficulty": 2,
+  "description": "Leia uma base inteira B e um expoente inteiro não negativo E. Calcule B elevado a E multiplicando em um laço, sem usar função de potência pronta. Imprima o resultado inteiro.",
+  "hint": "Resultado começa em 1; repita E vezes multiplicando pela base. Trate E = 0.",
+  "test_cases": [
+    { "input": ["2", "10"], "expected_output": ["1024"] },
+    { "input": ["5", "0"], "expected_output": ["1"] },
+    { "input": ["3", "4"], "expected_output": ["81"] }
+  ],
+  "starter_code": {
+    "dfcode": "algoritmo \"potencia\"\nvar\n  b, e, i, r: inteiro\ninicio\n  leia(b)\n  leia(e)\n  // r = b^e com laco\nfimalgoritmo",
+    "portugol": "programa {\n  funcao inicio() {\n    inteiro b, e, i, r\n    leia(b)\n    leia(e)\n    // potencia por multiplicacao\n  }\n}"
+  },
+  "tags": ["para", "potencia", "acumulador"]
+}
